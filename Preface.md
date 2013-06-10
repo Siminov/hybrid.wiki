@@ -18,5 +18,11 @@ Use Siminov and report any bugs or issues you find. Try your hand at fixing some
 * [Wiki] (https://github.com/Siminov/android-orm/wiki)
 * [Issue Tracker] (https://github.com/Siminov/android-orm/issues)
 
+###### Siminov Hybrid ORM Framework
+* [Web Site] (https://siminov.github.io.com/android-hybrid)
+* [Github Website] (https://github.com/Siminov/android-hybrid)
+* [Wiki] (https://github.com/Siminov/android-hybrid/wiki)
+* [Issue Tracker] (https://github.com/Siminov/android-hybrid/issues)
+
 ### Getting Started Guide
 New users may want to first look through the Siminov Getting Started Guide for basic information as well as tutorials. Even seasoned veterans may want to considering perusing the sections pertaining to build artifacts for any changes.
