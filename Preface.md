@@ -25,4 +25,4 @@ Use Siminov and report any bugs or issues you find. Try your hand at fixing some
 * [Issue Tracker] (https://github.com/Siminov/android-hybrid/issues)
 
 ### Getting Started Guide
-New users may want to first look through the Siminov Getting Started Guide for basic information as well as tutorials. Even seasoned veterans may want to considering perusing the sections pertaining to build artifacts for any changes.
+New users may want to first look through the Siminov Getting Started Guide for basic information as well as tutorials. Even seasoned veterans may want to considering perusing the sections pertaining to build artifacts for any changes.
