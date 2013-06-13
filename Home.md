@@ -12,11 +12,9 @@
 
 ## 1. Project Setup
 
-### 1.1 Obtaining Siminov ORM
+#### 1.1 Siminov Native ORM
 
-- [Release Bundle Downloads] (https://github.com/Siminov/android-orm/wiki/Release-Bundle-Downloads)
-
-### 1.2 Setting Up Application
+### 1.2 Siminov Hybrid ORM
 
 - [Using Siminov ORM Build] (https://github.com/Siminov/android-orm/wiki/Using-Siminov-ORM-Build)
 
