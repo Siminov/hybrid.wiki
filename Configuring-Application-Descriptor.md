@@ -120,7 +120,7 @@ It contains events associated with database operations. such as <b>databaseCreat
 > - Web Event Handler: If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
 > - Both (Native/Web) Event Handler: If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
 
-
+<br>
 > <b>Note</b>
 > - Application descriptor le name should always be same as ApplicationDescriptor.si.xml only.
 > - It should always be in root folder of application assests.
