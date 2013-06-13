@@ -15,14 +15,14 @@
 * [Siminov Native ORM] (https://github.com/Siminov/android-hybrid/wiki/Setting-Up:-Siminov-Native-ORM)
 * [Siminov Hybrid ORM] (http://github.com/Siminov/android-hybrid/wiki/Setting-Up:-Siminov-Hybrid-ORM)
 
-## 2. Building Application
+## 2. Configuring Application
 
-- [Siminov Descriptors] (https://github.com/Siminov/android-orm/wiki/Siminov-Descriptors)
-- [Configuring Application Descriptor] (https://github.com/Siminov/android-orm/wiki/Configuring-Application-Descriptor)
-- [Configuring DatabaseDescriptor] (https://github.com/Siminov/android-orm/wiki/Configuring-Database-Descriptor)
-- [Configuring Library Descriptor] (https://github.com/Siminov/android-orm/wiki/Configuring-Library-Descriptor)
-- [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-orm/wiki/Configuring-Database-Mapping-Descriptor)
-- [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/android-orm/wiki/Configuring-Database-Mapping-Descriptor----Using-Annotation)
+- [Siminov Descriptors] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Descriptors)
+- [Configuring Application Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Application-Descriptor)
+- [Configuring DatabaseDescriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Descriptor)
+- [Configuring Library Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Library-Descriptor)
+- [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Mapping-Descriptor)
+- [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Mapping-Descriptor----Using-Annotation)
 
 ## 3. Start With Siminov
 
