@@ -40,12 +40,12 @@ Database Descriptor is the one who defines the schema of database.
 ```
 
 ```xml
-		<!-- Example: DatabaseDescriptor.si.xml Of Siminov ORM Tempalte -->
+		<!-- Example: DatabaseDescriptor.si.xml Of Siminov Hybrid Template -->
 
 <database-descriptor>
 
-	<property name="database_name">SIMINOV-TEMPLATE</property>
-	<property name="description">Siminov Template Database Config</property>
+	<property name="database_name">SIMINOV-HYBRID-TEMPLATE</property>
+	<property name="description">Siminov Hybrid Template Database Config</property>
 	<property name="is_locking_required">true</property>
 	<property name="external_storage">false</property>
 		
@@ -77,7 +77,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ***
 
-![Siminov Template Application Data Folder Structure] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_data_folder_structure_for_database_name.png "Siminov Template Application Data Folder Structure")
+![Siminov Template Application Data Folder Structure] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_data_folder_structure_for_database_name.png "Siminov Template Application Data Folder Structure")
 
 ***
 
@@ -90,6 +90,9 @@ Database Descriptor is the one who defines the schema of database.
 <p>The default is false. It is optional field.
 
 - _**external_storage**_: It specifies whether database resources needs to be saved on external storage or not (SDCard). It is optional field. Default is false.
+
+> <b>Note</b>
+> Siminov does not provide any security for database. If you want your database data needs to encrypted, then you can include SQLCipher implementation provided by Siminov Framework in your application. For more detail see SQLCipher Encryption section of this developer guide.
 
 ###### 2. Paths Of Database Mapping Descriptor Needed Under This Database Descriptor.
 
