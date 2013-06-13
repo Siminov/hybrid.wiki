@@ -13,3 +13,9 @@ Siminov Framework works based on a set of defined descriptors which can be broad
 
 All these descriptor should be placed in application assets folder.
 
+***
+
+![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/application_assests_structure.png "Siminov Hybrid Template Application")
+
+***
+
