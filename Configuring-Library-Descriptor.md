@@ -19,6 +19,14 @@ Library Descriptor is the one who defines the properties of library.
 	<database-mappings>
 		<database-mapping path="full_path_of_database_mapping_descriptor_file" />
 	</database-mappings>
+
+	<!-- Hybrid Adapters Needed Under This Library Descriptor -->
+		
+	<!-- Optional Field -->
+		<!-- Hybrid Adapters -->
+	<adapters>
+	    <adapter path="full_path_of_hybrid_adapter_file"></adapter>
+	</adapters>
 	 
 </library>
 
@@ -26,7 +34,7 @@ Library Descriptor is the one who defines the properties of library.
 
 
 ```xml
-		<!-- Example: ApplicationDescriptor.si.xml Of Siminov ORM Template -->
+		<!-- Example: LibraryDescriptor.si.xml Of Siminov ORM Template -->
 
 <library>
 
@@ -64,11 +72,16 @@ Library Descriptor is the one who defines the properties of library.
 > - Provide full database mapping descriptor file path if you have used xml format to define ORM.
 > - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
-###### 2. Important Points About Library Descriptor
+###### 3. Hybrid Adapter Paths Needed Under This Database Descriptor.
+
+> <b>Note</b>
+> - Provide full hybrid adapter file path.
+
+###### 4. Important Points About Library Descriptor
 > <b>Note</b>
 > - Library descriptor file name should be same as LibraryDescriptor.si.xml.
 > - It should always be in root package specified in DatabaseDescriptor.si.xml file.
 
-## Example: Siminov Template Application - Library Descriptor
+## Example: Siminov Hybrid Template Application - Library Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_library_template_path_example.png "Siminov Template Application")
+![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_library_template_path_example.png "Siminov Hybrid Template Application")
