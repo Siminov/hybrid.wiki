@@ -12,11 +12,9 @@
 
 ## 1. Project Setup
 
-#### 1.1 Siminov Native ORM
+#### 1.1 [Siminov Native ORM] (http://github.com/Siminov/android-hybrid/wiki/Setting-Up-Siminov-Native-ORM)
 
-### 1.2 Siminov Hybrid ORM
-
-- [Using Siminov ORM Build] (https://github.com/Siminov/android-orm/wiki/Using-Siminov-ORM-Build)
+### 1.2 [Siminov Hybrid ORM] (http://github.com/Siminov/android-hybrid/wiki/Setting-Up-Siminov-Hybrid-ORM)
 
 ## 2. Building Application
 
