@@ -40,11 +40,11 @@
 
 * Invoke Siminov Initialization on device ready event.
 
-`
+```javascript
 <script>
        document.addEventListener("deviceready", Siminov.initialize, false);
 </script>
-`
+````
 
 * Add Cordova Jar into your application libs folder.
 
