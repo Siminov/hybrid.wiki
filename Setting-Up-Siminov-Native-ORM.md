@@ -1,0 +1,8 @@
+- Download Siminov ORM jar from http://siminov.github.io/android-orm/builds.html
+- Add Siminov ORM jar into your application libs folder.
+
+***
+
+![Adding Siminov ORM JAR] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_template_application_add_siminov_jar.png)
+
+***
