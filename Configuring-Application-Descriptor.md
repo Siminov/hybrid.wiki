@@ -34,7 +34,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 	<!-- Event Handlers Implemented By Application (zero-to-many) -->	
 		<!-- Optional Field's -->
 	<event-handlers>
-		<event-handler>full_class_path_of_event_handler_(ICoreHandler/IDatabaseHandler)</event-handler>
+		<event-handler>full_class_path_of_event_handler_(ISiminovHandler/IDatabaseHandler)</event-handler>
 	</event-handlers>
 
 </siminov>
@@ -43,12 +43,12 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 
 ```xml
-		<!-- Example: ApplicationDescriptor.si.xml Of Siminov ORM Template -->
+		<!-- Example: ApplicationDescriptor.si.xml Of Siminov Hybrid Template -->
 
 <siminov>
 
-	<property name="name">SIMINOV TEMPLATE</property>	
-	<property name="description">Siminov Template Application</property>
+	<property name="name">SIMINOV HYBRID TEMPLATE</property>	
+	<property name="description">Siminov Hybrid Template Application</property>
 	<property name="version">0.9</property>
 
 	<property name="load_initially">true</property>
@@ -61,8 +61,8 @@ Application Descriptor is the one who connects application to Siminov Framework.
 	
 	<!-- Siminov Events -->
 	<event-handlers>
-	    <event-handler>siminov.orm.template.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.orm.template.events.DatabaseEventHandler</event-handler>
+	    <event-handler>siminov.hybrid.template.events.SiminovEventHandler</event-handler>
+	    <event-handler>siminov.hybrid.template.events.DatabaseEventHandler</event-handler>
 	</event-handlers>
 		
 </siminov>
@@ -85,7 +85,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -93,7 +93,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 - _**version**_: Version of application. It is mandatory field. Default is 0.0.
 
-###### 2. Siminov ORM Performance Properties
+###### 2. Framework Performance Properties
 
 - _**load_initially**_: TRUE/FALSE: ORM(Object Relational Mapping) to be done at start of application or at the time when its needed. It is optional field. By default its false, means mapping is done when its required.
 
@@ -115,10 +115,17 @@ It contains events associated with database operations. such as <b>databaseCreat
 - Application can implement these event handlers based on there requirement.
 
 > <b>Note</b>
+> - Event Handler can be define in both Native and Web.
+> - Native Event Handler: If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
+> - Web Event Handler: If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
+> - Both (Native/Web) Event Handler: If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
+
+
+> <b>Note</b>
 > - Application descriptor le name should always be same as ApplicationDescriptor.si.xml only.
 > - It should always be in root folder of application assests.
 
 
 ## Example: Siminov Template Application - Application Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_application_template_application_descriptor_path_example.png "Siminov Template Application")
+![Siminov Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_descriptor_path_example.png "Siminov Template Application")
