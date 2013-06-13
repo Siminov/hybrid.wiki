@@ -20,4 +20,4 @@ All these descriptor should be placed in application assets folder.
 ***
 
 > Note:
-> 1. All descriptor file name should end with <b>si.xml</b>
+- 1. All descriptor file name should end with <b>si.xml</b>
