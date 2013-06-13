@@ -116,4 +116,4 @@ Database Descriptor is the one who defines the schema of database.
 
 ## Example: Siminov Template Application - DatabaseDescriptor.si.xml
 
-![Siminov Template Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_database_descriptor_path_example.png "Siminov Template Application - DatabaseDescriptor.si.xml")
+![Siminov Hybrid Template Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_database_descriptor_path_example.png "Siminov Hybrid Template Application - DatabaseDescriptor.si.xml")
