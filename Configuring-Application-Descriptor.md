@@ -126,6 +126,6 @@ It contains events associated with database operations. such as <b>databaseCreat
 > - It should always be in root folder of application assests.
 
 
-## Example: Siminov Template Application - Application Descriptor
+## Example: Siminov Hybrid Template Application - Application Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_descriptor_path_example.png "Siminov Template Application")
+![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_descriptor_path_example.png "Siminov Hybrid Template Application")
