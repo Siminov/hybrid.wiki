@@ -99,7 +99,7 @@ Hybrid Descriptor is one which describes properties required to map Web to Nativ
 ```
 
 ```xml
-                                  Example: Siminov Hybrid Template Application
+                                           Example: Siminov Hybrid Template Application
 
 <adapters>
     
