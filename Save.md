@@ -1,10 +1,5 @@
-## 1. Select API -  Native
-   - 
-   ```java
-	public ISelect select() throws DatabaseException;
-   ```
-
 ## 1. Save API -  Native
+   - 
    ```java
           public final void save() throws DatabaseException;
    ```
