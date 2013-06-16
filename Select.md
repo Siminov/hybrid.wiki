@@ -3,13 +3,13 @@ Database class provides following API's to fetch tuples from table.
 ## 1. Select API -  Native
 
 - 
-```java
+   ```java
 	public ISelect select() throws DatabaseException;
-```
+   ```
 
-- _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+   - _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
 
-```java
+   ```java
 
 public interface ISelect {
 
@@ -112,11 +112,11 @@ public interface ISelect {
 	
 }
 
-```
+   ```
 
-- _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+   - _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
 
-```java
+   ```java
 public interface ISelectClause {
 
 	/**
@@ -185,28 +185,28 @@ public interface ISelectClause {
 	
 }
 
-```
+  ```
 
-***
-#### Example:  Select Liquor Where Type Equal To Rum.
+   ***
+   #### Example:  Select Liquor Where Type Equal To Rum.
 
-```java
+   ```java
 
 LiquorBrand[] liquorBrands = new LiquorBrand().select()
 				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
-				.fetch();
-```
+	 			.fetch();
+   ```
 
-- Select Manually API
+   - Select Manually API
 
-```java
+   ```java
 	public ISelect select(String query) throws DatabaseException;
-```
+   ```
 
 
-#### Example: Select Liquor Where Type Equal To RUM.
+   #### Example: Select Liquor Where Type Equal To RUM.
 
-```java
+   ```java
        String query = "SELECT * FROM LIQUOR";
 	
 	Liquor[] liquors = null;
@@ -216,4 +216,4 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 		//Log it.
 	}
 
-```
+   ```
