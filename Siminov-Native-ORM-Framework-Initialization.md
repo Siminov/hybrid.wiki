@@ -43,24 +43,24 @@ public class HomeActivity extends Activity {
 ```
 
 > <b>Note</b>
-> - If you are initializing siminov from activity sub class then you should pass application context not the activity context. See above example.
+> - If you are initializing Siminov from activity sub class then you should pass application context not the activity context. See above example.
 
 - _**Important points about Initializing Siminov**_
 
 > <b>Note</b>
 > - Application should call <i>siminov.orm.Siminov</i> initialize only once in the life time of application.
-> - Once siminov initialize it can not be re initialized.
+> - Once Siminov initialize it can not be re initialized.
 
 ## Steps Performed While Initializing <b>Siminov Native ORM Framework</b>
 #### 1. Database Creation
 Siminov provides <b>Initialization Layer</b> which handles the creation of databases required by application. Siminov Native ORM follows below steps to create databases required by application.
 
 - Step 1: Then application invokes initialize method, it checks whether database exists or not.
-- Step 2: If application database does not exists, siminov will create database required by the application.
+- Step 2: If application database does not exists, Siminov will create database required by the application.
 - Step 3: If application database exists, then it will read all descriptors defined by application based on load initially property defined in ApplicationDescriptor.si.xml file.
 
 #### 2. Initialize Resources Layer
-Any resource created by siminov framework is places in resource layer of siminov. You can use API's provided by Resources class to get required object.
+Any resource created by Siminov framework is places in resource layer of Siminov. You can use API's provided by Resources class to get required object.
 
 ```java
 public final class Resources {
