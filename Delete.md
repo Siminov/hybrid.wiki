@@ -136,12 +136,12 @@ public interface IDeleteClause {
 
 ## 2. Delete API -  Web
    - 
-   ```javascript
+   ```java
           this.delete = function();
    ```
 
    _**IDelete**_
-   ```javascript
+   ```java
 
 function IDelete(select) {
 
