@@ -44,20 +44,20 @@
 - [Java - SQLite] (https://github.com/Siminov/android-hybrid/wiki/Data-Types)
 - [JavaScript - SQLite] (http://github.com/Siminov/android-hybrid/wiki/Data-Types)
 
-### 5.3 Basic Database APS's
-- [Create Database] (https://github.com/Siminov/android-orm/wiki/Create-Database)
-- [Drop Database] (https://github.com/Siminov/android-orm/wiki/Drop-Database)
-- [Create Table] (https://github.com/Siminov/android-orm/wiki/Create-Table)
-- [Drop Table] (https://github.com/Siminov/android-orm/wiki/Drop-Table)
-- [Create Index] (https://github.com/Siminov/android-orm/wiki/Create-Index)
-- [Drop Index] (https://github.com/Siminov/android-orm/wiki/Drop-Index)
-- [Select] (https://github.com/Siminov/android-orm/wiki/Select)
-- [Save] (https://github.com/Siminov/android-orm/wiki/Save)
-- [Update] (https://github.com/Siminov/android-orm/wiki/Update)
-- [Save Or Update] (https://github.com/Siminov/android-orm/wiki/Save-Or-Update)
-- [Delete] (https://github.com/Siminov/android-orm/wiki/Delete)
+#### 5.2 Basic Database APS's
+- [Create Database] (https://github.com/Siminov/android-hybrid/wiki/Create-Database)
+- [Drop Database] (https://github.com/Siminov/android-hybrid/wiki/Drop-Database)
+- [Create Table] (https://github.com/Siminov/android-hybrid/wiki/Create-Table)
+- [Drop Table] (https://github.com/Siminov/android-hybrid/wiki/Drop-Table)
+- [Create Index] (https://github.com/Siminov/android-hybrid/wiki/Create-Index)
+- [Drop Index] (https://github.com/Siminov/android-hybrid/wiki/Drop-Index)
+- [Select] (https://github.com/Siminov/android-hybrid/wiki/Select)
+- [Save] (https://github.com/Siminov/android-hybrid/wiki/Save)
+- [Update] (https://github.com/Siminov/android-hybrid/wiki/Update)
+- [Save Or Update] (https://github.com/Siminov/android-hybrid/wiki/Save-Or-Update)
+- [Delete] (https://github.com/Siminov/android-hybrid/wiki/Delete)
 
-### 5.4 Database Utils API's
+#### 5.3 Database Utils API's
 - [Get Database Descriptor] (https://github.com/Siminov/android-orm/wiki/Get-Database-Descriptor)
 - [Get Database Mapping Descriptor] (https://github.com/Siminov/android-orm/wiki/Get-Database-Mapping-Descriptor)
 - [Get Table Name] (https://github.com/Siminov/android-orm/wiki/Get-Table-Name)
@@ -69,7 +69,7 @@
 - [Get Unique Fields] (https://github.com/Siminov/android-orm/wiki/Get-Unique-Fields)
 - [Get Foreign Keys] (https://github.com/Siminov/android-orm/wiki/Get-Foreign-Keys)
 
-### 5.5 Database Aggregation API's
+#### 5.4 Database Aggregation API's
 - [Count] (https://github.com/Siminov/android-orm/wiki/Count)
 - [Average] (https://github.com/Siminov/android-orm/wiki/Average)
 - [Sum] (https://github.com/Siminov/android-orm/wiki/Sum)
@@ -78,19 +78,19 @@
 - [Maximum] (https://github.com/Siminov/android-orm/wiki/Maximum)
 - [Group Concat] (https://github.com/Siminov/android-orm/wiki/Group-Concat)
 
-### 5.6 Database Transaction API's
+#### 5.5 Database Transaction API's
 - [Begin Transaction] (https://github.com/Siminov/android-orm/wiki/Begin-Transaction)
 - [Commit Transaction] (https://github.com/Siminov/android-orm/wiki/Commit-Transaction)
 - [End Transaction] (https://github.com/Siminov/android-orm/wiki/End-Transaction)
 
-### 5.7 Handling Database Relationship's
+#### 5.6 Handling Database Relationship's
 - [One to One] (https://github.com/Siminov/android-orm/wiki/One-to-One)
 - [One to Many] (https://github.com/Siminov/android-orm/wiki/One-to-Many)
 - [Many to One] (https://github.com/Siminov/android-orm/wiki/Many-to-One)
 - [Many to Many] (https://github.com/Siminov/android-orm/wiki/Many-to-Many)
 
 
-### 5.8 Making Transaction Thread Safe
+#### 5.7 Making Transaction Thread Safe
 - [How It Works] (https://github.com/Siminov/android-orm/wiki/Making-Transaction-Thread-Safe)
 
 ## 6. Database Encryption
