@@ -7,7 +7,7 @@
    - <b>Example:</b> Get Column Names Of Liquor Table
    ```java
 	try {
-		String[] columnNames = new Liquor().getDatabaseDescriptor();
+		Iterator<String> columnNames = new Liquor().getColumnNames();
 	} catch(DatabaseException databaseException) {
 		//Log It.
 	}
