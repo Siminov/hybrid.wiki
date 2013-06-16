@@ -1,4 +1,4 @@
-## 1. Save API -  Native
+## 1. Save Or Update API -  Native
    - 
    ```java
           public final void saveOrUpdate() throws DatabaseException;
@@ -24,7 +24,7 @@
 	}
    ```
 
-## 2. Save API -  Web
+## 2. Save Or Update API -  Web
    - 
    ```javascript
 	this.saveOrUpdate = function();
