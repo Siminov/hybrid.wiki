@@ -59,9 +59,7 @@ public interface ICountClause {
 }
 
    ```
- 
    - <b>Example:</b> Get count of liquors type equal to RUM.
-
    ```java
 	int count = 0;
 	
