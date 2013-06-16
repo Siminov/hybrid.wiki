@@ -5,14 +5,13 @@
    ```
 
    - <b>Example:</b> Get Database Descriptor Object Which Contain Liquor Table
-
-```java
+   ```java
 	try {
 		DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
 	} catch(DatabaseException databaseException) {
 		//Log It.
 	}
-```
+   ``` 
 
 ## 2. Get Database Descriptor API -  Web
    - 
