@@ -1,5 +1,4 @@
 ## 1. Select API -  Native
-   - a.
    ```java
 	public ISelect select() throws DatabaseException;
    ```
