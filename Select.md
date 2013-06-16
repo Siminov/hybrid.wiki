@@ -2,6 +2,7 @@ Database class provides following API's to fetch tuples from table.
 
 ## 1. Select API -  Native
 
+- 
 ```java
 	public ISelect select() throws DatabaseException;
 ```
@@ -187,7 +188,7 @@ public interface ISelectClause {
 ```
 
 ***
-### Example:  Select Liquor Where Type Equal To Rum.
+#### Example:  Select Liquor Where Type Equal To Rum.
 
 ```java
 
@@ -203,7 +204,7 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 ```
 
 
-### Example: Select Liquor Where Type Equal To RUM.
+#### Example: Select Liquor Where Type Equal To RUM.
 
 ```java
        String query = "SELECT * FROM LIQUOR";
