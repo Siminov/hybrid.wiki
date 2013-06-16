@@ -213,9 +213,8 @@ Adapter allows Web and Native to work together that is normally not possible bec
 - _**description**_*: Description about Adapter. It is optional field.
 - _**type**_*: Type Of Adapter. It is mandatory field.
 
-      - WEB-TO-NATIVE: It says this adapter maps JavaScript functions to Native functions.
-      - NATIVE-TO-WEB: It says this adapter maps Native functions to JavaScript functions.
-
+      - _**WEB-TO-NATIVE**_: It says this adapter maps JavaScript functions to Native functions.
+      - _**NATIVE-TO-WEB**_: It says this adapter maps Native functions to JavaScript functions.
 
 
 
