@@ -23,13 +23,13 @@
 
 ## 2. Save API -  Web
    - 
-   ```javascript
+   ```java
 	this.save = function();
    ```
 
    - <b>Example:</b> Saving Liquor Object.
 
-   ```javascript
+   ```java
 	var beer = new Liquor();
 	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
 	beer.setDescription(applicationContext.getString(R.string.beer_description));
