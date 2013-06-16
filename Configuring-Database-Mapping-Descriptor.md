@@ -178,31 +178,31 @@ For more details see Data Type section of this developer guide.
 > - Native Class: If you have mapped POJO class in Native then specify Java Variable data type.
 > <br><b>Java Data Type's</b>
 >   1. java.lang.int
-> 2. java.lang.Integer
-> 3. java.lang.long
-> 4. java.lang.Long
-> 5. java.lang.float
-> 6. java.lang.Float
-> 7. java.lang.boolean
-> 8. java.lang.Boolean
-> 9. java.lang.char
-> 10. java.lang.Character
-> 11. java.lang.String
-> 12. java.lang.byte
-> 13. java.lang.Byte
-> 14. java.lang.void
-> 15. java.lang.Void
-> 16. java.lang.short
-> 17. java.lang.Short
-> <br> Web Class: If you have mapped POJO class in Web then specify JavaScript Variable data type.
-> <b>JavaScript Data Type's</b>
-> 1. String
-> 2. Number
-> 3. Boolean
-> 4. Array
-> 5. Object
-> 6. Null
-> 7. Undefined
+>   2. java.lang.Integer
+>   3. java.lang.long
+>   4. java.lang.Long
+>   5. java.lang.float
+>   6. java.lang.Float
+>   7. java.lang.boolean
+>   8. java.lang.Boolean
+>   9. java.lang.char
+>   10. java.lang.Character
+>   11. java.lang.String
+>   12. java.lang.byte
+>   13. java.lang.Byte
+>   14. java.lang.void
+>   15. java.lang.Void
+>   16. java.lang.short
+>   17. java.lang.Short
+> - Web Class: If you have mapped POJO class in Web then specify JavaScript Variable data type.
+> <br><b>JavaScript Data Type's</b>
+>   1. String
+>   2. Number
+>   3. Boolean
+>   4. Array
+>   5. Object
+>   6. Null
+>   7. Undefined
 > - Native and Web Class: If your mapped POJO class is in both Native and Web then only specify Java Variable data type, for JavaScript Siminov will take care.
 
 - _**primary_key**_*: <b>TRUE/FALSE</b>. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
