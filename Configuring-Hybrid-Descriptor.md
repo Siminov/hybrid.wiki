@@ -202,3 +202,20 @@ Hybrid Descriptor is one which describes properties required to map Web to Nativ
 		
 </adapters>
 ```
+
+
+## Hybrid Descriptor Elements
+
+###### 1. Adapter Tag
+Adapter allows Web and Native to work together that is normally not possible because of incompatible Technologies. Adapter basically maps JavaScript to Native and vice-versa.
+
+- _**name**_*:  Name of Adapter. It is madatory field.
+- _**description**_*: Description about Adapter. It is optional field.
+- _**type**_*: Type Of Adapter. It is mandatory field.
+
+  1. <b>WEB-TO-NATIVE:</b> It says this adapter maps JavaScript functions to Native functions.
+  2. <b>NATIVE-TO-WEB:</b> It says this adapter maps Native functions to JavaScript functions.
+
+
+
+
