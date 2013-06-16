@@ -157,10 +157,10 @@ It map database table to its corresponding POJO class.
 - _**class name**_*: Name of Java/JavaScript POJO class name which is to be mapped to table name. It is mandatory field.
 
 > <b>Note</b>
-> - POJO Class can be define in both Native and Web.
-> - Native Class: If you mapped POJO class is in Native then use Java to define class. Specify full Java class path and name in class_name TAG.
-> - Web Class: If you have mapped POJO class is in Web then use JavaScript to define class. Specify only JavaScript Function name in class_name TAG.
-> - Both (Native/Web) Class: If you mapped POJO class is in both Native and Web then both Java and JavaScript to define classes. Specify full Java class path and name in class_name TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
+> - <b>POJO Class</b>: It can be define in both Native and Web.
+> - <b>Native Class</b>: If you mapped POJO class is in Native then use Java to define class. Specify full Java class path and name in class_name TAG.
+> - <b>Web Class</b>: If you have mapped POJO class is in Web then use JavaScript to define class. Specify only JavaScript Function name in class_name TAG.
+> - <b>Both (Native/Web) Class</b>: If you mapped POJO class is in both Native and Web then both Java and JavaScript to define classes. Specify full Java class path and name in class_name TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
 ###### 2. Column Tag
 It map database table column to its corresponding variable of POJO class.
@@ -174,8 +174,8 @@ It map database table column to its corresponding variable of POJO class.
 For more details see Data Type section of this developer guide.
 
 > <b>Note</b>
-> - POJO Class can be define in both Native and Web.
-> - Native Class: If you have mapped POJO class in Native then specify Java Variable data type.
+> - <b>POJO Class</b>: It be define in both Native and Web.
+> - <b>Native Class</b>: If you have mapped POJO class in Native then specify Java Variable data type.
 > <br><b>Java Data Type's</b>
 >   1. java.lang.int
 >   2. java.lang.Integer
@@ -203,7 +203,7 @@ For more details see Data Type section of this developer guide.
 >   5. Object
 >   6. Null
 >   7. Undefined
-> - Native and Web Class: If your mapped POJO class is in both Native and Web then only specify Java Variable data type, for JavaScript Siminov will take care.
+> - <b>Native and Web Class</b>: If your mapped POJO class is in both Native and Web then only specify Java Variable data type, for JavaScript Siminov will take care.
 
 - _**primary_key**_*: <b>TRUE/FALSE</b>. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
 
@@ -217,11 +217,11 @@ For more details see Data Type section of this developer guide.
 
 
 > <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
-> - Get Properties - getProperties(): It will return all properties associated with Database Mapping Descriptor Column.
-> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
-> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
-> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Database Mapping Descriptor Column properties.
-> - Remove Property - removeProperty(Name of Property): It will remove property from Database Mapping Descriptor Column properties based on name provided.
+> - <b>Get Properties - getProperties()</b>: It will return all properties associated with Database Mapping Descriptor Column.
+> - <b>Get Property - getProperty(Name of Property)</b>: It will return property value associated with property name provided.
+> - <b>Contains Property - containsProperty(Name of Property)</b>: It will return TRUE/FALSE whether property exists or not.
+> - <b>Add Property - addProperty(Name of Property, Value of Property )</b>: It will add new property to the  collection of Database Mapping Descriptor Column properties.
+> - <b>Remove Property - removeProperty(Name of Property)</b>: It will remove property from Database Mapping Descriptor Column properties based on name provided.
 
 ###### 3. Index Tag
 It defines the structure of index needed on the table.
@@ -255,10 +255,10 @@ record does not need to be stored multiple times in the relating table.
 - _**refer_to**_*: Class name of mapped variable. It is mandatory field.
 
 > <b>Note</b>
-> - Class can define in both Native and Web.
-> - Native Class: If you have mapped POJO class in Native then specify Java class path and name in refer_to TAG.
-> - Web Class: If you have mapped POJO class in Web then specify only JavaScript function name in refer_to TAG.
-> - Both (Native/Web) Class: If you have mapped POJO class in both Native and Web then specify full Java class path and name in refer_to TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
+> - <b>POJO Class</b>: It can be define in both Native and Web.
+> - <b>Native Class</b>: If you have mapped POJO class in Native then specify Java class path and name in refer_to TAG.
+> - <b>Web Class</b>: If you have mapped POJO class in Web then specify only JavaScript function name in refer_to TAG.
+> - <b>Both (Native/Web) Class</b>: If you have mapped POJO class in both Native and Web then specify full Java class path and name in refer_to TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
 
 - _**on_update**_*: <i>cascade/restrict/no action/set null/set_default</b>. It defines action needs to be done, when update occur.
