@@ -11,7 +11,7 @@
 	} catch(DatabaseException databaseException) {
 		//Log It.
 	}
-   ``` 
+   ```
 
 ## 2. Get Database Descriptor API -  Web
    - 
