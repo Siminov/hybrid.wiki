@@ -29,13 +29,13 @@
 - [Siminov Native ORM Framework] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Native-ORM-Framework-Initialization)
 - [Siminov Hybrid Framework] (http://guthub.com/Siminov/android-hybrid/wiki/Initialize-Siminov-Hybrid-Framework)
 - [Lazy Initialization VS Initial Initialization] (http://github.com/Siminov/android-hybrid/wiki/Lazy-Initialization-VS-Initial-Initialization)
-- [Handling Multiple Schema's] (http://github.com/Siminov/android-hybrid/Handling-Multiple-Schema's)
+- [Handling Multiple Schema's] (https://github.com/Siminov/android-hybrid/wiki/Handling-Multiple-Schema's)
 
 
 ## 4. Event Notifiers
 
-- [ISiminov Events] (https://github.com/Siminov/android-hybrid/wiki/ISiminov-Event)
-- [IDatabase Events] (https://github.com/Siminov/android-hybrid/wiki/IDatabase-Event)
+- [ISiminov Events] (https://github.com/Siminov/android-hybrid/wiki/ISiminov-Events)
+- [IDatabase Events] (https://github.com/Siminov/android-hybrid/wiki/IDatabase-Events)
 
 
 ## 5. Database API's
