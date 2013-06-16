@@ -4,8 +4,6 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 > - If you use Siminov Hybrid Framework it is mandatory to register for Events.
 > - If you use only Siminov Native ORM Framework it is not mandatory to register for events.
 <br>
-
-> <b>Note</b>
 > - <b>Event Handler:</b> It can be define in both Native and Web.
 > - <b>Native Event Handler:</b> If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
 > - <b>Web Event Handler:</b> If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
