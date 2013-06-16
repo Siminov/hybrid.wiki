@@ -1,6 +1,6 @@
 Database class provides following API's to fetch tuples from table.
 
-## 1. Select API
+## 1. Select API -  Native
 
 ```java
 	public ISelect select() throws DatabaseException;
@@ -195,7 +195,8 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
 				.fetch();
 ```
-## 2. Select Manually API
+
+- Select Manually API
 
 ```java
 	public ISelect select(String query) throws DatabaseException;
