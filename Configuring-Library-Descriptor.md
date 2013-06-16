@@ -51,11 +51,11 @@ Library Descriptor is the one who defines the properties of library.
 ```
 
 > <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
-> - Get Properties - getProperties(): It will return all properties associated with Library Descriptor.
-> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
-> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
-> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Library Descriptor properties.
-> - Remove Property - removeProperty(Name of Property): It will remove property from Library Descriptor properties based on name provided.
+> - <b>Get Properties - getProperties():</b> It will return all properties associated with Library Descriptor.
+> - <b>Get Property - getProperty(Name of Property):</b> It will return property value associated with property name provided.
+> - <b>Contains Property - containsProperty(Name of Property):</b> It will return TRUE/FALSE whether property exists or not.
+> - <b>Add Property - addProperty(Name of Property, Value of Property ):</b> It will add new property to the  collection of Library Descriptor properties.
+> - <b>Remove Property - removeProperty(Name of Property):</b> It will remove property from Library Descriptor properties based on name provided.
 
 
 ## Library Descriptor Elements
