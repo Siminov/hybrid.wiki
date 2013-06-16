@@ -79,9 +79,9 @@
 - [Group Concat] (https://github.com/Siminov/android-hybrid/wiki/Group-Concat)
 
 #### 5.5 Database Transaction API's
-- [Begin Transaction] (https://github.com/Siminov/android-orm/wiki/Begin-Transaction)
-- [Commit Transaction] (https://github.com/Siminov/android-orm/wiki/Commit-Transaction)
-- [End Transaction] (https://github.com/Siminov/android-orm/wiki/End-Transaction)
+- [Begin Transaction] (https://github.com/Siminov/android-hybrid/wiki/Begin-Transaction)
+- [Commit Transaction] (https://github.com/Siminov/android-hybrid/wiki/Commit-Transaction)
+- [End Transaction] (https://github.com/Siminov/android-hybrid/wiki/End-Transaction)
 
 #### 5.6 Handling Database Relationship's
 - [One to One] (https://github.com/Siminov/android-orm/wiki/One-to-One)
