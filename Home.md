@@ -24,14 +24,14 @@
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Mapping-Descriptor)
 - [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Mapping-Descriptor----Using-Annotation)
 
-## 3. Start With Siminov
+## 3. Siminov Initialization
 
-### 3.1 Initializing Siminov
-- [Initializing] (https://github.com/Siminov/android-orm/wiki/Initializing-Siminov)
-- [Lazy Initialization VS Initial Initialization] (https://github.com/Siminov/android-orm/wiki/Lazy-Initialization-VS-Initial-Initialization)
+- [Siminov Native ORM Framework] (http://github.com/Siminov/android-hybrid/wiki/Initialize-Siminov-Native-ORM-Framework)
+- [Siminov Hybrid Framework] (http://guthub.com/Siminov/android-hybrid/wiki/Initialize-Siminov-Hybrid-Framework)
 
-### 3.2 Handling Database
-- [Handling Multiple Schema's] (https://github.com/Siminov/android-orm/wiki/Handling-Multiple-Schema's)
+- [Lazy Initialization VS Initial Initialization] (http://github.com/Siminov/android-hybrid/wiki/Lazy-Initialization-VS-Initial-Initialization)
+
+- [Handling Multiple Schema's] (http://github.com/Siminov/android-hybrid/Handling-Multiple-Schema's)
 
 
 ## 4. Event Notifiers
