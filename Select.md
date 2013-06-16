@@ -188,7 +188,7 @@ public interface ISelectClause {
   ```
 
    ***
-   #### Example:  Select Liquor Where Type Equal To Rum.
+#### Example:  Select Liquor Where Type Equal To Rum.
 
    ```java
 
@@ -214,5 +214,6 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 	} catch(DatabaseException de) {
 		//Log it.
 	}
+
 
    ```
