@@ -28,9 +28,7 @@
 
 - [Siminov Native ORM Framework] (http://github.com/Siminov/android-hybrid/wiki/Initialize-Siminov-Native-ORM-Framework)
 - [Siminov Hybrid Framework] (http://guthub.com/Siminov/android-hybrid/wiki/Initialize-Siminov-Hybrid-Framework)
-
 - [Lazy Initialization VS Initial Initialization] (http://github.com/Siminov/android-hybrid/wiki/Lazy-Initialization-VS-Initial-Initialization)
-
 - [Handling Multiple Schema's] (http://github.com/Siminov/android-hybrid/Handling-Multiple-Schema's)
 
 
