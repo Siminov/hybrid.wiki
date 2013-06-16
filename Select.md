@@ -187,7 +187,6 @@ public interface ISelectClause {
 
    ```
 
-   ***
    #### Example:  Select Liquor Where Type Equal To Rum.
 
    ```java
@@ -197,6 +196,7 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 	 			.fetch();
    ```
 
+   ***
    - 
    ```java
 	public ISelect select(String query) throws DatabaseException;
