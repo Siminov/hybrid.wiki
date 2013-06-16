@@ -157,10 +157,10 @@ It map database table to its corresponding POJO class.
 - _**class name**_*: Name of Java/JavaScript POJO class name which is to be mapped to table name. It is mandatory field.
 
 > <b>Note</b>
-> - <b>POJO Class</b>: It can be define in both Native and Web.
-> - <b>Native Class</b>: If you mapped POJO class is in Native then use Java to define class. Specify full Java class path and name in class_name TAG.
-> - <b>Web Class</b>: If you have mapped POJO class is in Web then use JavaScript to define class. Specify only JavaScript Function name in class_name TAG.
-> - <b>Both (Native/Web) Class</b>: If you mapped POJO class is in both Native and Web then both Java and JavaScript to define classes. Specify full Java class path and name in class_name TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
+> - <b>POJO Class:</b> It can be define in both Native and Web.
+> - <b>Native Class:</b> If you mapped POJO class is in Native then use Java to define class. Specify full Java class path and name in class_name TAG.
+> - <b>Web Class:</b> If you have mapped POJO class is in Web then use JavaScript to define class. Specify only JavaScript Function name in class_name TAG.
+> - <b>Both (Native/Web) Class:</b> If you mapped POJO class is in both Native and Web then both Java and JavaScript to define classes. Specify full Java class path and name in class_name TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
 ###### 2. Column Tag
 It map database table column to its corresponding variable of POJO class.
