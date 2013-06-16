@@ -71,8 +71,8 @@ public interface ICountClause {
 	} catch(DatabaseException de) {
 		//Log it.
 	}
-	 
-   ```   
+ 
+   ```
 
 ## 2. Count API -  Web
    - 
