@@ -13,7 +13,7 @@ Based on Java/JavaScript variable type Siminov decides the data type of column.
 
 Based on java variable type siminov decides the data type of column.
 
-## 1. Java Data-Types
+## Java Data-Types
 - _**int**_: Java int primitive data type is converted to <b>INTEGER</b> SQLite data type.
 
 ```xml
@@ -153,7 +153,7 @@ Based on java variable type siminov decides the data type of column.
 ```
 
 
-## 2. SQLite Data-Types
+## SQLite Data-Types
 
 - _**INTEGER**_: This SQLite data type generally contain <i>INT</i>, <i>INTEGER</i>, <i>TINYINT</i>, <i>SMALLINT</i>, <i>MEDIUMINT</i>, <i>BIGINT</i>, <i>UNSIGNED BIG INT</i>, <i>INT2</i>, <i>INT8</i>.
 
