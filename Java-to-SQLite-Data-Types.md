@@ -2,12 +2,12 @@ Based on Java/JavaScript variable type Siminov decides the data type of column.
 
 > <b>Note</b>
 > - <b>POJO Class:</b> It can be define in both Native and Web.
-> - Native Class: If you have mapped POJO class in Native then specify Java Variable data type.
->   Java Data Type's
-> 						java.lang.int, java.lang.Integer, java.lang.long, java.lang.Long, java.lang.float, java.lang.Float, java.lang.boolean, java.lang.Boolean, java.lang.char, java.lang.Character, java.lang.String, java.lang.byte, java.lang.Byte, java.lang.void, java.lang.Void, java.lang.short, java.lang.Short.
-> - Web Class: If you have mapped POJO class in Web then specify JavaScript Variable data type.
+> - <b>Native Class:</b> If you have mapped POJO class in Native then specify Java Variable data type.
+>   <b>Java Data Type's</b>
+>    java.lang.int, java.lang.Integer, java.lang.long, java.lang.Long, java.lang.float, java.lang.Float, java.lang.boolean, java.lang.Boolean, java.lang.char, java.lang.Character, java.lang.String, java.lang.byte, java.lang.Byte, java.lang.void, java.lang.Void, java.lang.short, java.lang.Short.
+> - <b>Web Class:</b> If you have mapped POJO class in Web then specify JavaScript Variable data type.
 >     String, Number, Boolean, Array.
-> Native and Web Class: If your mapped POJO class is in both Native and Web then only specify Java Variable data type, for JavaScript Siminov will take care.
+> - <b>Native and Web Class:</b> If your mapped POJO class is in both Native and Web then only specify Java Variable data type, for JavaScript Siminov will take care.
 
 
 Based on java variable type siminov decides the data type of column.
