@@ -10,7 +10,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 > - <b>Both (Native/Web) Event Handler:</b> If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically accume same name for it.
 
 ***
-<b>ISiminov</b> is a event handler which automatically gets triggered when action happen in framework. Application have to provide implementation for <i>ISiminov</i> event notifier and register them with siminov.
+<b>ISiminov</b>: It provide API's related to life cycle of Siminov Framework
 
 ```java
 public interface ISiminovEvents {
@@ -49,6 +49,46 @@ It is triggered whenever siminov is initialized.
 ###### 3. Siminov Stopped - siminovStopped()
 It is triggered when siminov is shutdown.
 
-## Example: Siminov Template Application - ISiminov Event Handler
+#### Example: Siminov Hybrid Template Application - ISiminov Native Event Handler
 
-![Example: Siminov Template Application - ISiminov Event Handler] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/isiminov_application_template_example.png "Example: Siminov Template Application - ISiminov Event Handler")
+```java
+
+public class SiminovEventHandler implements ISiminovEvents {
+
+	public void firstTimeSiminovInitialized() {
+		//First Time Siminov Initialized.
+	}
+
+	public void siminovInitialized() {
+		//Siminov Initialized.
+	}
+
+	public void siminovStopped() {
+		//Siminov Stopped.
+	}
+
+}
+```
+
+####Example: Siminov Hybrid Template Application - ISiminov Web Event Handler
+
+```javascript
+function SiminovEventHandler() {
+
+    this.firstTimeSiminovInitialized = function() {
+		//First Time Siminov Initialized.
+    }
+
+
+    this.siminovInitialized = function() {
+		//Siminov Initialized.
+    }
+
+
+    this.siminovStopped = function() {
+        //Siminov Stopped.
+    }
+
+}
+
+```
