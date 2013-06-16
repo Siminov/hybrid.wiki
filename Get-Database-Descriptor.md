@@ -15,12 +15,12 @@
 
 ## 2. Get Database Descriptor API -  Web
    - 
-   ```javascript
+   ```java
 	this.getDatabaseDescriptor = function();
    ```
 
    - <b>Example:</b> Get Database Descriptor Object Which Contain Liquor Table
-   ```javascript
+   ```java
 	  
 	try {
 		var databaseDescriptor = new Liquor().getDatabaseDescriptor();
