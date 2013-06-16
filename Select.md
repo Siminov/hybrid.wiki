@@ -1,5 +1,5 @@
 ## 1. Select API -  Native
-   - 
+   - a.
    ```java
 	public ISelect select() throws DatabaseException;
    ```
@@ -193,7 +193,7 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 	 			.fetch();
    ```
 
-   ***
+   - b.
    ```java
 	public ISelect select(String query) throws DatabaseException;
    ```
@@ -216,7 +216,7 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 
 
 ## 2. Select API -  Web
-   - 
+   - a.
    ```javascript
 	this.select = function();
    ```
@@ -265,3 +265,49 @@ function ISelect(select) {
 
    ```
 
+   - _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+
+   ```javascript
+function ISelectClause(clause) {
+
+    return {
+
+        interfaceName : "ISelectClause",
+
+        equalTo : clause.equalTo,
+
+        notEqualTo : clause.notEqualTo,
+
+        greaterThan : clause.greaterThan,
+
+        greaterThanEqual : clause.greaterThanEqual,
+
+        lessThan : clause.lessThan,
+
+        lessThanEqual : clause.lessThanEqual,
+
+        between : clause.between,
+
+        like : clause.like,
+
+        'in' : clause['in']
+
+    }
+
+}
+   ```
+
+   #### Example:  Select Liquor Where Type Equal To Rum.
+   
+   ```javascript
+      var liquorBrands = new LiquorBrand().select()
+				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
+				.fetch();
+   ```
+
+   
+
+   - b. 
+   ```javascript
+	this.select = function(query);
+   ```
