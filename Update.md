@@ -23,13 +23,13 @@
 
 ## 2. Update API -  Web
    - 
-   ```javascript
+   ```java
 	this.update = function();
    ```
 
    - <b>Example:</b> Updating Liquor Object.
 
-   ```javascript
+   ```java
 	var beer = new Liquor();
 	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
 	beer.setDescription(applicationContext.getString(R.string.beer_description));
