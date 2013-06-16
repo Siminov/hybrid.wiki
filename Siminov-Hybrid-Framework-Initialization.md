@@ -5,7 +5,7 @@ Hybrid application is a combination of Native and Web. Siminov Hybrid Framework 
 
 
 Initializing Siminov Native Framework is a two way of initialization through Native and Web.
-- Intialize Siminov Hybrid From Native When Application Starts: Initialize Siminov Hybrid Framework by invoking initialize API of siminov.hybrid.Siminov class and provide ApplicationContext and WebView as a parameter to API. Internally Siminov Hybrid Framework will automatically initialize Siminov Native ORM.
+- <b>Intialize Siminov Hybrid From Native When Application Starts:</b> Initialize Siminov Hybrid Framework by invoking initialize API of siminov.hybrid.Siminov class and provide ApplicationContext and WebView as a parameter to API. Internally Siminov Hybrid Framework will automatically initialize Siminov Native ORM.
 
 ```xml
 public class Siminov extends DroidGap {
