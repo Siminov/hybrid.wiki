@@ -176,8 +176,8 @@ For more details see Data Type section of this developer guide.
 > <b>Note</b>
 > - POJO Class can be define in both Native and Web.
 > - Native Class: If you have mapped POJO class in Native then specify Java Variable data type.
-> <br>Java Data Type's
-> - 1. java.lang.int
+> <br><b>Java Data Type's</b>
+>   1. java.lang.int
 > 2. java.lang.Integer
 > 3. java.lang.long
 > 4. java.lang.Long
