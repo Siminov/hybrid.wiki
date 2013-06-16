@@ -4,7 +4,7 @@
           public final void save() throws DatabaseException;
    ```
 
-   - Example: Saving Liquor Object.
+   - <b>Example:</b> Saving Liquor Object.
 
    ```java
 	Liquor beer = new Liquor();
