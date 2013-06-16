@@ -26,7 +26,7 @@
 
 ## 2. Save Or Update API -  Web
    - 
-   ```javascript
+   ```java
 	this.saveOrUpdate = function();
    ```
 
@@ -35,7 +35,7 @@
 
    - <b>Example:</b> Save Or Update Liquor Object.
 
-   ```javascript
+   ```java
 	var beer = new Liquor();
 	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
 	beer.setDescription(applicationContext.getString(R.string.beer_description));
