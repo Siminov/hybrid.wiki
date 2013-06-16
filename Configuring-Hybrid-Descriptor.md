@@ -239,3 +239,13 @@ Return defines about data returned from handler.
 
 - _**type**_*:  Type of Returned Data. It is mandatory field.
 - _**description**_*:  Description about Return Data. It is optional field.
+
+
+> <b>Note</b>
+> - If you define Adapter in HybridDescriptor.si.xml file then define it in adapters TAG.
+> - If you Adapter in seprate xml file then specify Adapter file path in HybridDescriptor.si.xml file.
+
+###### Libraries Tag
+Library Descriptor Paths Needed Under This Database Descriptor.
+
+- Provide full package name under which LibraryDescriptor.si.xml file is placed.
