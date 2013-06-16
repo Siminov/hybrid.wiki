@@ -1,12 +1,9 @@
-Siminov handles all creation and initialization of database, it also provides API's to manually create database, based on schema defined in DatabaseDescriptor.si.xml file.
+Siminov provides APIs to create database, based on schema defined in DatabaseDescriptor.si.xml file.
 
-- _**API**_
+- _**API**_: Basically Use IDatabase Interface
 
 ```java
-	public class Database {
-		public static IDatabase createDatabase(DatabaseDesriptor) throws DatabaseException;
-	}
-
+	public void openOrCreate(final String path) throws DatabaseException;
 ```
 
 - _**Example**_: Manually Creating Database.
