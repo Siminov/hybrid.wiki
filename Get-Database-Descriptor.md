@@ -20,7 +20,6 @@
    ```
 
    - <b>Example:</b> Get Database Descriptor Object Which Contain Liquor Table
-
    ```javascript
 	  
 	try {
