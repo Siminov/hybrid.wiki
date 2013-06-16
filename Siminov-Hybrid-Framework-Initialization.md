@@ -53,3 +53,9 @@ public class Siminov extends DroidGap {
 					
 	}
 ```
+
+
+> <b>Note</b>
+> - If you use Siminov Hybrid Framework it is mandatory to register for Events.
+> - If you use only Siminov Native ORM it is not mandatory to register for Events.
+
