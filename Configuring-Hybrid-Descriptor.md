@@ -209,7 +209,7 @@ Hybrid Descriptor is one which describes properties required to map Web to Nativ
 ###### 1. Adapter Tag
 Adapter allows Web and Native to work together that is normally not possible because of incompatible Technologies. Adapter basically maps JavaScript to Native and vice-versa.
 
-- _**name**_*:  Name of Adapter. It is madatory field.
+- _**name**_*:  Name of Adapter. It is mandatory field.
 - _**description**_*: Description about Adapter. It is optional field.
 - _**type**_*: Type Of Adapter. It is mandatory field.
 
@@ -219,7 +219,23 @@ Adapter allows Web and Native to work together that is normally not possible bec
 - _**map_to**_*:  Name of Class (Web/Native) mapped to this adapter. It is not mandatory field.
 - _**cache**_*:  TRUE/FALSE: It says that adapter mapped to Class needs to be cached or not. It is optional field. Default is false.
      
-      - <b>Handler Tag</b>
 
+###### 2. Handler Tag
+Handler is one which handle request from WEB-TO-NATIVE or NATIVE-TO-WEB.
 
+- _**name**_*:  Name of Handler. It is mandatory field.
+- _**description**_*:  Description about Handler. It is optional field.
+- _**map_to**_*:  Name of Handler function which handles request from WEB-TO-NATIVE or NATIVE-TO-WEB.
 
+###### 3. Parameter
+Parameters are bacially arguments passed to handler.
+
+- _**name**_*:  Name of Parameter. It is mandatory field.
+- _**description**_*:  Description about Parameter. It is optional field.
+- _**type**_*:  Type of Parameter. It is mandatory field.
+
+######4. Return
+Return defines about data returned from handler.
+
+- _**type**_*:  Type of Returned Data. It is mandatory field.
+- _**description**_*:  Description about Return Data. It is optional field.
