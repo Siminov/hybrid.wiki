@@ -71,11 +71,11 @@ Application Descriptor is the one who connects application to Siminov Framework.
 ```
 
 > <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
-> - Get Properties - getProperties(): It will return all properties associated with Application Descriptor.
-> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
-> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
-> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Application Descriptor properties.
-> - Remove Property - removeProperty(Name of Property): It will remove property from Application Descriptor properties based on name provided.
+> - <b>Get Properties - getProperties():</b> It will return all properties associated with Application Descriptor.
+> - <b>Get Property - getProperty(Name of Property):</b> It will return property value associated with property name provided.
+> - <b>Contains Property - containsProperty(Name of Property):</b> It will return TRUE/FALSE whether property exists or not.
+> - <b>Add Property - addProperty(Name of Property, Value of Property ):</b> It will add new property to the  collection of Application Descriptor properties.
+> - <b>Remove Property - removeProperty(Name of Property):</b> It will remove property from Application Descriptor properties based on name provided.
 
 ## Application Descriptor Elements
 
@@ -115,10 +115,10 @@ It contains events associated with database operations. such as <b>databaseCreat
 - Application can implement these event handlers based on there requirement.
 
 > <b>Note</b>
-> - Event Handler can be define in both Native and Web.
-> - Native Event Handler: If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
-> - Web Event Handler: If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
-> - Both (Native/Web) Event Handler: If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
+> - <b>Event Handler:</b> It can be define in both Native and Web.
+> - <b>Native Event Handler:</b> If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
+> - <b>Web Event Handler:</b> If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
+> - <b>Both (Native/Web) Event Handler:</b> If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
 
 <br>
 > <b>Note</b>
