@@ -197,8 +197,7 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 	 			.fetch();
    ```
 
-   - Select Manually API
-
+   - 
    ```java
 	public ISelect select(String query) throws DatabaseException;
    ```
