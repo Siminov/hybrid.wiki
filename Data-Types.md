@@ -152,6 +152,32 @@ Based on java variable type siminov decides the data type of column.
 	</column>
 ```
 
+## JavaScript Data-Types
+
+- _**String**_: JavaScript String data type is converted to <b>TEXT</b> SQLite data type.
+
+```xml
+	<column variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">String</property>
+	</column>
+```
+
+- _**Number**_: JavaScript Number data type is converted to <b>REAL</b> SQLite data type.
+
+```xml
+	<column variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">Real</property>
+	</column>
+```
+
+- _**Boolean**_: JavaScript Boolean data type is converted to <b>NUMERIC</b> SQLite data type.
+
+```xml
+	<column variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">Boolean</property>
+	</column>
+```
+
 
 ## SQLite Data-Types
 
