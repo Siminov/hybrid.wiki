@@ -1,7 +1,7 @@
 ## 1. Get Database Descriptor API -  Native
    - 
    ```java
-          public DatabaseDescriptor getDatabaseDescriptor() throws DatabaseException;
+      public DatabaseDescriptor getDatabaseDescriptor() throws DatabaseException;
    ```
 
    - <b>Example:</b> Get Database Descriptor Object Which Contain Liquor Table
