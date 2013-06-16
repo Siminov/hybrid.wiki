@@ -26,6 +26,3 @@ Siminov provides APIs to create database, based on schema defined in DatabaseDes
 		//Log It.
 	}
 ```
-<br>
-> <b>Note</b>
-> - Generally database creation will be automatically handled by siminov, but you above snippet only when you want to handle manually.
