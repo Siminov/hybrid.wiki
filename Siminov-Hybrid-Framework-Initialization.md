@@ -1,1 +1,32 @@
-Hybrid
+Hybrid application is a combination of Native and Web. Siminov Hybrid Framework is build over Siminov Native ORM, therefore it provides both Web ORM as well as Native ORM features.
+
+> <b>Note</b>
+> If you are using Siminov Hybrid Framework then you don't have to explicitly initialize Siminov Native ORM because Hybrid will take care of that.
+
+
+Initializing Siminov Native Framework is a two way of initialization through Native and Web.
+- Intialize Siminov Hybrid From Native When Application Starts: Initialize Siminov Hybrid Framework by invoking initialize API of siminov.hybrid.Siminov class and provide ApplicationContext and WebView as a parameter to API. Internally Siminov Hybrid Framework will automatically initialize Siminov Native ORM.
+
+```xml
+public class Siminov extends DroidGap {
+
+	public void onCreate(Bundle savedInstanceState) { 
+
+		super.onCreate(savedInstanceState);
+		super.init();
+		super.appView.getSettings().setJavaScriptEnabled(true);
+
+		initializeSiminov();
+
+		super.loadUrl("file:///android_asset/www/home.html");
+
+	}
+
+
+	private void initializeSiminov() {
+		siminov.hybrid.Siminov.initialize(getApplicationContext(), this.appView);
+	}
+
+}
+
+```
