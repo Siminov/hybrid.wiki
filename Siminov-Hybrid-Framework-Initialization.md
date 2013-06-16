@@ -30,3 +30,26 @@ public class Siminov extends DroidGap {
 }
 
 ```
+
+- <b>Initialize Siminov Hybrid From Web When Device Get Ready:</b> Intialize Siminov Hybrid Framework by invoking initialize API of Siminov function, once Siminov gets initialized you will get a call back in firstTimeSiminovInitialized/siminovInitialized Event Handler.
+
+
+```javascript
+
+	//Register Siminov.initialize API For Device Ready Event. 
+	document.addEventListener("deviceready", Siminov.initialize, false);
+
+			
+	//Application Defined Event Handler. Once Siminov gets initialize this Event Handler will be invoked.
+	function SiminovEventHandler() {
+
+		this.firstTimeSiminovInitialized = function() {
+			//Siminov Initialized.
+		}
+			
+		this.siminovInitialized = function() {
+			//Siminov Initialized.
+		}
+					
+	}
+```
