@@ -217,14 +217,14 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 
 ## 2. Select API -  Web
    - a.
-   ```javascript
+   ```java
 	this.select = function();
    ```
 
      _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
 
 
-   ```javascript
+   ```java
 function ISelect(select) {
 
     return {
@@ -267,7 +267,7 @@ function ISelect(select) {
 
      _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
 
-   ```javascript
+   ```java
 function ISelectClause(clause) {
 
     return {
@@ -299,7 +299,7 @@ function ISelectClause(clause) {
 
    #### Example:  Select Liquor Where Type Equal To Rum.
    
-   ```javascript
+   ```java
       var liquorBrands = new LiquorBrand().select()
 				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
 				.fetch();
@@ -308,12 +308,12 @@ function ISelectClause(clause) {
    
 
    - b. 
-   ```javascript
+   ```java
 	this.select = function(query);
    ```
 
    #### Example:  Select Liquor Where Type Equal To Rum.
-   ```javascript
+   ```java
 	String query = "SELECT * FROM LIQUOR";
 	
 	var[] liquors = null;
