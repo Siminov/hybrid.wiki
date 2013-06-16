@@ -215,9 +215,9 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
    ```
 
 
-##2. Select API - Web
-   Database function provides following APIs to select tuples from table.
-
+## 2. Select API - Web
+   
+   -
    ```javascript
        this.select = function();
    ```
