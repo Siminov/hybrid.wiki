@@ -1,6 +1,5 @@
-Database class provides following API's to fetch tuples from table.
-
 ## 1. Select API -  Native
+Database class provides following API's to fetch tuples from table.
 
 - 
    ```java
