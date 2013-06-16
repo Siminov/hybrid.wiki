@@ -41,8 +41,8 @@
 ## 5. Database API's
 
 #### 5.1 Data Types
-- [Java - SQLite] (https://github.com/Siminov/android-hybrid/wiki/Java-to-SQLite-Data-Types)
-- [JavaScript - SQLite] (http://github.com/Siminov/android-hybrid/wiki/JavaScript-to-SQLite-Data-Types)
+- [Java - SQLite] (https://github.com/Siminov/android-hybrid/wiki/Data-Types)
+- [JavaScript - SQLite] (http://github.com/Siminov/android-hybrid/wiki/Data-Types)
 
 ### 5.3 Basic Database APS's
 - [Create Database] (https://github.com/Siminov/android-orm/wiki/Create-Database)
