@@ -216,3 +216,58 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 
 
    ```
+
+
+## Select API - Web
+Database function provides following APIs to select tuples from table.
+
+   ```javascript
+
+    this.select = function();
+
+   ```
+
+   - _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+
+
+   ```javascript
+function ISelect(select) {
+
+    return {
+
+        interfaceName : "ISelect",
+
+        distinct : select.distinct,
+
+        where : select.where,
+
+        whereClause : select.whereClause,
+
+        and : select.and,
+
+        or : select.or,
+
+        orderBy : select.orderBy,
+
+        ascendingOrderBy : select.ascendingOrderBy,
+
+        descendingOrderBy : select.descendingOrderBy,
+
+        limit : select.limit,
+
+        groupBy : select.groupBy,
+
+        having : select.having,
+
+        havingClause : select.havingClause,
+
+        columns : select.columns,
+
+        fetch : select.fetch
+
+    }
+
+}
+
+   ```
+
