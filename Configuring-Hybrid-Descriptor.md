@@ -216,5 +216,10 @@ Adapter allows Web and Native to work together that is normally not possible bec
       - _**WEB-TO-NATIVE**_: It says this adapter maps JavaScript functions to Native functions.
       - _**NATIVE-TO-WEB**_: It says this adapter maps Native functions to JavaScript functions.
 
+- _**map_to**_*:  Name of Class (Web/Native) mapped to this adapter. It is not mandatory field.
+- _**cache**_*:  TRUE/FALSE: It says that adapter mapped to Class needs to be cached or not. It is optional field. Default is false.
+     
+      - <b>Handler Tag</b>
+
 
 
