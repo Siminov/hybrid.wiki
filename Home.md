@@ -58,16 +58,16 @@
 - [Delete] (https://github.com/Siminov/android-hybrid/wiki/Delete)
 
 #### 5.3 Database Utils API's
-- [Get Database Descriptor] (https://github.com/Siminov/android-orm/wiki/Get-Database-Descriptor)
-- [Get Database Mapping Descriptor] (https://github.com/Siminov/android-orm/wiki/Get-Database-Mapping-Descriptor)
-- [Get Table Name] (https://github.com/Siminov/android-orm/wiki/Get-Table-Name)
-- [Get Column Names] (https://github.com/Siminov/android-orm/wiki/Get-Column-Names)
-- [Get Column Values] (https://github.com/Siminov/android-orm/wiki/Get-Column-Values)
-- [Get Column Types] (https://github.com/Siminov/android-orm/wiki/Get-Column-Types)
-- [Get Primary Keys] (https://github.com/Siminov/android-orm/wiki/Get-Primary-Keys)
-- [Get Mandatory Fields] (https://github.com/Siminov/android-orm/wiki/Get-Mandatory-Fields)
-- [Get Unique Fields] (https://github.com/Siminov/android-orm/wiki/Get-Unique-Fields)
-- [Get Foreign Keys] (https://github.com/Siminov/android-orm/wiki/Get-Foreign-Keys)
+- [Get Database Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Get-Database-Descriptor)
+- [Get Database Mapping Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Get-Database-Mapping-Descriptor)
+- [Get Table Name] (https://github.com/Siminov/android-hybrid/wiki/Get-Table-Name)
+- [Get Column Names] (https://github.com/Siminov/android-hybrid/wiki/Get-Column-Names)
+- [Get Column Values] (https://github.com/Siminov/android-hybrid/wiki/Get-Column-Values)
+- [Get Column Types] (https://github.com/Siminov/android-hybrid/wiki/Get-Column-Types)
+- [Get Primary Keys] (https://github.com/Siminov/android-hybrid/wiki/Get-Primary-Keys)
+- [Get Mandatory Fields] (https://github.com/Siminov/android-hybrid/wiki/Get-Mandatory-Fields)
+- [Get Unique Fields] (https://github.com/Siminov/android-hybrid/wiki/Get-Unique-Fields)
+- [Get Foreign Keys] (https://github.com/Siminov/android-hybrid/wiki/Get-Foreign-Keys)
 
 #### 5.4 Database Aggregation API's
 - [Count] (https://github.com/Siminov/android-orm/wiki/Count)
