@@ -5,7 +5,7 @@ There are two ways to create index.
 ```xml
 <database-mapping>
 
-	<table table_name="LIQUOR" class_name="siminov.orm.template.model.Liquor">
+	<table table_name="LIQUOR" class_name="Liquor">
 
 		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
 			<column>HISTORY</column>
