@@ -1,4 +1,4 @@
-Annotation is another way to do ORM, it maps POJO class to database table.
+Annotation is another way to do ORM, it maps Java POJO class to database table.
 (Annotations provide data about a program that is not part of the program itself. They
 have no direct eect on the operation of the code they annotate)
 
