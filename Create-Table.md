@@ -5,7 +5,7 @@ Using these APIs you can create table in database.
 
 There are three ways to create table in database.
 
-## 1. Defining table structure using DatabaseMappingDescriptor.si.xml file
+#### 1. Defining table structure using DatabaseMappingDescriptor.si.xml file
 
 - _**Example: Siminov Hybrid Template Application - Liquor.si.xml**_
 ```xml
@@ -56,7 +56,7 @@ There are three ways to create table in database.
 
 ```
 
-## 2. Defining table structure using Annotations
+#### 2. Defining table structure using Annotations
 
 - _**Example: Siminov Hybrid Template Application - Liquor Class**_
 
@@ -101,7 +101,7 @@ public class Liquor extends Database implements Serializable {
 }
 ```
 
-## 3. Creating table programmatically
+#### 3. Creating table programmatically
 
 - _**Example: Siminov Hybrid Template Application - Creating Liquor Table**_
 
