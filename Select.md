@@ -197,7 +197,6 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
    ```
 
    ***
-   - 
    ```java
 	public ISelect select(String query) throws DatabaseException;
    ```
