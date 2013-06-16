@@ -10,85 +10,25 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 > - <b>Both (Native/Web) Event Handler:</b> If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically accume same name for it.
 
 ***
-<b>ISiminov</b>: It provide API's related to life cycle of Siminov Framework
+<b>IDatabase</b>: It provide API's related to database operations.
 
 ```java
-public interface ISiminovEvents {
+public interface IDatabaseEvents {
 
-	public void firstTimeSiminovInitialized();
+	public void databaseCreated(final DatabaseDescriptor databaseDescriptor);
 
-	public void siminovInitialized();
+	public void databaseDropped(final DatabaseDescriptor databaseDescriptor);
 
-	public void siminovStopped();
+
+	public void tableCreated(final DatabaseMappingDescriptor databaseMapping);
+
+	public void tableDropped(final DatabaseMappingDescriptor databaseMapping);
+
+
+	public void indexCreated(final DatabaseMappingDescriptor databaseMapping, Index index);
+
+	public void indexDropped(final DatabaseMappingDescriptor databaseMapping, Index index);
+	
 }
 ```
 
-###### 1. First Time Siminov Initialized - firstTimSiminovInitialized()
-It is triggered when siminov is initialized for first time. In this you can perform tasks which are related to initialization of things only first time of application starts.
-
-- Example: Preparing initial data for application, which is required by application in its life
-time, Since it is to be done only once, therefore we will use <i>firstTimeSiminovInitialized</i> API.
-
-```java
-public void firstTimeSiminovInitialized() {
-	new DatabaseUtils().prepareData();
-}
-```
-
-> <b>Note</b>
-> - This API will be triggered only once when siminov is initialized first time.
-
-
-###### 2. Siminov Initialized - siminovInitialized()
-It is triggered whenever siminov is initialized.
-
-> <b>Note</b>
-> - This doesn't gets triggered when siminov is first time initialized, instead of this <i>firstTimeSiminovInitialized</i> API will be triggered.
-
-
-###### 3. Siminov Stopped - siminovStopped()
-It is triggered when siminov is shutdown.
-
-#### Example: Siminov Hybrid Template Application - ISiminov Native Event Handler
-
-```java
-
-public class SiminovEventHandler implements ISiminovEvents {
-
-	public void firstTimeSiminovInitialized() {
-		//First Time Siminov Initialized.
-	}
-
-	public void siminovInitialized() {
-		//Siminov Initialized.
-	}
-
-	public void siminovStopped() {
-		//Siminov Stopped.
-	}
-
-}
-```
-
-####Example: Siminov Hybrid Template Application - ISiminov Web Event Handler
-
-```javascript
-function SiminovEventHandler() {
-
-    this.firstTimeSiminovInitialized = function() {
-		//First Time Siminov Initialized.
-    }
-
-
-    this.siminovInitialized = function() {
-		//Siminov Initialized.
-    }
-
-
-    this.siminovStopped = function() {
-        //Siminov Stopped.
-    }
-
-}
-
-```
