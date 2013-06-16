@@ -254,6 +254,13 @@ record does not need to be stored multiple times in the relating table.
 
 - _**refer_to**_*: Class name of mapped variable. It is mandatory field.
 
+> <b>Note</b>
+> - Class can define in both Native and Web.
+> - Native Class: If you have mapped POJO class in Native then specify Java class path and name in refer_to TAG.
+> - Web Class: If you have mapped POJO class in Web then specify only JavaScript function name in refer_to TAG.
+> - Both (Native/Web) Class: If you have mapped POJO class in both Native and Web then specify full Java class path and name in refer_to TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
+
+
 - _**on_update**_*: <i>cascade/restrict/no action/set null/set_default</b>. It defines action needs to be done, when update occur.
 
 - _**on_delete**_*: <i>cascade/restrict/no action/set null/set_default</b>. It defines action needs to be done, when delete occur.
