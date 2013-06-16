@@ -4,7 +4,7 @@
 	public ISelect select() throws DatabaseException;
    ```
 
-   - _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+     _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
 
    ```java
 
@@ -111,7 +111,7 @@ public interface ISelect {
 
    ```
 
-   - _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+     _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
 
    ```java
 public interface ISelectClause {
