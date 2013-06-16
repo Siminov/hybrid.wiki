@@ -5,7 +5,7 @@
    ```
    Returns the minimum based on column name provided.
    
-   _**IMinimum**_: Exposes API's to returns the minimum non-NULL value of all values in the group. The minimum value is the first non-NULL value that would appear in an ORDER BY of the column. Aggregate min() returns NULL if and only if there are no non-NULL values in the group.
+   _**IMin**_: Exposes API's to returns the minimum non-NULL value of all values in the group. The minimum value is the first non-NULL value that would appear in an ORDER BY of the column. Aggregate min() returns NULL if and only if there are no non-NULL values in the group.
 
    ```java
 public interface IMin {
@@ -32,7 +32,7 @@ public interface IMin {
 
    ```
 
-   _**IMinimumClause**_: Exposes API's to provide condition on where clause to calculate minimum.
+   _**IMinClause**_: Exposes API's to provide condition on where clause to calculate minimum.
    ```java
 public interface IMinClause {
 
@@ -79,7 +79,7 @@ public interface IMinClause {
    ```
    Returns the minimum based on column name provided.
    
-   _**IMinimum**_: Exposes API's to returns the minimum non-NULL value of all values in the group. The minimum value is the first non-NULL value that would appear in an ORDER BY of the column. Aggregate min() returns NULL if and only if there are no non-NULL values in the group.
+   _**IMin**_: Exposes API's to returns the minimum non-NULL value of all values in the group. The minimum value is the first non-NULL value that would appear in an ORDER BY of the column. Aggregate min() returns NULL if and only if there are no non-NULL values in the group.
 
    ```java
 function IMin(select) {
@@ -111,7 +111,7 @@ function IMin(select) {
 }
    ```
 
-   _**IMinimumClause**_: Exposes API's to provide condition on where clause to calculate minimum.
+   _**IMinClause**_: Exposes API's to provide condition on where clause to calculate minimum.
    ```java
 function IMinClause(clause) {
 
