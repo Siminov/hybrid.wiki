@@ -134,3 +134,73 @@ public interface IDeleteClause {
 
    ```
 
+## 2. Delete API -  Web
+   - 
+   ```javascript
+          this.delete = function();
+   ```
+
+   _**IDelete**_
+   ```javascript
+
+function IDelete(select) {
+
+	return {
+	
+		interfaceName : "IDelete",
+		
+		where : select.where,
+		
+		whereClause : select.whereClause,
+		
+		and : select.and,
+		
+        or : select.or,
+
+        execute : select.execute
+		
+	}
+
+}
+   ```
+
+   _**IDeleteClause**_
+
+   ```java
+function IDeleteClause(clause) {
+
+    return {
+
+        interfaceName : "IDeleteClause",
+
+        equalTo : clause.equalTo,
+
+        notEqualTo : clause.notEqualTo,
+
+        greaterThan : clause.greaterThan,
+
+        greaterThanEqual : clause.greaterThanEqual,
+
+        lessThan : clause.lessThan,
+
+        lessThanEqual : clause.lessThanEqual,
+
+        between : clause.between,
+
+        like : clause.like,
+
+        'in' : clause['in']
+
+    }
+
+}
+   ```
+
+   - <b>Example</b> Siminov Hybrid Template Application
+
+   ```java
+
+	var liquor = new Liquor();
+	liquor.delete().execute();
+
+   ```
