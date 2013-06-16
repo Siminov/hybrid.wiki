@@ -34,8 +34,8 @@
 
 ## 4. Event Notifiers
 
-- [ISiminov Events] (https://github.com/Siminov/android-orm/wiki/ISiminov-Event)
-- [IDatabase Events] (https://github.com/Siminov/android-orm/wiki/IDatabase-Event)
+- [ISiminov Events] (https://github.com/Siminov/android-hybrid/wiki/ISiminov-Event)
+- [IDatabase Events] (https://github.com/Siminov/android-hybrid/wiki/IDatabase-Event)
 
 
 ## 5. Database API's
