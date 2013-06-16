@@ -215,9 +215,10 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
    ```
 
 
-## 2. Select API - Web
-   ```javascript
-        this.select = function();
+## 2. Select API -  Web
+   - 
+   ```java
+	public ISelect select() throws DatabaseException;
    ```
 
    - _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
