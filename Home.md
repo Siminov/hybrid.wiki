@@ -99,9 +99,9 @@
 
 ## 7. Database Layer
 
-- [IDatabase Interface] (https://github.com/Siminov/android-orm/wiki/IDatabase-Interface)
-- [IDataTypeHandler Interface] (https://github.com/Siminov/android-orm/wiki/IDataTypeHandler-Interface)
-- [IQueryBuilder Interface] (https://github.com/Siminov/android-orm/wiki/IQueryBuilder-Interface)
+- [IDatabase Interface] (https://github.com/Siminov/android-hybrid/wiki/IDatabase-Interface)
+- [IDataTypeHandler Interface] (https://github.com/Siminov/android-hybrid/wiki/IDataTypeHandler-Interface)
+- [IQueryBuilder Interface] (https://github.com/Siminov/android-hybrid/wiki/IQueryBuilder-Interface)
 
 ## 7. Handling Libraries
 
