@@ -105,9 +105,9 @@
 
 ## 7. Handling Libraries
 
-- [Setting Up A Library Project] (https://github.com/Siminov/android-orm/wiki/Setting-Up-A-Library-Project)
-- [Referencing A Library Project] (https://github.com/Siminov/android-orm/wiki/Referencing-A-Library-Project)
-- [Configure Application With Library] (https://github.com/Siminov/android-orm/wiki/Configure-Application-With-Library)
+- [Setting Up A Library Project] (https://github.com/Siminov/android-hybrid/wiki/Setting-Up-A-Library-Project)
+- [Referencing A Library Project] (https://github.com/Siminov/android-hybrid/wiki/Referencing-A-Library-Project)
+- [Configure Application With Library] (https://github.com/Siminov/android-hybrid/wiki/Configure-Application-With-Library)
 
 ## 8. Exceptions
 - [Siminov Exception] (https://github.com/Siminov/android-orm/wiki/Siminov-Exception)
