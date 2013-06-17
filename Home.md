@@ -110,9 +110,9 @@
 - [Configure Application With Library] (https://github.com/Siminov/android-hybrid/wiki/Configure-Application-With-Library)
 
 ## 8. Exceptions
-- [Siminov Exception] (https://github.com/Siminov/android-orm/wiki/Siminov-Exception)
-- [Deployment Exception] (https://github.com/Siminov/android-orm/wiki/Deployment-Exception)
-- [Database Exception] (https://github.com/Siminov/android-orm/wiki/Database-Exception)
+- [Siminov Exception] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Exception)
+- [Deployment Exception] (https://github.com/Siminov/android-hybrid/wiki/Deployment-Exception)
+- [Database Exception] (https://github.com/Siminov/android-hybrid/wiki/Database-Exception)
 
 ## 9. Siminov Architecture
 
