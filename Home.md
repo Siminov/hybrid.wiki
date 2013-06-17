@@ -114,14 +114,6 @@
 - [Deployment Exception] (https://github.com/Siminov/android-hybrid/wiki/Deployment-Exception)
 - [Database Exception] (https://github.com/Siminov/android-hybrid/wiki/Database-Exception)
 
-## 9. Siminov Architecture
-
-- [Deployment Layer] (https://github.com/Siminov/android-orm/wiki/Deployment-Layer)
-- [Resources Layer] (https://github.com/Siminov/android-orm/wiki/Resources-Layer)
-- [Database Layer] (https://github.com/Siminov/android-orm/wiki/Database-Layer)
-- [Model And Annotation Layer] (https://github.com/Siminov/android-orm/wiki/Model-and-Annotation-Layer)
-- [Parser Layer] (https://github.com/Siminov/android-orm/wiki/Parser-Layer)
-- [Utils Layer] (https://github.com/Siminov/android-orm/wiki/Utils-Layer)
 
 
 [![githalytics.com alpha](https://cruel-carlota.pagodabox.com/7a4fa4337bbaef7efea367892bcc7e12 "githalytics.com")](http://githalytics.com/Siminov/android-orm)
