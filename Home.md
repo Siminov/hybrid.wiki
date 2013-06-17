@@ -95,7 +95,7 @@
 
 ## 6. Database Encryption
 
-- [SQLCipher] (https://github.com/Siminov/android-orm/wiki/SQLCipher)
+- [SQLCipher] (https://github.com/Siminov/android-hybrid/wiki/SQLCipher)
 
 ## 7. Database Layer
 
