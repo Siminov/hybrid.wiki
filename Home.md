@@ -84,14 +84,14 @@
 - [End Transaction] (https://github.com/Siminov/android-hybrid/wiki/End-Transaction)
 
 #### 5.6 Handling Database Relationship's
-- [One to One] (https://github.com/Siminov/android-orm/wiki/One-to-One)
-- [One to Many] (https://github.com/Siminov/android-orm/wiki/One-to-Many)
-- [Many to One] (https://github.com/Siminov/android-orm/wiki/Many-to-One)
-- [Many to Many] (https://github.com/Siminov/android-orm/wiki/Many-to-Many)
+- [One to One] (https://github.com/Siminov/android-hybrid/wiki/One-to-One)
+- [One to Many] (https://github.com/Siminov/android-hybrid/wiki/One-to-Many)
+- [Many to One] (https://github.com/Siminov/android-hybrid/wiki/Many-to-One)
+- [Many to Many] (https://github.com/Siminov/android-hybrid/wiki/Many-to-Many)
 
 
 #### 5.7 Making Transaction Thread Safe
-- [How It Works] (https://github.com/Siminov/android-orm/wiki/Making-Transaction-Thread-Safe)
+- [How It Works] (https://github.com/Siminov/android-hybrid/wiki/Making-Transaction-Thread-Safe)
 
 ## 6. Database Encryption
 
