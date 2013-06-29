@@ -7,7 +7,7 @@ Hybrid application is a combination of Native and Web. Siminov Hybrid Framework 
 Initializing Siminov Native Framework is a two way of initialization through Native and Web.
 - <b>Intialize Siminov Hybrid From Native When Application Starts:</b> Initialize Siminov Hybrid Framework by invoking initialize API of siminov.hybrid.Siminov class and provide ApplicationContext and WebView as a parameter to API. Internally Siminov Hybrid Framework will automatically initialize Siminov Native ORM.
 
-```xml
+```java
 public class Siminov extends DroidGap {
 
 	public void onCreate(Bundle savedInstanceState) { 
@@ -19,16 +19,29 @@ public class Siminov extends DroidGap {
 		initializeSiminov();
 
 		super.loadUrl("file:///android_asset/www/home.html");
-
+		
 	}
 
 
 	private void initializeSiminov() {
-		siminov.hybrid.Siminov.initialize(getApplicationContext(), this.appView);
+
+		IInitializer initializer = siminov.hybrid.Siminov.initialize();
+		
+		initializer.addParameter(getApplicationContext());
+		initializer.addParameter(super.appView);
+		initializer.addParameter((Activity) this);
+		
+		initializer.start();
+		
 	}
 
+	public void onDestroy() {
+		super.onDestroy();
+		
+		System.exit(RESULT_OK);
+	}
+	
 }
-
 ```
 
 - <b>Initialize Siminov Hybrid From Web When Device Get Ready:</b> Intialize Siminov Hybrid Framework by invoking initialize API of Siminov function, once Siminov gets initialized you will get a call back in firstTimeSiminovInitialized/siminovInitialized Event Handler.
@@ -58,4 +71,3 @@ public class Siminov extends DroidGap {
 > <b>Note</b>
 > - If you use Siminov Hybrid Framework it is mandatory to register for Events.
 > - If you use only Siminov Native ORM it is not mandatory to register for Events.
-
