@@ -18,7 +18,10 @@ public class ApplicationSiminov extends Application {
 	}
 	
 	private void initializeSiminov() {
-		siminov.orm.Siminov.initialize(this);
+                IInitializer initializer = siminov.orm.Siminov.initialize();
+                initializer.addParameter(this);
+
+                initializer.start();
 	}
 }
 ```
@@ -37,7 +40,10 @@ public class HomeActivity extends Activity {
 	}
 
 	private void initializeSiminov() {
-		siminov.orm.Siminov.initialize(getApplicationContext());
+                IInitializer initializer = siminov.orm.Siminov.initialize();
+                initializer.addParameter(getApplicationContext());
+
+                initializer.start();
 	}
 }
 ```
@@ -50,6 +56,23 @@ public class HomeActivity extends Activity {
 > <b>Note</b>
 > - Application should call <i>siminov.orm.Siminov</i> initialize only once in the life time of application.
 > - Once Siminov initialize it can not be re initialized.
+
+## IInitializer Interface
+siminov.orm.Siminov.initialize() API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
+
+
+```java
+
+public interface IInitializer {
+
+	public void addParameter(Object object);
+	
+	public void start();
+	
+}
+
+```
+
 
 ## Steps Performed While Initializing <b>Siminov Native ORM Framework</b>
 #### 1. Database Creation
