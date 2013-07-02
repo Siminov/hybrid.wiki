@@ -4,13 +4,13 @@
 
 ***
 
-![Extract Siminov Build] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_hybrid_build_extract.png)
+![Extract Siminov Build] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_build_extract.png)
 
 ***
 
 ***
 
-![After Extracting Siminov Hybrid Build] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_hybrid_build_extracted.png)
+![After Extracting Siminov Hybrid Build] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_build_extracted.png)
 
 ***
 
@@ -18,7 +18,7 @@
 
 ***
 
-![After Extracting Siminov Hybrid Build] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_siminov_jars.png)
+![After Extracting Siminov Hybrid Build] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_siminov_jars.png)
 
 ***
 
@@ -26,7 +26,7 @@
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_siminov_js_to_application_assets.png)
+![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_siminov_js_to_application_assets.png)
 
 ***
 
@@ -34,7 +34,7 @@
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_hybrid_template_application_include_siminov_js_to_application_view.png)
+![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_include_siminov_js_to_application_view.png)
 
 ***
 
@@ -50,7 +50,7 @@
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_cordova_jar.png)
+![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_cordova_jar.png)
 
 ***
 
@@ -58,6 +58,6 @@
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_hybrid_template_application_include_cordova_into_project.png)
+![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_include_cordova_into_project.png)
 
 ***
