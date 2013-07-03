@@ -25,6 +25,9 @@
 - [Configuring Library Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Library-Descriptor)
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Mapping-Descriptor)
 - [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Mapping-Descriptor----Using-Annotation)
+- [Configuring Hybrid Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Hybrid-Descriptor)
+
+
 
 ## 3. Siminov Initialization
 
