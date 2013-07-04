@@ -98,26 +98,26 @@
 #### 5.7 Making Transaction Thread Safe
 - [How It Works] (https://github.com/Siminov/android-hybrid/wiki/Making-Transaction-Thread-Safe)
 
-## Siminov Adapter
+## 6. Siminov Adapter
 - [Using Siminov Adapter] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Adapter)
 
-## 6. Database Encryption
+## 7. Database Encryption
 
 - [SQLCipher] (https://github.com/Siminov/android-hybrid/wiki/SQLCipher)
 
-## 7. Database Layer
+## 8. Database Layer
 
 - [IDatabase Interface] (https://github.com/Siminov/android-hybrid/wiki/IDatabase-Interface)
 - [IDataTypeHandler Interface] (https://github.com/Siminov/android-hybrid/wiki/IDataTypeHandler-Interface)
 - [IQueryBuilder Interface] (https://github.com/Siminov/android-hybrid/wiki/IQueryBuilder-Interface)
 
-## 7. Handling Libraries
+## 9. Handling Libraries
 
 - [Setting Up A Library Project] (https://github.com/Siminov/android-hybrid/wiki/Setting-Up-A-Library-Project)
 - [Referencing A Library Project] (https://github.com/Siminov/android-hybrid/wiki/Referencing-A-Library-Project)
 - [Configure Application With Library] (https://github.com/Siminov/android-hybrid/wiki/Configure-Application-With-Library)
 
-## 8. Exceptions
+## 10. Exceptions
 - [Siminov Exception] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Exception)
 - [Deployment Exception] (https://github.com/Siminov/android-hybrid/wiki/Deployment-Exception)
 - [Database Exception] (https://github.com/Siminov/android-hybrid/wiki/Database-Exception)
