@@ -98,6 +98,9 @@
 #### 5.7 Making Transaction Thread Safe
 - [How It Works] (https://github.com/Siminov/android-hybrid/wiki/Making-Transaction-Thread-Safe)
 
+## Siminov Adapter
+- [Using Siminov Adapter] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Adapter)
+
 ## 6. Database Encryption
 
 - [SQLCipher] (https://github.com/Siminov/android-hybrid/wiki/SQLCipher)
