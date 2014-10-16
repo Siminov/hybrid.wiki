@@ -1,15 +1,14 @@
 Database Mapping Descriptor is one which does ORM, it maps Java/JavaScript POJO class to database table.
 
 ```xml
-				<!-- Design Of DatabaseMappingDescriptor.si.xml -->
-
-<database-mapping>
+		<!-- Design Of DatabaseMappingDescriptor.si.xml -->
+<database-mapping-descriptor>
 
     <!-- General Properties Of Table And Class -->
     
 	    <!-- TABLE_NAME: Mandatory Field -->
 	    <!-- CLASS_NAME: Mandatory Field -->
-	<table table_name="name_of_table" class_name="mapped_pojo_java_class_name/mapped_pojo_javascript_class_name">
+	<entity table_name="name_of_table" class_name="mapped_pojo_java_class_name/mapped_pojo_javascript_class_name">
 		
 	    <!-- Column Properties Required Under This Table -->
 	    
@@ -17,7 +16,7 @@ Database Mapping Descriptor is one which does ORM, it maps Java/JavaScript POJO 
 		
 			<!-- VARIABLE_NAME: Mandatory Field -->
 			<!-- COLUMN_NAME: Mandatory Field -->
-		<column variable_name="class_variable_name" column_name="column_name_of_table">
+		<attribute variable_name="class_variable_name" column_name="column_name_of_table">
 		    
 			    <!-- Mandatory Field -->
 			<property name="type">java_variable_data_type/javascript_variable_data_type</property>
@@ -37,7 +36,7 @@ Database Mapping Descriptor is one which does ORM, it maps Java/JavaScript POJO 
 				<!-- Optional Field -->
 			<property name="default">default_value_of_column (Eg: 0.1)</property>
 		
-		</column>		
+		</attribute>		
 
 		
 		
@@ -54,7 +53,7 @@ Database Mapping Descriptor is one which does ORM, it maps Java/JavaScript POJO 
 		
 		<!-- Map Relationship Properties -->
 				
-		<!-- Optional Field -->	
+		<!-- Optional Field's -->	
 		<relationships>
 		    
 			    <!-- REFER: Mandatory Field -->
@@ -65,7 +64,7 @@ Database Mapping Descriptor is one which does ORM, it maps Java/JavaScript POJO 
 				<property name="load">true/false</property>
 			</one-to-one>		
 			
-			    <!-- REFER: Mandatory Field -->
+				<!-- REFER: Mandatory Field -->
 			    <!-- REFER_TO: Mandatory Field -->
 			<one-to-many refer="class_variable_name" refer_to="map_to_pojo_java_class_name/map_to_pojo_javascript_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
 					
@@ -73,7 +72,7 @@ Database Mapping Descriptor is one which does ORM, it maps Java/JavaScript POJO 
 				<property name="load">true/false</property>
 			</one-to-many>		
 
-		            <!-- REFER: Mandatory Field -->
+				<!-- REFER: Mandatory Field -->
 			    <!-- REFER_TO: Mandatory Field -->
 			<many-to-one refer="class_variable_name" refer_to="map_to_pojo_java_class_name/map_to_pojo_javascript_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
 					
@@ -81,7 +80,7 @@ Database Mapping Descriptor is one which does ORM, it maps Java/JavaScript POJO 
 				<property name="load">true/false</property>
 			</many-to-one>		
 
-			    <!-- REFER: Mandatory Field -->
+				<!-- REFER: Mandatory Field -->
 			    <!-- REFER_TO: Mandatory Field -->
 			<many-to-many refer="class_variable_name" refer_to="map_to_pojo_java_class_name/map_to_pojo_javascript_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
 					
@@ -91,66 +90,63 @@ Database Mapping Descriptor is one which does ORM, it maps Java/JavaScript POJO 
 									
 		</relationships>
 
-	</table>
+	</entity>
 
-</database-mapping>
-
+</database-mapping-descriptor>
 
 ```
 
 
 ```xml
-		<!-- Example: DatabaseMappingDescriptor.si.xml Of Siminov Hybrid Template -->
 
-<database-mapping>
+<database-mapping-descriptor>
 
-	<table table_name="LIQUOR" class_name="Liquor">
+	<entity table_name="LIQUOR" class_name="Liquor">
 		
-		<column variable_name="liquorType" column_name="LIQUOR_TYPE">
-			<property name="type">TEXT</property>
+		<attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
+			<property name="type">String</property>
 			<property name="primary_key">true</property>
 			<property name="not_null">true</property>
 			<property name="unique">true</property>
-		</column>		
+		</attribute>		
 
-		<column variable_name="description" column_name="DESCRIPTION">
-			<property name="type">TEXT</property>
-		</column>
+		<attribute variable_name="description" column_name="DESCRIPTION">
+			<property name="type">String</property>
+		</attribute>
 
-		<column variable_name="history" column_name="HISTORY">
-			<property name="type">TEXT</property>
-		</column>
+		<attribute variable_name="history" column_name="HISTORY">
+			<property name="type">String</property>
+		</attribute>
 
-		<column variable_name="link" column_name="LINK">
-			<property name="type">TEXT</property>
+		<attribute variable_name="link" column_name="LINK">
+			<property name="type">String</property>
 			<property name="default">www.wikipedia.org</property>
-		</column>
+		</attribute>
 
-		<column variable_name="alcholContent" column_name="ALCHOL_CONTENT">
-			<property name="type">TEXT</property>
-		</column>
+		<attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
+			<property name="type">String</property>
+		</attribute>
 
 		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-			<column>HISTORY</column>
+			<attribute>HISTORY</attribute>
 		</index>
 
 		<relationships>
 
 		    <one-to-many refer="liquorBrands" refer_to="LiquorBrand" on_update="cascade" on_delete="cascade">
 				<property name="load">true</property>
-		    </one-to-many>		
-		    
-		</relationships>
+			</one-to-many>		
+	
+   		</relationships>
 											
-	</table>
+	</entity>
 
-</database-mapping>		
-
+</database-mapping-descriptor>		
 ```
 
 ## Database Mapping Descriptor Elements
 
-###### 1. Table Tag
+###### 1. Entity Tag
 It map database table to its corresponding POJO class.
 
 - _**table_name**_*: Name of table. It is mandatory field.
@@ -162,13 +158,13 @@ It map database table to its corresponding POJO class.
 > - <b>Web Class:</b> If you have mapped POJO class is in Web then use JavaScript to define class. Specify only JavaScript Function name in class_name TAG.
 > - <b>Both (Native/Web) Class:</b> If you mapped POJO class is in both Native and Web then both Java and JavaScript to define classes. Specify full Java class path and name in class_name TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
-###### 2. Column Tag
+###### 2. Attribute Tag
 It map database table column to its corresponding variable of POJO class.
 
 - _**column_name**_*: Name of column. It is mandatory field.
 - _**variable_name**_*: Name of variable. It is mandatory field.
 
-<p><b>Properties Of Column Tag</b>
+<p><b>Properties Of Attribute Tag</b>
 - _**type**_*: Variable data type. It is mandatory property.
 
 For more details see Data Type section of this developer guide.
