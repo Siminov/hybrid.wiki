@@ -20,8 +20,20 @@ public class ConnectionException extends Exception {
 
 ```javascript
 
-function ConnectionException() {
+function ConnectionException(className, methodName, message) {
+	
+	this.getClassName = function() { }
+	
+	this.setClassName = function(className) { }
+	
+	this.getMethodName = function() { }
+	
+	this.setMethodName = function(className) { }
 
+	this.getMessage = function() { }
+	
+	this.setMessage = function(message) { }
+	
 }
 
 ```
