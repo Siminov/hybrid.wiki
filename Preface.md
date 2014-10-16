@@ -2,7 +2,7 @@ A hybrid application, by definition is derived from a combination of technologie
 
 In hybrid environment, it is very difficult to handle database and web service calls. Siminov makes application developer life easy by mapping JavaScript/Java objects to relational database and handling all web service calls using the native container capability.
 
-> Note: While having a strong background in SQL and Web Service is not required to use Siminov Framework, having a basic understanding of the concepts can greatly help you understand Siminov more fully and quickly. Probably the single best background is an understanding of data modeling and web service principles. You might want to consider these resources as a good starting point: \url{http://en.wikipedia.org/wiki/Data_modeling} and \url{http://en.wikipedia.org/wiki/Representational_state_transfer}
+> Note: While having a strong background in SQL and Web Service is not required to use Siminov Framework, having a basic understanding of the concepts can greatly help you understand Siminov more fully and quickly. Probably the single best background is an understanding of data modeling and web service principles. You might want to consider these resources as a good starting point: http://en.wikipedia.org/wiki/Data_modeling and http://en.wikipedia.org/wiki/Representational_state_transfer.
 
 <p>
 Siminov Hybrid Framework is a combination of ORM and Connect Framework which handles both database and web service calls. 
@@ -14,20 +14,29 @@ Siminov Hybrid Framework is a combination of ORM and Connect Framework which han
 
 
 ### Get Involved
-Use Siminov and report any bugs or issues you find. Try your hand at fixing some bugs or implementing enhancements. Engage with the community using mailing lists, forums, IRC, or other ways listed at (https://github.com/Siminov). Help improve or translate this documentation. Contact us on the developer mailing list if you have interest. Spread the word. Let the rest of your organization know about the benefits of Siminov Framework.
+Use Siminov and report any bugs or issues you find. Try your hand at fixing some bugs or implementing enhancements. Engage with the community using mailing lists, forums, IRC, or other ways listed at https://github.com/Siminov. Help improve or translate this documentation. Contact us on the developer mailing list if you have interest. Spread the word. Let the rest of your organization know about the benefits of Siminov Framework.
 
 
-###### Siminov Native ORM
+###### Siminov Native ORM Framework
 * [Web Site](https://siminov.github.io.com/android-orm)
 * [Github Website] (https://github.com/Siminov/android-orm)
 * [Wiki] (https://github.com/Siminov/android-orm/wiki)
 * [Issue Tracker] (https://github.com/Siminov/android-orm/issues)
+
+
+###### Siminov Native Connect Framework
+* [Web Site](https://siminov.github.io.com/android-connect)
+* [Github Website] (https://github.com/Siminov/android-connect)
+* [Wiki] (https://github.com/Siminov/android-connect/wiki)
+* [Issue Tracker] (https://github.com/Siminov/android-connect/issues)
+
 
 ###### Siminov Hybrid ORM Framework
 * [Web Site] (https://siminov.github.io.com/android-hybrid)
 * [Github Website] (https://github.com/Siminov/android-hybrid)
 * [Wiki] (https://github.com/Siminov/android-hybrid/wiki)
 * [Issue Tracker] (https://github.com/Siminov/android-hybrid/issues)
+
 
 ### Getting Started Guide
 New users may want to first look through the Siminov Getting Started Guide for basic information as well as tutorials. Even seasoned veterans may want to considering perusing the sections pertaining to build artifacts for any changes.
