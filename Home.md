@@ -36,7 +36,6 @@
 - [Siminov Native ORM Framework] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Native-ORM-Framework-Initialization)
 - [Siminov Native Connect Framework] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Connect-Framework-Initialization)
 - [Siminov Hybrid Framework] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Hybrid-Framework-Initialization)
-- [Lazy Initialization VS Initial Initialization] (http://github.com/Siminov/android-hybrid/wiki/Lazy-Initialization-VS-Initial-Initialization)
 - [Handling Multiple Schema's] (https://github.com/Siminov/android-hybrid/wiki/Handling-Multiple-Schema's)
 
 
