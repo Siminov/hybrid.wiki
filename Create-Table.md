@@ -11,7 +11,7 @@ Database class also provides API to create table programmatically:
 
 - API: Create table programmatically - Hybrid
 ```javascript
-	function createTable();
+	function createTable() {};
 ```
 
 
@@ -28,7 +28,7 @@ Database class also provides API to create table programmatically:
 ```
 
 - Example: Create table programmatically - Web
-```java
+```javascript
 	
 	var liquor = new Liquor();
 	
