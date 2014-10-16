@@ -105,7 +105,7 @@ public interface ISelect {
 	 * @return Return array of model objects.
 	 * @throws DatabaseException Throws exception if any error occur while getting tuples from table. 
 	 */
-	public Object[] fetch() throws DatabaseException;
+	public Object[] execute() throws DatabaseException;
 	
 }
 
@@ -190,7 +190,7 @@ public interface ISelectClause {
 
 LiquorBrand[] liquorBrands = new LiquorBrand().select()
 				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
-	 			.fetch();
+	 			.execute();
    ```
 
    - b.
@@ -257,7 +257,7 @@ function ISelect(select) {
 
         columns : select.columns,
 
-        fetch : select.fetch
+        execute : select.execute
 
     }
 
