@@ -45,7 +45,7 @@ This method is called then Sync request completes its all synchronization data w
 This method is called if there is any error/exception while synchronizing data with web service.
 
 <p>
-<b>ISync Native Event Handler</b>:
+* <b>ISync Native Event Handler</b>:
 
 ```java
 public class SyncEventHandler implements ISyncEvents {
@@ -70,7 +70,7 @@ public class SyncEventHandler implements ISyncEvents {
 ```
 
 <p>
-<b>ISync Web Event Handler</b>
+* <b>ISync Web Event Handler</b>
 
 ```java
 function SyncEventHandler() {
