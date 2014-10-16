@@ -1,11 +1,11 @@
-Application Descriptor is the one who connects application to Siminov Framework. It provide basic information about application, which defines the behavior of application.
-
+Application Descriptor is the one who connects application to Siminov framework. It provide basic information about application, which defines the behaviour of application.
 ```xml
 				<!-- Design Of ApplicationDescriptor.si.xml -->
 
 <siminov>
     
-	<!-- General Application Description Properties -->	
+	<!-- General Application Description Properties -->
+	
 		<!-- Mandatory Field -->
 	<property name="name">application_name</property>	
 	
@@ -16,22 +16,77 @@ Application Descriptor is the one who connects application to Siminov Framework.
 	<property name="version">application_version</property>
 
 
-
-	<!-- Siminov Framework Performance Properties -->	
-		<!-- Optional Field (Default is true)-->
-	<property name="load_initially">true/false</property>
-
-
-
 	<!-- Database Descriptors Used By Application (zero-to-many) -->	
 		<!-- Optional Field's -->
 	<database-descriptors>
 		<database-descriptor>full_path_of_database_descriptor_file</database-descriptor>
 	</database-descriptors>
+		
+
+   	<!-- Services -->
+    <service-descriptors>
+  		
+  			<!-- Service -->
+        <service-descriptor>full_path_of_service</service-descriptor>
+    
+    </service-descriptors>
+
+    
 	
+    <!-- Sync Handlers -->
+    	<!-- Sync Handler -->
+    <sync-descriptors>
+        
+        <sync-descriptor>
+            
+           		<!-- Mandatory Field -->
+     		<property name="name">name_of_sync_handler</property>
+			
+     			<!-- Optional Field -->
+     		<property name="sync_interval">sync_interval_in_millisecond</property>
+     				
+     			<!-- Optional Field -->
+     				<!-- Default: SCREEN -->
+			<property name="type">INTERVAL|SCREEN</property>
+			
+     		<!-- Services -->
+     			<!-- Service -->
+     		<services>
+     		    
+     		    <service>name_of_service.name_of_api</service>
+     		    
+     		</services>
+        </sync-descriptor>
+        
+    </sync-descriptors>
+    
 
+    <!-- Push Notification -->
+    <notification-descriptor>
+        
+        	<!-- Optional Field -->
+        <property name="name_of_property">value_of_property</property>
 
-	<!-- Event Handlers Implemented By Application (zero-to-many) -->	
+    </notification-descriptor>
+    
+	
+	<adapter-descriptors>
+        
+        <!-- Adapter Paths -->
+	    <adapter-descriptor>adapter_path</adapter-descriptor>
+	    	        
+    </adapter-descriptors>
+		
+	
+	<!-- Library Descriptors Used By Application (zero-to-many) -->
+		<!-- Optional Field's -->
+	<library-descriptors>
+	 	<library-descriptor>full_path_of_library_descriptor_file</library-descriptor>   
+	</library-descriptors>
+	
+	
+	<!-- Event Handlers Implemented By Application (zero-to-many) -->
+	
 		<!-- Optional Field's -->
 	<event-handlers>
 		<event-handler>full_java_class_path_of_event_handler/javascript_class_path_of_event_handler (ISiminovHandler/IDatabaseHandler)</event-handler>
@@ -43,15 +98,14 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 
 ```xml
-		<!-- Example: ApplicationDescriptor.si.xml Of Siminov Hybrid Template -->
+								<!-- Example: ApplicationDescriptor.si.xml Of Siminov Hybrid Template -->
 
 <siminov>
 
-	<property name="name">SIMINOV HYBRID TEMPLATE</property>	
-	<property name="description">Siminov Hybrid Template Application</property>
+	<property name="name">SIMINOV HYBRID PHONEGAP TEMPLATE</property>	
+	<property name="description">Siminov Hybrid Phonegap Template Application</property>
 	<property name="version">0.9</property>
 
-	<property name="load_initially">true</property>
 
 	<!-- Database Descriptors -->
 	<database-descriptors>
@@ -59,14 +113,42 @@ Application Descriptor is the one who connects application to Siminov Framework.
 	</database-descriptors>
 
 	
-	<!-- Siminov Events -->
-	<event-handlers>
-	    <event-handler>siminov.hybrid.template.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.hybrid.template.events.DatabaseEventHandler</event-handler>
-	</event-handlers>
-		
-</siminov>
+	<!-- Service Descriptors -->
+	<service-descriptors>
+	    <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
+	    <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
+	    <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+	</service-descriptors>
+	
+    
+	<!-- Sync Descriptors -->
+	<syn-descriptors>
+	    <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
+	    <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+	</syn-descriptors>
+	
+	
+	<!-- Notification Descriptor -->
+	<notification-descriptor>
+        <property name="sender_id">853402201726</property>
+    </notification-descriptor>
+	
 
+	<!-- Event Handlers -->
+ 	<event-handlers>
+	    <event-handler>siminov.hybrid.phonegap.template.events.SiminovEventHandler</event-handler>
+	    <event-handler>siminov.hybrid.phonegap.template.events.DatabaseEventHandler</event-handler>
+	    <event-handler>siminov.hybrid.phonegap.template.events.NotificationEventHandler</event-handler>
+   	    <event-handler>siminov.hybrid.phonegap.template.events.SyncEventHandler</event-handler>
+	</event-handlers>
+
+ 	
+ 	<!-- Library Descriptors -->
+ 	<library-descriptors>
+ 	    <library-descriptor>siminov.hybrid.phonegap.library.template.resources</library-descriptor>
+ 	</library-descriptors> 
+ 			
+</siminov>
 
 ```
 
@@ -79,7 +161,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 ## Application Descriptor Elements
 
-###### 1. General Properties About Application
+###### 1. General properties about application
 
 - _**name**_*: Name of application. It is mandatory field. If any resources is created by Siminov Framework then it will be under this folder name.
 
@@ -93,24 +175,34 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 - _**version**_: Version of application. It is mandatory field. Default is 0.0.
 
-###### 2. Framework Performance Properties
-
-- _**load_initially**_: TRUE/FALSE: ORM(Object Relational Mapping) to be done at start of application or at the time when its needed. It is optional field. By default its false, means mapping is done when its required.
-
-> <b>Note</b>
-> - If load initially is false then application will start quickly.
-
-###### 3. Paths Of Database Descriptor's Used In Application
+###### 3. Path of database descriptor's used in application
 - Path of all database descriptor's used in application.
 - Every database descriptor will have its own database object.
 
-###### 4. Event Handlers Implemented By Application
+###### 4. Path of service descriptor's used in application
+- Path of all service descriptor's used in application.
+
+###### 5. Path of sync descriptor's used in application
+- Path of all sync descriptor's used in application.
+
+###### 6. Properties of notification descriptor used in application
+- All properties needed to support push notification.
+
+###### 7. Paths of adapter descriptor's needed by the application
+- Path of all adapter descriptor's used in application.
+
+###### 8. Event handlers implemented by application 
 
 - Siminov Framework provides two type of event handlers
 <p> <b>- ISiminovEvents:</b>
-It contains events associated with life cycle of Siminov Framework. such as <b>siminovInitialized</b>, <b>firstTimeSiminovInitialized</b>, <b>siminovStopped</b>.
+It contains events associated with life cycle of Siminov Framework. such as <b>On Siminov Initialized</b>, <b>On First Time Siminov Initialized</b>, <b>On Siminov Stopped</b>.
 <p> <b>- IDatabaseEvents:</b>
-It contains events associated with database operations. such as <b>databaseCreated</b>, <b>databaseDropped</b>, <b>tableCreated</b>, <b>tableDropped</b>, <b>indexCreated</b>, <b>indexDropped</b>.
+It contains events associated with database operations. such as <b>On Database Created</b>, <b>On Database Dropped</b>, <b>On Table Created</b>, <b>On Table Dropped</b>, <b>On Index Created</b>, <b>On Index Dropped</b>.
+<p> <b>- ISyncEvents:</b>
+It contain events associated with sync operations. such as <b>On Sync Start</b>, <b>On Sync Queued</b>, <b>On Sync Finished</b>, <b>On Sync Terminated</b>.
+<p> <b>- INotificationEvents:</b>
+It contain events associated with notification. such as <b>On Notification Registered</b>, <b>On Notification Unregistered</b>, <b>On Notification Message</b>, <b>On Notification Error</b>.
+
 
 - Application can implement these event handlers based on there requirement.
 
