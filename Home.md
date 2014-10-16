@@ -43,6 +43,8 @@
 
 - [ISiminov Events] (https://github.com/Siminov/android-hybrid/wiki/ISiminov-Events)
 - [IDatabase Events] (https://github.com/Siminov/android-hybrid/wiki/IDatabase-Events)
+- [ISync Events] (https://github.com/Siminov/android-hybrid/wiki/ISync-Events)
+- [INotification Events] (https://github.com/Siminov/android-hybrid/wiki/INotification-Events)
 
 
 ## 5. Database API's
