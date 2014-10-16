@@ -7,5 +7,5 @@ You can download releases of Siminov Framework, in your chosen format, from the 
 * The android-orm/lib/directory contan all the JARs a Siminov Android ORM requires.
 * The android-hybrid/lib/directory contain all the JARs a Siminov Hybrid ORM requires. 
 
-> Note: If you want to build only native based application then you need only Siminov Native ORM Framework no need to include Siminov Hybrid ORM Framework in your class path.
+> Note: If you want to build only native based application then you need only Siminov Native ORM Framework or Siminov Native Connect Framework then no need to include Siminov Hybrid ORM Framework in your class path.
  
