@@ -3,9 +3,11 @@ Siminov is a open source framework build and managed by Siminov Software Solutio
 Siminov Framework is build by combining various Siminov products like (Siminov ORM , Siminov Hybrid, Siminov Konnect). These components are available or in development stage on all platforms.
 
 
-#### Siminov Native ORM
-Siminov Android ORM is an object-relational mapping (ORM) library for the Native Android Java language, providing a framework for mapping an object-oriented domain model to a traditional relational database. It primary maps Android Java classes to database tables (and from Java data types to SQLite data types.). It also provides data query and retrieval facilities. It also generates the SQLite calls and attempts to relieve the developer from manual result set handling and object conversion and keep the application protable to all supported SQLite databases with little performance overhead.
+#### Siminov Native ORM Framework
+Siminov ORM is an object-relational mapping (ORM) library for the Native Android Java language, providing a framework for mapping an object-oriented domain model to a traditional relational database. It primary maps Android Java classes to database tables (and from Java data types to SQLite data types.). It also provides data query and retrieval facilities. It also generates the SQLite calls and attempts to relieve the developer from manual result set handling and object conversion and keep the application protable to all supported SQLite databases with little performance overhead.
 
+#### Siminov Native Connect Framework
+Siminov Connect is a lightweight, comprehensive, open source RESTful web API framework for the Java - Android, Objective C - iOS and C \# - Windows platform. It supports major internet transport, data format, and service descriptor standards like HTTP and HTTPS, SMTP, XML, JSON, Atom, and WADL. 
 
 #### Siminov Hybrid ORM Framework
 Siminov Hybrid is build using Siminov Android ORM Framework and Siminov JavaScript Framework, together it enables application to map JavaScript/Java object to relational database. Using this application developer can build application which uses the best of both Native and Web technology.
