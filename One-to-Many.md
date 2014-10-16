@@ -8,7 +8,7 @@ One-To-Many relationship is in which each row in the related to table can be rel
 ```xml
 <database-mapping-descriptor>
 
-	<table table_name="name-of-table" class_name="mapped_pojo_java_class_name/mapped_pojo_javascript_class_name">
+	<entity table_name="name-of-table" class_name="mapped_pojo_java_class_name/mapped_pojo_javascript_class_name">
 
 		<relationships>
 			
@@ -18,7 +18,7 @@ One-To-Many relationship is in which each row in the related to table can be rel
 		    		
 		</relationships>		
 
-	</table>
+	</entity>
 
 </database-mapping-descriptor>		
 
