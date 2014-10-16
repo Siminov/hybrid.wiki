@@ -2,7 +2,7 @@ It exposes APIs to Get and Set connection exception information.
 
 * Connection Exception - Native
 ```java
-public class ConnectionException extends Exception {
+public class ConnectionException extends SiminovException {
 
 	public String getClassName() { }
 	public void setClassName(String className) { }
