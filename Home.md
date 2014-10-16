@@ -1,8 +1,8 @@
-# Siminov Hybrid - Android Wiki 
+# Siminov Hybrid - Wiki 
 
-> A Hybrid Application, by definition is derived from a combination of technologies, approaches or elements of different kinds. With respect to mobile applications, a hybrid application leverages best of both native and mobile web technologies. 
+> A hybrid application, by definition is derived from a combination of technologies, approaches or elements of different kinds. With respect to mobile applications, a hybrid application leverages best of both native and mobile web technologies. 
 
-> In Hybrid Environment, it is very difficult to  map JavaScript/Java objects to relational database, but Siminov makes application developer life easy and simple by mapping JavaScript/Java objects to relational database.
+> In hybrid environment, it is very difficult to handle database and web service calls. Siminov makes application developer life easy by mapping JavaScript/Java objects to relational database and handling all web service calls using the native container capability.
 
 > Siminov can be used with <b>PhoneGap</b>. It enables application developers to build applications for mobile devices using JavaScript, HTML5 and CSS3, instead of device-specific languages such as Java.
 
