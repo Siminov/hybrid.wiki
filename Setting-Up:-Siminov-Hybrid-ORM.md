@@ -1,4 +1,5 @@
-* Download Siminov Android ORM jar from http://siminov.github.io/android-hybrid/builds.html
+* Download Siminov ORM jar from http://siminov.github.io/android-hybrid/builds.html
+* Download Siminov Connect build from http://siminov.github.io/android-hybrid/builds.html
 * Download Siminov Hybrid build from http://siminov.github.io/android-hybrid/builds.html
 * Extract Siminov Hybrid build into folder.
 
