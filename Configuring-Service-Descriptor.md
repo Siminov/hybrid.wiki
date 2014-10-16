@@ -199,4 +199,38 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ## <b>Request</b>: It defines the structure Web Service API
 
+###### Properties about the Request
 
+- _**name**_*: Name of the API. It is mandatory property.
+
+- _**type**_*: GET|HEAD|POST|PUT|DELETE|TRACE|OPTIONS|CONNECT|PATCH. Type of API. It is mandatory property.
+
+- _**api**_*: Path of API. It is mandatory field.
+
+- _**handler**_*: Handler of the API. It is mandatory property.
+
+- _**mode**_: SYNC|ASYNC. Mode of API. Is is optional property. Default is SYNC.
+
+###### <b>Query Parameters Properties</b>: It is key|value pair property which define the query parameter, if any associated to the API.
+
+- _**name**_*: Name of Query Parameter. It is mandatory property.
+
+- _**value**_*: Value of Query Parameter. It is mandatory property.
+
+
+###### <b>Header Parameters Properties</b>: It is key|value pair property which define the header parameter, if any associated to the API.
+
+- _**name**_*: Name of Header Parameter. It is mandatory property.
+
+- _**value**_*: Value of Header Parameter. It is mandatory property.
+
+
+###### <b>Data Stream</b>: Data part under request. Is is optional property.
+
+> <b>Note</b>
+> - You can specify any name for ServiceDescriptor.si.xml file.
+
+
+## Example: Siminov Hybrid Template Application - Application Descriptor
+
+![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_service_descriptor_path_example.png "Siminov Hybrid Template Application")
