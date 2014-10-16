@@ -23,10 +23,11 @@
 - [Siminov Descriptors] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Descriptors)
 - [Configuring Application Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Application-Descriptor)
 - [Configuring DatabaseDescriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Descriptor)
-- [Configuring Library Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Library-Descriptor)
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Mapping-Descriptor)
-- [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Mapping-Descriptor----Using-Annotation)
-- [Configuring Hybrid Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Hybrid-Descriptor)
+- [Configuring Library Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Library-Descriptor)
+- [Configuring Service Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Service-Descriptor)
+- [Configuring Sync Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Sync-Descriptor)
+- [Configuring Adapter Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Adapter-Descriptor)
 
 
 
