@@ -5,9 +5,9 @@ Many-To-Many relationship is in which one or more rows in the table can be relat
 ## Many To Many Syntax
 
 ```xml
-<database-mapping>
+<database-mapping-descriptor>
 
-	<table table_name="name-of-table" class_name="mapped_pojo_java_class_name/mapped_pojo_javascript_class_name">
+	<entity table_name="name-of-table" class_name="mapped_pojo_java_class_name/mapped_pojo_javascript_class_name">
 
 		<relationships>
 			
@@ -17,7 +17,7 @@ Many-To-Many relationship is in which one or more rows in the table can be relat
 		    		
 		</relationships>		
 
-	</table>
+	</entity>
 
-</database-mapping>		
+</database-mapping-descriptor>		
 ```
