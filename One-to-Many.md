@@ -6,7 +6,7 @@ One-To-Many relationship is in which each row in the related to table can be rel
 ## One To Many Syntax:
 
 ```xml
-<database-mapping>
+<database-mapping-descriptor>
 
 	<table table_name="name-of-table" class_name="mapped_pojo_java_class_name/mapped_pojo_javascript_class_name">
 
@@ -20,6 +20,6 @@ One-To-Many relationship is in which each row in the related to table can be rel
 
 	</table>
 
-</database-mapping>		
+</database-mapping-descriptor>		
 
 ```
