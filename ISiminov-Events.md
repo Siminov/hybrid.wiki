@@ -15,22 +15,22 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 ```java
 public interface ISiminovEvents {
 
-	public void firstTimeSiminovInitialized();
+	public void onFirstTimeSiminovInitialized();
 
-	public void siminovInitialized();
+	public void onSiminovInitialized();
 
-	public void siminovStopped();
+	public void onSiminovStopped();
 }
 ```
 
-###### 1. First Time Siminov Initialized - firstTimSiminovInitialized()
+###### 1. On First Time Siminov Initialized - onFirstTimSiminovInitialized()
 It is triggered when siminov is initialized for first time. In this you can perform tasks which are related to initialization of things only first time of application starts.
 
 - Example: Preparing initial data for application, which is required by application in its life
-time, Since it is to be done only once, therefore we will use <i>firstTimeSiminovInitialized</i> API.
+time, Since it is to be done only once, therefore we will use <i>onFirstTimeSiminovInitialized</i> API.
 
 ```java
-public void firstTimeSiminovInitialized() {
+public void onFirstTimeSiminovInitialized() {
 	new DatabaseUtils().prepareData();
 }
 ```
@@ -39,14 +39,14 @@ public void firstTimeSiminovInitialized() {
 > - This API will be triggered only once when siminov is initialized first time.
 
 
-###### 2. Siminov Initialized - siminovInitialized()
+###### 2. On Siminov Initialized - onSiminovInitialized()
 It is triggered whenever siminov is initialized.
 
 > <b>Note</b>
-> - This doesn't gets triggered when siminov is first time initialized, instead of this <i>firstTimeSiminovInitialized</i> API will be triggered.
+> - This doesn't gets triggered when siminov is first time initialized, instead of this <i>onFirstTimeSiminovInitialized</i> API will be triggered.
 
 
-###### 3. Siminov Stopped - siminovStopped()
+###### 3. On Siminov Stopped - onSiminovStopped()
 It is triggered when siminov is shutdown.
 
 #### Example: Siminov Hybrid Template Application - ISiminov Native Event Handler
@@ -55,16 +55,16 @@ It is triggered when siminov is shutdown.
 
 public class SiminovEventHandler implements ISiminovEvents {
 
-	public void firstTimeSiminovInitialized() {
-		//First Time Siminov Initialized.
+	public void onFirstTimeSiminovInitialized() {
+		//On First Time Siminov Initialized.
 	}
 
-	public void siminovInitialized() {
-		//Siminov Initialized.
+	public void onSiminovInitialized() {
+		//On Siminov Initialized.
 	}
 
-	public void siminovStopped() {
-		//Siminov Stopped.
+	public void onSiminovStopped() {
+		//On Siminov Stopped.
 	}
 
 }
@@ -75,18 +75,18 @@ public class SiminovEventHandler implements ISiminovEvents {
 ```javascript
 function SiminovEventHandler() {
 
-    this.firstTimeSiminovInitialized = function() {
-		//First Time Siminov Initialized.
+    this.onFirstTimeSiminovInitialized = function() {
+		//On First Time Siminov Initialized.
     }
 
 
-    this.siminovInitialized = function() {
-		//Siminov Initialized.
+    this.onSiminovInitialized = function() {
+		//On Siminov Initialized.
     }
 
 
-    this.siminovStopped = function() {
-        //Siminov Stopped.
+    this.onSiminovStopped = function() {
+        //On Siminov Stopped.
     }
 
 }
