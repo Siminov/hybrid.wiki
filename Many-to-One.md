@@ -5,7 +5,7 @@ Many-To-One relationship is in which one entity (typically a column or set of co
 ## Many To One Syntax
 
 ```xml 
-<database-mapping>
+<database-mapping-descriptor>
 
 	<table table_name="name-of-table" class_name="mapped_pojo_java_class_name/mapped_to_pojo_javascript_class_name">
 
@@ -19,5 +19,5 @@ Many-To-One relationship is in which one entity (typically a column or set of co
 
 	</table>
 
-</database-mapping>		
+</database-mapping-descriptor>		
 ```
