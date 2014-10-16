@@ -203,7 +203,6 @@ It contain events associated with sync operations. such as <b>On Sync Start</b>,
 <p> <b>- INotificationEvents:</b>
 It contain events associated with notification. such as <b>On Notification Registered</b>, <b>On Notification Unregistered</b>, <b>On Notification Message</b>, <b>On Notification Error</b>.
 
-
 - Application can implement these event handlers based on there requirement.
 
 > <b>Note</b>
@@ -211,6 +210,13 @@ It contain events associated with notification. such as <b>On Notification Regis
 > - <b>Native Event Handler:</b> If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
 > - <b>Web Event Handler:</b> If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
 > - <b>Both (Native/Web) Event Handler:</b> If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
+
+###### 8. Paths of library descriptor needed by the application 
+
+> <b>Note</b>
+> - Provide full package name under which LibraryDescriptor.si.xml file is placed.
+> - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
+
 
 <br>
 > <b>Note</b>
