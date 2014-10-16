@@ -13,40 +13,42 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 <b>IDatabase</b> is a event handler which automatically gets triggered when action happen with database. Application have to provide implementation for <i>IDatabase</i> event notifier and register them with siminov.
 
 ```java
-public interface IDatabase {
+public interface IDatabaseEvents {
 
-	public void openOrCreate(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
+	public void onDatabaseCreated(final DatabaseDescriptor databaseDescriptor);
 
-	public void close(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
+	public void onDatabaseDropped(final DatabaseDescriptor databaseDescriptor);
 
-	public void executeQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query) throws DatabaseException;
 
-	public void executeBindQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query, final Iterator<Object> columnValues) throws DatabaseException;
+	public void onTableCreated(final DatabaseMappingDescriptor databaseMapping);
 
-	public Iterator<Map<String, Object>> executeFetchQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query) throws DatabaseException;
+	public void onTableDropped(final DatabaseMappingDescriptor databaseMapping);
 
-	public void executeMethod(final String methodName, final Object parameters) throws DatabaseException;
 
+	public void onIndexCreated(final DatabaseMappingDescriptor databaseMapping, Index index);
+
+	public void onIndexDropped(final DatabaseMappingDescriptor databaseMapping, Index index);
+	
 }
 
 ```
 
-###### 1. Database Created - databaseCreated(DatabaseDescriptor)
+###### 1. On Database Created - onDatabaseCreated(DatabaseDescriptor)
 It is triggered when database is created based on schema defined in DatabaseDescriptor.si.xml file. This API provides DatabaseDescriptor object for which database is created.
 
-###### 2. Database Dropped - databaseDropped(DatabaseDescriptor)
+###### 2. On Database Dropped - onDatabaseDropped(DatabaseDescriptor)
 It is triggered when database is dropped. This API provides DatabaseDescriptor object for which database is dropped.
 
-###### 3. Table Created - tableCreated(DatabaseDescriptor, DatabaseMappingDescriptor)
+###### 3. On Table Created - onTableCreated(DatabaseDescriptor, DatabaseMappingDescriptor)
 It is triggered when a table is created in database. This API provides Database descriptor object and Database mapping descriptor object which describes table structure.
 
-###### 4. Table Dropped - tableDropped(DatabaseDescriptor, DatabaseMappingDescriptor)
+###### 4. On Table Dropped - onTableDropped(DatabaseDescriptor, DatabaseMappingDescriptor)
 It is triggered when a table is deleted from database. This API provides Database descriptor object and Database mapping descriptor object for which table is dropped.
 
-###### 5. Index Created - indexCreated(DatabaseDescriptor, DatabaseMappingDescriptor, Index)
+###### 5. On Index Created - onIndexCreated(DatabaseDescriptor, DatabaseMappingDescriptor, Index)
 It is triggered when a index is created on table. This API provides DatabaseMappingDescriptor and Index object which defines table and index structure.
 
-###### 6. Index Dropped - indexDropped(DatabaseDescriptor, DatabaseMappingDescriptor, Index)
+###### 6. On Index Dropped - onIndexDropped(DatabaseDescriptor, DatabaseMappingDescriptor, Index)
 It is triggered when a index is dropped from table. This API provides Database descriptor object, Database mapping descriptor object and Index object which defines table and index for which index is dropped.
 
 #### Example: Siminov Hybrid Template Application - IDatabase Native Event Handler
@@ -54,32 +56,32 @@ It is triggered when a index is dropped from table. This API provides Database d
 ```java
 public class DatabaseEventHandler implements IDatabaseEvents {
 
-	public void databaseCreated(DatabaseDescriptor databaseDescriptor) {
-		//Database Created.
+	public void onDatabaseCreated(DatabaseDescriptor databaseDescriptor) {
+		//On Database Created.
 	}
 
-	public void databaseDropped(DatabaseDescriptor databaseDescriptor) {
-		//Database Dropped.
+	public void onDatabaseDropped(DatabaseDescriptor databaseDescriptor) {
+		//On Database Dropped.
 	}
 
-	public void tableCreated(DatabaseDescriptor databaseDescriptor,
+	public void onTableCreated(DatabaseDescriptor databaseDescriptor,
 			DatabaseMappingDescriptor databaseMapping) {
-		//Table Created.
+		//On Table Created.
 	}
 
-	public void tableDropped(DatabaseDescriptor databaseDescriptor,
+	public void onTableDropped(DatabaseDescriptor databaseDescriptor,
 			DatabaseMappingDescriptor databaseMapping) {
-		//Table Dropped.
+		//On Table Dropped.
 	}
 
-	public void indexCreated(DatabaseDescriptor databaseDescriptor,
+	public void onIndexCreated(DatabaseDescriptor databaseDescriptor,
 			DatabaseMappingDescriptor databaseMapping, Index index) {
-		//Index Created.
+		//On Index Created.
 	}
 
-	public void indexDropped(DatabaseDescriptor databaseDescriptor,
+	public void onIndexDropped(DatabaseDescriptor databaseDescriptor,
 			DatabaseMappingDescriptor databaseMapping, Index index) {
-		//Index Dropped.
+		//On Index Dropped.
 	}
 
 }
@@ -91,33 +93,33 @@ public class DatabaseEventHandler implements IDatabaseEvents {
 
 function DatabaseEventHandler() {
 
-    this.databaseCreated = function(databaseDescriptor) {
-		//Database Created.
+    this.onDatabaseCreated = function(databaseDescriptor) {
+		//On Database Created.
     }
 
 
-    this.databaseDropped = function(databaseDescriptor) {
-		//Database Dropped.
+    this.onDatabaseDropped = function(databaseDescriptor) {
+		//On Database Dropped.
     }
 
 
-    this.tableCreated = function(databaseDescriptor, databaseMappingDescriptor) {
-		//Table Created.
+    this.onTableCreated = function(databaseDescriptor, databaseMappingDescriptor) {
+		//On Table Created.
     }
 
 
-    this.tableDropped = function(databaseDescriptor, databaseMappingDescriptor) {
-		//Table Dropped.
+    this.onTableDropped = function(databaseDescriptor, databaseMappingDescriptor) {
+		//On Table Dropped.
     }
 
 
-    this.indexCreated = function(databaseDescriptor, databaseMappingDescriptor, index) {
-		//Index Created.
+    this.onIndexCreated = function(databaseDescriptor, databaseMappingDescriptor, index) {
+		//On Index Created.
     }
 
 
-    this.indexDropped = function(databaseDescriptor, databaseMappingDescriptor, index) {
-		//Index Dropped.
+    this.onIndexDropped = function(databaseDescriptor, databaseMappingDescriptor, index) {
+		//On Index Dropped.
     }
 
 }
