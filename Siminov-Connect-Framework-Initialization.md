@@ -7,7 +7,7 @@ Every native application when it starts they need to first initialize Siminov Na
 
 There are two ways to initialize Siminov Native Connect
 
-## _**Initializing Siminov Connect ORM From Sub-Class Of Application**_
+## _**Initializing Siminov Connect From Sub-Class Of Application**_
 
 ```java
 public class ApplicationSiminov extends Application {
@@ -55,7 +55,7 @@ public class HomeActivity extends Activity {
 - _**Important points about Initializing Siminov**_
 
 > <b>Note</b>
-> - Application should call <i>siminov.orm.Siminov</i> initialize only once in the life time of application.
+> - Application should call <i>siminov.connect.Siminov</i> initialize only once in the life time of application.
 > - Once Siminov initialize it can not be re initialized.
 
 ## IInitializer Interface
@@ -75,9 +75,9 @@ public interface IInitializer {
 ```
 
 
-## Steps Performed While Initializing <b>Siminov Native ORM Framework</b>
+## Steps Performed While Initializing <b>Siminov Native Connect Framework</b>
 #### 1. Database Creation
-Siminov provides <b>Initialization Layer</b> which handles the creation of databases required by application. Siminov Native ORM follows below steps to create databases required by application.
+Siminov provides <b>Initialization Layer</b> which handles the creation of databases required by application. Siminov Native Connect follows below steps to create databases required by application.
 
 - Step 1: Then application invokes initialize method, it checks whether database exists or not.
 - Step 2: If application database does not exists, Siminov will create database required by the application.
