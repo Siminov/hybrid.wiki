@@ -1,4 +1,4 @@
-Every native application when it starts they need to first initialize Siminov Native Connect. They can do this by invoking initialize method of siminov.connect.Siminov class by passing \textbf{ApplicationContext} object as paramter to method.
+Every native application when it starts they need to first initialize Siminov Native Connect. They can do this by invoking initialize method of siminov.connect.Siminov class by passing <b>ApplicationContext</b> object as paramter to method.
 
 
 > <b>Note</b>
