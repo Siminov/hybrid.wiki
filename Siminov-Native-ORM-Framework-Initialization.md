@@ -1,7 +1,7 @@
-Every application when it starts they need to first initialize Siminov Native ORM. They can do this by invoking initialize method of <i>siminov.orm.Siminov</i> class by passing <b>Application-Context</b> object as parameter to method.
+Every application when it starts they need to first initialize Siminov Core. They can do this by invoking initialize method of <i>siminov.orm.Siminov</i> class by passing <b>Application-Context</b> object as parameter to method.
 
 > <b>Note</b>
-> Use Siminov Native ORM only if you are building Android Native based application.
+> Use Siminov Core only if you are building Android Native based application.
 
 
 There are two ways to initialize siminov.
@@ -18,7 +18,7 @@ public class ApplicationSiminov extends Application {
 	}
 	
 	private void initializeSiminov() {
-                IInitializer initializer = siminov.orm.Siminov.initialize();
+                IInitializer initializer = siminov.core.Siminov.initialize();
                 initializer.addParameter(this);
 
                 initializer.start();
@@ -40,7 +40,7 @@ public class HomeActivity extends Activity {
 	}
 
 	private void initializeSiminov() {
-                IInitializer initializer = siminov.orm.Siminov.initialize();
+                IInitializer initializer = siminov.core.Siminov.initialize();
                 initializer.addParameter(getApplicationContext());
 
                 initializer.start();
@@ -54,11 +54,11 @@ public class HomeActivity extends Activity {
 - _**Important points about Initializing Siminov**_
 
 > <b>Note</b>
-> - Application should call <i>siminov.orm.Siminov</i> initialize only once in the life time of application.
+> - Application should call <i>siminov.core.Siminov</i> initialize only once in the life time of application.
 > - Once Siminov initialize it can not be re initialized.
 
 ## IInitializer Interface
-siminov.orm.Siminov.initialize() API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
+siminov.core.Siminov.initialize() API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
 
 
 ```java
@@ -74,9 +74,9 @@ public interface IInitializer {
 ```
 
 
-## Steps Performed While Initializing <b>Siminov Native ORM Framework</b>
+## Steps Performed While Initializing <b>Siminov Core Framework</b>
 #### 1. Database Creation
-Siminov provides <b>Initialization Layer</b> which handles the creation of databases required by application. Siminov Native ORM follows below steps to create databases required by application.
+Siminov provides <b>Initialization Layer</b> which handles the creation of databases required by application. Siminov Core follows below steps to create databases required by application.
 
 - Step 1: Then application invokes initialize method, it checks whether database exists or not.
 - Step 2: If application database does not exists, Siminov will create database required by the application.

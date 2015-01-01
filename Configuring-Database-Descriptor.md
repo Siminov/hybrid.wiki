@@ -43,8 +43,8 @@ Database Descriptor is the one who defines the schema of database.
 
 <database-descriptor>
 
-	<property name="database_name">SIMINOV-HYBRID-PHONEGAP-TEMPLATE</property>
-	<property name="description">Siminov Hybrid Phonegap Template Database Config</property>
+	<property name="database_name">SIMINOV-WEB-PHONEGAP-SAMPLE</property>
+	<property name="description">Siminov Web Phonegap Sample Database Config</property>
 	<property name="version">1</property>
 	<property name="transaction_safe">true</property>
 	<property name="external_storage">false</property>
@@ -73,7 +73,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ***
 
-![Siminov Template Application Data Folder Structure] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_data_folder_structure_for_database_name.png "Siminov Template Application Data Folder Structure")
+![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_database_name.png "Siminov Web Sample Application Data Folder Structure")
 
 ***
 
@@ -93,7 +93,7 @@ Database Descriptor is the one who defines the schema of database.
 ###### 2. Paths of database mapping descriptor needed under this database descriptor.
 
 > <b>Note</b>
-> - Provide full database mapping descriptor file path if you have used XML format to define ORM.
+> - Provide full database mapping descriptor file path if you have used XML format to define ORM.
 > - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
 
@@ -103,6 +103,6 @@ Database Descriptor is the one who defines the schema of database.
 > - You can specify any name for DatabaseDescriptor.si.xml file.
 > - If any database folder is created, it will be on the name of database defined in DatabaseDescriptor.si.xml file.
 
-## Example: Siminov Hybrid Template Application - DatabaseDescriptor.si.xml
+## Example: Siminov Web Sample Application - DatabaseDescriptor.si.xml
 
-![Siminov Hybrid Template Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_database_descriptor_path_example.png "Siminov Hybrid Template Application - DatabaseDescriptor.si.xml")
+![Siminov Web Sample Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_database_descriptor_path_example.png "Siminov Web Sample Application - DatabaseDescriptor.si.xml")

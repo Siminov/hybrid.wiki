@@ -30,7 +30,7 @@ descriptor>name_of_service_descriptor.name_of_api</service-descriptor>
 ```
 
 <p>
-<b>Example</b>: SyncDescriptor.si.xml file of siminov connect template.
+<b>Example</b>: SyncDescriptor.si.xml file of siminov connect sample.
 
 ```xml
 
@@ -40,7 +40,7 @@ descriptor>name_of_service_descriptor.name_of_api</service-descriptor>
 	<property name="interval">5000</property>
 	
 	<service-descriptors>
-	    <service-descriptor>SIMINOV-HYBRID-LIQUORS-SERVICE.GET-LIQUORS</service-descriptor>
+	    <service-descriptor>SIMINOV-WEB-LIQUORS-SERVICE.GET-LIQUORS</service-descriptor>
 	</service-descriptors>
 </sync-descriptor>
 
@@ -70,9 +70,9 @@ descriptor>name_of_service_descriptor.name_of_api</service-descriptor>
 > - Name of the API needed for sync in Service Descriptor.
 > - Put (dot). between service name and api name.
 
-## Example: Siminov Hybrid Template Application - Application Descriptor
+## Example: Siminov Web Sample Application - Application Descriptor
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_sync_descriptor_path_example.png "Siminov Hybrid Template Application")
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_sync_descriptor_path_example.png "Siminov Web Sample Application")
 
 
 

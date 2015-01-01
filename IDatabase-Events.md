@@ -1,8 +1,8 @@
 Siminov Framework provides few event notifiers which gets triggered based on particular action. Application have to provide implementation for these event notifiers and register them with Siminov.
 
 > <b>Note</b>
-> - If you use Siminov Hybrid Framework it is mandatory to register for Events.
-> - If you use only Siminov Native ORM Framework it is not mandatory to register for events.
+> - If you use Siminov Web Framework it is mandatory to register for Events.
+> - If you use only Siminov Core Framework it is not mandatory to register for events.
 <br>
 > - <b>Event Handler:</b> It can be define in both Native and Web.
 > - <b>Native Event Handler:</b> If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
@@ -51,7 +51,7 @@ It is triggered when a index is created on table. This API provides DatabaseMapp
 ###### 6. On Index Dropped - onIndexDropped(DatabaseDescriptor, DatabaseMappingDescriptor, Index)
 It is triggered when a index is dropped from table. This API provides Database descriptor object, Database mapping descriptor object and Index object which defines table and index for which index is dropped.
 
-#### Example: Siminov Hybrid Template Application - IDatabase Native Event Handler
+#### Example: Siminov Web Sample Application - IDatabase Native Event Handler
 
 ```java
 public class DatabaseEventHandler implements IDatabaseEvents {
@@ -87,7 +87,7 @@ public class DatabaseEventHandler implements IDatabaseEvents {
 }
 ```
 
-#### Example: Siminov Hybrid Template Application - IDatabase Web Event Handler
+#### Example: Siminov Web Sample Application - IDatabase Web Event Handler
 
 ```javascript
 

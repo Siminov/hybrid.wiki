@@ -2,6 +2,6 @@ Siminov Framework supports multiple schema's if required by application. Basical
 
 ***
 
-![Siminov Hybrid Template Application - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_multiple_schemas_example.png "Siminov Hybrid Template Application - ApplicationDescriptor.si.xml")
+![Siminov Web Sample Application - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_multiple_schemas_example.png "Siminov Web Sample Application - ApplicationDescriptor.si.xml")
 
 ***

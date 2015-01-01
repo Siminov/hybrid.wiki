@@ -1,8 +1,8 @@
 Siminov Framework provides few event notifiers which gets triggered based on particular action. Application have to provide implementation for these event notifiers and register them with Siminov.
 
 > <b>Note</b>
-> - If you use Siminov Hybrid Framework it is mandatory to register for Events.
-> - If you use only Siminov Native ORM Framework it is not mandatory to register for events.
+> - If you use Siminov Web Framework it is mandatory to register for Events.
+> - If you use only Siminov Core Framework it is not mandatory to register for events.
 <br>
 > - <b>Event Handler:</b> It can be define in both Native and Web.
 > - <b>Native Event Handler:</b> If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
@@ -49,7 +49,7 @@ It is triggered whenever siminov is initialized.
 ###### 3. On Siminov Stopped - onSiminovStopped()
 It is triggered when siminov is shutdown.
 
-#### Example: Siminov Hybrid Template Application - ISiminov Native Event Handler
+#### Example: Siminov Web Sample Application - ISiminov Native Event Handler
 
 ```java
 
@@ -70,7 +70,7 @@ public class SiminovEventHandler implements ISiminovEvents {
 }
 ```
 
-####Example: Siminov Hybrid Template Application - ISiminov Web Event Handler
+####Example: Siminov Web Sample Application - ISiminov Web Event Handler
 
 ```javascript
 function SiminovEventHandler() {

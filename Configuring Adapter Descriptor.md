@@ -79,9 +79,9 @@ Adapter allows Web and Native to work together that is normally not possible bec
 <adapter-descriptor>
     
     <property name="name">SIMINOV</property>
-    <property name="description">Siminov Hybrid Handler</property>
+    <property name="description">Siminov Web Handler</property>
     <property name="type">WEB-TO-NATIVE</property>
-    <property name="map_to">siminov.hybrid.adapter.handlers.SiminovHandler</property>
+    <property name="map_to">siminov.web.adapter.handlers.SiminovHandler</property>
     		
     <handlers>
         

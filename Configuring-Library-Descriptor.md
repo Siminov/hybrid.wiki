@@ -60,11 +60,11 @@ Library Descriptor is the one who defines the properties of library.
 
 <library-descriptor>
 
-	<property name="name">SIMINOV-HYBRID-PHONEGAP-LIBRARY-TEMPLATE</property>
-	<property name="description">Siminov Hybrid Phonegap Library Template</property>
+	<property name="name">SIMINOV-WEB-PHONEGAP-LIBRARY-SAMPLE</property>
+	<property name="description">Siminov Web Phonegap Library Sample</property>
 
 	<database-mapping-descriptors>
-		<database-mapping-descriptor>SIMINOV-HYBRID-PHONEGAP-TEMPLATE.Credential.si.xml</database-mapping-descriptor>
+		<database-mapping-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.si.xml</database-mapping-descriptor>
 	</database-mapping-descriptors>
 	 
 </library-descriptor>
@@ -90,8 +90,8 @@ Library Descriptor is the one who defines the properties of library.
 ###### 2. Database mapping descriptor paths needed under this database descriptor.
 
 > <b>Note</b>
-> - Provide full database mapping descriptor file path if you have used xml format to define ORM.
-> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
+> - Provide full database mapping descriptor file path if you have used xml format to define ORM.
+> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
 
 ###### 3. Service descriptor paths needed under the library
@@ -104,13 +104,13 @@ Library Descriptor is the one who defines the properties of library.
 ###### 5. Adapter descriptor paths needed under this database descriptor.
 
 > <b>Note</b>
-> - Provide full hybrid adapter file path.
+> - Provide full web adapter file path.
 
 ###### Important points about library descriptor
 > <b>Note</b>
 > - Library descriptor file name should be same as LibraryDescriptor.si.xml.
 > - It should always be in root package specified in DatabaseDescriptor.si.xml file.
 
-## Example: Siminov Hybrid Template Application - Library Descriptor
+## Example: Siminov Web Sample Application - Library Descriptor
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_library_template_path_example.png "Siminov Hybrid Template Application")
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_library_sample_path_example.png "Siminov Web Sample Application")

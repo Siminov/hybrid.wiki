@@ -191,5 +191,3 @@ Based on java variable type siminov decides the data type of column.
 
 - _**NUMERIC**_: This SQLite data type generally contain <i>NUMERIC</i>, <i>DECIMAL(10,5)</i>, <i>BOOLEAN</i>, <i>DATE</i>, <i>DATETIME</i>.
 
-> <b>Note</b>
-> - If you define ORM using Annotation then you don't have to specify data type, it will automatically be configured based on variable data type.

@@ -125,7 +125,7 @@ public interface IDeleteClause {
 }
    ```
 
-   - <b>Example</b> Siminov Hybrid Template Application
+   - <b>Example</b> Siminov Web Sample Application
 
    ```java
 
@@ -196,7 +196,7 @@ function IDeleteClause(clause) {
 }
    ```
 
-   - <b>Example</b> Siminov Hybrid Template Application
+   - <b>Example</b> Siminov Web Sample Application
 
    ```java
 

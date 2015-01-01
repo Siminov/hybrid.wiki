@@ -9,7 +9,7 @@ Database class also provides API to create table programmatically:
 	public void createTable() throws DatabaseException;
 ```
 
-- API: Create table programmatically - Hybrid
+- API: Create table programmatically - Web
 ```javascript
 	function createTable() {};
 ```

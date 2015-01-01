@@ -98,12 +98,12 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 
 ```xml
-								<!-- Example: ApplicationDescriptor.si.xml Of Siminov Hybrid Template -->
+								<!-- Example: ApplicationDescriptor.si.xml Of Siminov Web Sample -->
 
 <siminov>
 
-	<property name="name">SIMINOV HYBRID PHONEGAP TEMPLATE</property>	
-	<property name="description">Siminov Hybrid Phonegap Template Application</property>
+	<property name="name">SIMINOV WEB PHONEGAP SAMPLE</property>	
+	<property name="description">Siminov Web Phonegap Sample Application</property>
 	<property name="version">0.9</property>
 
 
@@ -136,16 +136,16 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 	<!-- Event Handlers -->
  	<event-handlers>
-	    <event-handler>siminov.hybrid.phonegap.template.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.hybrid.phonegap.template.events.DatabaseEventHandler</event-handler>
-	    <event-handler>siminov.hybrid.phonegap.template.events.NotificationEventHandler</event-handler>
-   	    <event-handler>siminov.hybrid.phonegap.template.events.SyncEventHandler</event-handler>
+	    <event-handler>siminov.web.phonegap.sample.events.SiminovEventHandler</event-handler>
+	    <event-handler>siminov.web.phonegap.sample.events.DatabaseEventHandler</event-handler>
+	    <event-handler>siminov.web.phonegap.sample.events.NotificationEventHandler</event-handler>
+   	    <event-handler>siminov.web.phonegap.sample.events.SyncEventHandler</event-handler>
 	</event-handlers>
 
  	
  	<!-- Library Descriptors -->
  	<library-descriptors>
- 	    <library-descriptor>siminov.hybrid.phonegap.library.template.resources</library-descriptor>
+ 	    <library-descriptor>siminov.web.phonegap.library.sample.resources</library-descriptor>
  	</library-descriptors> 
  			
 </siminov>
@@ -167,7 +167,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -224,6 +224,6 @@ It contain events associated with notification. such as <b>On Notification Regis
 > - It should always be in root folder of application assests.
 
 
-## Example: Siminov Hybrid Template Application - Application Descriptor
+## Example: Siminov Web Sample Application - Application Descriptor
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_descriptor_path_example.png "Siminov Hybrid Template Application")
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_descriptor_path_example.png "Siminov Web Sample Application")

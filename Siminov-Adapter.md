@@ -1,13 +1,13 @@
-Hybrid Applications biggest challange is to communicate between different technologies. 
+Web Applications biggest challange is to communicate between different technologies. 
 
-To overcome communication gap, Siminov has provided a layer know as Siminov Adapter Layer which is included in Siminov Hybrid Framework. It helps to remove communication barriers by providing a unique communication channel which talks to different technologies. Using this you can write any language code which communicate to different languages.
+To overcome communication gap, Siminov has provided a layer know as Siminov Adapter Layer which is included in Siminov Web Framework. It helps to remove communication barriers by providing a unique communication channel which talks to different technologies. Using this you can write any language code which communicate to different languages.
 
-Siminov Adapter Layer depends on communication channel provided by native platform, it does not depend on 3rd party framework such as Phonegap Plugins to communicate between different technologies. Using this you can later use Siminov Hybrid Framework with other Open Source Project also like Appcelerator Titanium, etc.
+Siminov Adapter Layer depends on communication channel provided by native platform, it does not depend on 3rd party framework such as Phonegap Plugins to communicate between different technologies. Using this you can later use Siminov Web Framework with other Open Source Project also like Appcelerator Titanium, etc.
 
 ## Using Siminov Adapter
-It provides easy configuration to use Siminov Adapter Layer. Siminov Hybrid Framework have provided Hybrid Descriptor where you can define your adapter configuration.
+It provides easy configuration to use Siminov Adapter Layer. Siminov Web Framework have provided Adapter Descriptor where you can define your adapter configuration.
 
-Hybrid Descriptor is one which describes properties required to map Web to Native and vice-versa. It is optional descriptor.
+Adapter Descriptor is one which describes properties required to map Web to Native and vice-versa. It is optional descriptor.
 
 ```xml
 
@@ -89,9 +89,9 @@ Hybrid Descriptor is one which describes properties required to map Web to Nativ
 <adapter-descriptor>
     
     <property name="name">SIMINOV</property>
-    <property name="description">Siminov Hybrid Handler</property>
+    <property name="description">Siminov Web Handler</property>
     <property name="type">WEB-TO-NATIVE</property>
-    <property name="map_to">siminov.hybrid.adapter.handlers.SiminovHandler</property>
+    <property name="map_to">siminov.web.adapter.handlers.SiminovHandler</property>
     		
     <handlers>
         
@@ -158,5 +158,5 @@ Return defines about data returned from handler.
 
 
 > <b>Note</b>
-> - If you define Adapter in HybridDescriptor.si.xml file then define it in adapters TAG.
-> - If you Adapter in seprate xml file then specify Adapter file path in HybridDescriptor.si.xml file.
+> - If you define Adapter in AdapterDescriptor.si.xml file then define it in adapters TAG.
+> - If you Adapter in seprate xml file then specify Adapter file path in AdapterDescriptor.si.xml file.

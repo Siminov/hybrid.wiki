@@ -1,4 +1,4 @@
-![Siminov Descriptors] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_descriptors.png "Siminov Descriptors")
+![Siminov Descriptors] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_descriptors.png "Siminov Descriptors")
 
 Siminov Framework works based on a set of defined descriptors which can be broadly classified as
 
@@ -20,7 +20,7 @@ All these descriptor should be placed in application assets folder.
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/application_assests_structure.png "Siminov Hybrid Template Application")
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/application_assests_structure.png "Siminov Web Sample Application")
 
 ***
 

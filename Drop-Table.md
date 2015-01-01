@@ -20,7 +20,7 @@ Database class provides following API's to drop a table.
 ```
 
 
-<b>Example</b>: Drop Liquor Table Through Liquor Class Object - Hybrid
+<b>Example</b>: Drop Liquor Table Through Liquor Class Object - Web
 
 ```javascript
 	try {

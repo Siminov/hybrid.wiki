@@ -96,14 +96,14 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 ```
 
 <p>
-<b>Example</b>: Liquor.si.xml file of siminov connect template application.
+<b>Example</b>: Liquor.si.xml file of siminov connect sample application.
 
 ```xml
 
 <service-descriptor>
     
-    <property name="name">SIMINOV-HYBRID-LIQUORS-SERVICE</property>
-    <property name="description">Siminov Hybrid Liquors Service</property>
+    <property name="name">SIMINOV-WEB-LIQUORS-SERVICE</property>
+    <property name="description">Siminov Web Liquors Service</property>
     <property name="protocol">HTTP</property>
     <property name="instance">10.0.2.2<!--10.0.2.2--></property>
     <property name="port">8080</property>
@@ -231,6 +231,6 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 > - You can specify any name for ServiceDescriptor.si.xml file.
 
 
-## Example: Siminov Hybrid Template Application - Application Descriptor
+## Example: Siminov Web Sample Application - Application Descriptor
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_service_descriptor_path_example.png "Siminov Hybrid Template Application")
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_service_descriptor_path_example.png "Siminov Web Sample Application")
