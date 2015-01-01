@@ -273,4 +273,4 @@ record does not need to be stored multiple times in the relating table.
 
 ## Example: Siminov Web Sample Application - Database Mapping Descriptor
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_template_database_descriptor_mapping_path_example.png "Siminov Web Sample Application")
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "Siminov Web Sample Application")
