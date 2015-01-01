@@ -1,41 +1,41 @@
-* Download Siminov ORM jar from http://siminov.github.io/android-hybrid/builds.html
-* Download Siminov Connect build from http://siminov.github.io/android-hybrid/builds.html
-* Download Siminov Hybrid build from http://siminov.github.io/android-hybrid/builds.html
-* Extract Siminov Hybrid build into folder.
+* Download Siminov Core jar from http://siminov.github.io/android-web/builds.html
+* Download Siminov Connect build from http://siminov.github.io/android-web/builds.html
+* Download Siminov Web build from http://siminov.github.io/android-web/builds.html
+* Extract Siminov Web build into folder.
 
 ***
 
-![Extract Siminov Build] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_build_extract.png)
+![Extract Siminov Build] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_build_extract.png)
 
 ***
 
 ***
 
-![After Extracting Siminov Hybrid Build] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_build_extracted.png)
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_build_extracted.png)
 
 ***
 
-* Add both <b>Native</b> and <b>Hybrid</b> jar's into your application libs folder.
+* Add both <b>Native</b> and <b>Web</b> jar's into your application libs folder.
 
 ***
 
-![After Extracting Siminov Hybrid Build] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_siminov_jars.png)
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_siminov_jars.png)
 
 ***
 
-* Add Siminov JavaScript (Siminov.js) to your assets folder.
+* Add Siminov Web (Siminov.js) to your assets folder.
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_siminov_js_to_application_assets.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_web_sample_application_add_siminov_js_to_application_assets.png)
 
 ***
 
-* Include Siminov JavaScript (Siminov.js) in your view.
+* Include Siminov Web (Siminov.js) in your view.
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_include_siminov_js_to_application_view.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_siminov_js_to_application_view.png)
 
 ***
 
@@ -51,7 +51,7 @@
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_add_cordova_jar.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_cordova_jar.png)
 
 ***
 
@@ -59,6 +59,6 @@
 
 ***
 
-![Siminov Hybrid Template Application] (https://raw.github.com/Siminov/android-hybrid/doc-resources/github-wiki-resources/siminov_hybrid_template_application_include_cordova_into_project.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_cordova_into_project.png)
 
 ***
