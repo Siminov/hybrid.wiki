@@ -1,6 +1,6 @@
 ### 1. Define LibraryDescriptor.si.xml file for your library project.
 
-![] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_weblibrary_sample_library_descriptor.png "")
+![] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_library_sample_library_descriptor.png "")
 
 > <b>Note</b>
 > - LibraryDescriptor.si.xml le should not be place in assets folder. Create new package and place all descriptors in that.
