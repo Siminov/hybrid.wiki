@@ -33,7 +33,7 @@
 
 ## 3. Siminov Initialization
 
-- [Siminov Core Framework] (https://github.com/Siminov/android-web/wiki/Siminov-Native-ORM-Framework-Initialization)
+- [Siminov Core Framework] (https://github.com/Siminov/android-web/wiki/Siminov-Core-Framework-Initialization)
 - [Siminov Connect Framework] (https://github.com/Siminov/android-web/wiki/Siminov-Connect-Framework-Initialization)
 - [Siminov Web Framework] (https://github.com/Siminov/android-web/wiki/Siminov-Web-Framework-Initialization)
 - [Handling Multiple Schema's] (https://github.com/Siminov/android-web/wiki/Handling-Multiple-Schema's)
