@@ -2,11 +2,11 @@
 
 > A web application, by definition is derived from a combination of technologies, approaches or elements of different kinds. With respect to mobile applications, a web application leverages best of both native and mobile web technologies. 
 
-> In web environment, it is very difficult to handle database and web service calls. Siminov makes application developer life easy by mapping JavaScript/Java objects to relational database and handling all web service calls using the native container capability.
+> In web environment, it is very difficult to handle database and web service calls. Siminov makes application developer life easy by mapping JavaScript/Native model objects (Android - Java | iOS - Objective C | Windows - C#) to relational database and handling all web service calls using the native container capability.
 
-> Siminov can be used with <b>PhoneGap</b>. It enables application developers to build applications for mobile devices using JavaScript, HTML5 and CSS3, instead of device-specific languages such as Java.
+> Siminov can be used with **PhoneGap**, **React**, **Sencha**, **Xamarin**. It enables application developers to build applications for mobile devices using **JavaScript**, **HTML5** and **CSS3**, instead of device-specific languages.
 
-> Siminov not only takes care of the mapping from JavsScript/Java classes to database tables (and from JavaScript/Java data types to SQL data types), but also provides data query and retrieval facilities. It can significantly reduce development time otherwise spent with manual data handling in SQLite. Siminov design goal is to relieve the developer from 99% of common data persistence-related programming tasks by eliminating the need for manual, hand-crafted data processing using SQLite. However, unlike many other persistence solutions, Siminov does not hide the power of SQLite from you and guarantees that your investment in relational technology and knowledge is as valid as always.
+> Siminov not only takes care of the mapping from JavaScript/Native model classes to database tables (and from JavaScript/Native model data types to SQL data types), but also provides data query and retrieval facilities. It can significantly reduce development time otherwise spent with manual data handling in SQLite. Siminov design goal is to relieve the developer from 99% of common data persistence-related programming tasks by eliminating the need for manual, hand-crafted data processing using SQLite. However, unlike many other persistence solutions, Siminov does not hide the power of SQLite from you and guarantees that your investment in relational technology and knowledge is as valid as always.
 
 > - [Preface] (https://github.com/Siminov/android-web/wiki/Preface)
 > - [About] (https://github.com/Siminov/android-web/wiki/About)
@@ -14,9 +14,9 @@
 
 ## 1. Project Setup
 
-* [Siminov Core] (https://github.com/Siminov/android-web/wiki/Setting-Up:-Siminov-Core)
-* [Siminov Connect] (http://github.com/Siminov/android-web/wiki/Setting-Up:-Siminov-Connect)
-* [Siminov Web] (http://github.com/Siminov/android-web/wiki/Setting-Up:-Siminov-Web)
+* [Core] (https://github.com/Siminov/android-web/wiki/Setting-Up:-Siminov-Core)
+* [Connect] (http://github.com/Siminov/android-web/wiki/Setting-Up:-Siminov-Connect)
+* [Web] (http://github.com/Siminov/android-web/wiki/Setting-Up:-Siminov-Web)
 
 ## 2. Configuring Application
 
@@ -31,26 +31,26 @@
 
 
 
-## 3. Siminov Initialization
+## 3. Start With Web
 
-- [Siminov Core Framework] (https://github.com/Siminov/android-web/wiki/Siminov-Core-Framework-Initialization)
-- [Siminov Connect Framework] (https://github.com/Siminov/android-web/wiki/Siminov-Connect-Framework-Initialization)
-- [Siminov Web Framework] (https://github.com/Siminov/android-web/wiki/Siminov-Web-Framework-Initialization)
-- [Handling Multiple Schema's] (https://github.com/Siminov/android-web/wiki/Handling-Multiple-Schema's)
+- [Initializing Core] (https://github.com/Siminov/android-web/wiki/Siminov-Core-Framework-Initialization)
+- [Initializing Connect] (https://github.com/Siminov/android-web/wiki/Siminov-Connect-Framework-Initialization)
+- [Initializing Web] (https://github.com/Siminov/android-web/wiki/Siminov-Web-Framework-Initialization)
+- [Handling Multiple Schema] (https://github.com/Siminov/android-web/wiki/Handling-Multiple-Schema's)
 
 
 ## 4. Event Notifiers
 
-- [ISiminov Events] (https://github.com/Siminov/android-web/wiki/ISiminov-Events)
-- [IDatabase Events] (https://github.com/Siminov/android-web/wiki/IDatabase-Events)
-- [ISync Events] (https://github.com/Siminov/android-web/wiki/ISync-Events)
-- [INotification Events] (https://github.com/Siminov/android-web/wiki/INotification-Events)
+- [Siminov Events] (https://github.com/Siminov/android-web/wiki/ISiminov-Events)
+- [Database Events] (https://github.com/Siminov/android-web/wiki/IDatabase-Events)
+- [Sync Events] (https://github.com/Siminov/android-web/wiki/ISync-Events)
+- [Notification Events] (https://github.com/Siminov/android-web/wiki/INotification-Events)
 
 
 ## 5. Database API's
 
 #### 5.1 Data Types
-- [Java - SQLite] (https://github.com/Siminov/android-web/wiki/Data-Types)
+- [Native Model - SQLite] (https://github.com/Siminov/android-web/wiki/Data-Types)
 - [JavaScript - SQLite] (http://github.com/Siminov/android-web/wiki/Data-Types)
 
 #### 5.2 Basic Database APS's
@@ -108,9 +108,9 @@
 
 ## 7. Database Layer
 
-- [IDatabase Interface] (https://github.com/Siminov/android-web/wiki/IDatabase-Interface)
-- [IDataTypeHandler Interface] (https://github.com/Siminov/android-web/wiki/IDataTypeHandler-Interface)
-- [IQueryBuilder Interface] (https://github.com/Siminov/android-web/wiki/IQueryBuilder-Interface)
+- [Database Interface] (https://github.com/Siminov/android-web/wiki/IDatabase-Interface)
+- [Data Type Handler Interface] (https://github.com/Siminov/android-web/wiki/IDataTypeHandler-Interface)
+- [Query Builder Interface] (https://github.com/Siminov/android-web/wiki/IQueryBuilder-Interface)
 
 ## 8. Service
 
@@ -132,7 +132,7 @@
 - [Handing notification] (https://github.com/Siminov/android-web/wiki/Handing-notification)
 
 ## 11. Siminov Adapter
-- [Using Siminov Adapter] (https://github.com/Siminov/android-web/wiki/Siminov-Adapter)
+- [Using Adapter] (https://github.com/Siminov/android-web/wiki/Siminov-Adapter)
 
 
 ## 12. Handling Libraries
@@ -150,6 +150,3 @@
 - [Connection Exception] (https://github.com/Siminov/android-web/wiki/Connection-Exception)
 - [Notification Exception] (https://github.com/Siminov/android-web/wiki/Notification-Exception)
 
-
-
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/e33c820e69c79ca01d7a6187045be8d6 "githalytics.com")](http://githalytics.com/Siminov/android-web)
