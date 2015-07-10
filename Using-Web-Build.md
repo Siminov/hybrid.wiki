@@ -4,7 +4,7 @@
 * Extract Web build.
 
 
-#### Android Sample: Adding Web build file into app
+**Android Sample:** Adding Web build file into app
 
 ***
 
