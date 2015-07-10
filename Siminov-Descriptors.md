@@ -28,7 +28,7 @@ All these descriptor should be placed in application assets folder.
 **iOS Sample: Application Structure**
 ***
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/application_assests_structure.png "Siminov Web Sample Application")
+![iOS Sample: Application Structure] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/application_assests_structure.png "iOS Sample: Application Structure")
 
 ***
 
