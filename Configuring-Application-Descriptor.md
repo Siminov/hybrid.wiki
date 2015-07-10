@@ -147,6 +147,64 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ```
 
+
+```xml
+
+                <!-- Windows Sample: Application Descriptor -->
+
+    <siminov>
+
+        <property name="name">SIMINOV WEB PHONEGAP SAMPLE</property>	
+        <property name="description">Siminov Web Phonegap Sample Application</property>
+        <property name="version">0.9</property>
+
+
+        <!-- Database Descriptors -->
+        <database-descriptors>
+            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+        </database-descriptors>
+
+	
+        <!-- Service Descriptors -->
+        <service-descriptors>
+            <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+        </service-descriptors>
+	
+    
+        <!-- Sync Descriptors -->
+        <syn-descriptors>
+            <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
+            <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+        </syn-descriptors>
+	
+	
+        <!-- Notification Descriptor -->
+        <notification-descriptor>
+            <property name="sender_id">853402201726</property>
+        </notification-descriptor>
+	
+
+        <!-- Event Handlers -->
+        <event-handlers>
+            <event-handler>SiminovEventHandler</event-handler>
+            <event-handler>DatabaseEventHandler</event-handler>
+            <event-handler>NotificationEventHandler</event-handler>
+            <event-handler>SyncEventHandler</event-handler>
+        </event-handlers>
+
+ 	
+        <!-- Library Descriptors -->
+        <library-descriptors>
+            <library-descriptor>Siminov.Web.Phonegap.Library.Sample.Resources</library-descriptor>
+        </library-descriptors> 
+ 			
+    </siminov>
+
+```
+
+
 > **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
 >
 > - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Application Descriptor.
@@ -159,17 +217,30 @@ Application Descriptor is the one who connects application to Siminov framework.
 >
 > - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Application Descriptor properties based on name provided.
 
+
 ## Application Descriptor Elements
 
 ###### 1. General properties about application
 
 - _**name**_*: Name of application. It is mandatory field. If any resources is created by Siminov Framework then it will be under this folder name.
 
+**Android Sample: Application data folder based on name defined**
+
 ***
 
 ![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
+
+
+**iOS Sample: Application data folder based on name defined**
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+
+***
+
 
 - _**descriptor**_: Description of application. It is optional field. 
 
