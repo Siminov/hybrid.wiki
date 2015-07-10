@@ -1,69 +1,96 @@
 Database Descriptor is the one who defines the schema of database.
 
 ```xml
-			<!-- Design Of DatabaseDescriptor.si.xml -->
 
+                  <!-- Design Of DatabaseDescriptor.si.xml -->
 
-<database-descriptor>
+    <database-descriptor>
 
-    <!-- General Database Descriptor Properties -->
-    
-	    <!-- Mandatory Field -->
-	<property name="database_name">name_of_database_file</property>
+        <!-- General Database Descriptor Properties -->
+            <!-- Mandatory Field -->
+        <property name="database_name">name_of_database_file</property>
 
-		<!-- Optional Field (Default is sqlite)-->
-	<property name="type">type_of_database</property>
+            <!-- Optional Field (Default is sqlite)-->
+        <property name="type">type_of_database</property>
 
-		<!-- Mandatory Field -->
-	<property name="version">database_version</property>
+            <!-- Mandatory Field -->
+        <property name="version">database_version</property>
 			
-		<!-- Optional Field -->
-	<property name="description">database_description</property>
+            <!-- Optional Field -->
+        <property name="description">database_description</property>
 
-		<!-- Optional Field (Default is false) -->
-	<property name="transaction_safe">true/false</property>
+            <!-- Optional Field (Default is false) -->
+        <property name="transaction_safe">true/false</property>
 	
-		<!-- Optional Field (Default is false) -->
-	<property name="external_storage">true/false</property>
+            <!-- Optional Field (Default is false) -->
+        <property name="external_storage">true/false</property>
 		
 
 
-	<!-- Database Mapping Descriptor Paths Needed Under This Database Descriptor -->
+        <!-- Database Mapping Descriptor Paths Needed Under This Database Descriptor -->
+            <!-- Optional Field -->
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
+        </database-mapping-descriptors>
 	
-		<!-- Optional Field -->
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
-	</database-mapping-descriptors>
-	
-</database-descriptor>
+    </database-descriptor>
 
 ```
 
 ```xml
 
-<database-descriptor>
+                 <!-- Android Sample: Database Descriptor -->
 
-	<property name="database_name">SIMINOV-WEB-PHONEGAP-SAMPLE</property>
-	<property name="description">Siminov Web Phonegap Sample Database Config</property>
-	<property name="version">1</property>
-	<property name="transaction_safe">true</property>
-	<property name="external_storage">false</property>
+    <database-descriptor>
 
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
-		<database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
-	</database-mapping-descriptors>
+        <property name="database_name">SIMINOV-WEB-PHONEGAP-SAMPLE</property>
+        <property name="description">Siminov Web Phonegap Sample Database Config</property>
+        <property name="version">1</property>
+        <property name="transaction_safe">true</property>
+        <property name="external_storage">false</property>
 
-</database-descriptor>
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
+            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
+
+    </database-descriptor>
 
 ```
 
-> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
-> - <b>Get Properties - getProperties():</b> It will return all properties associated with Database Descriptor.
-> - <b>Get Property - getProperty(Name of Property):</b> It will return property value associated with property name provided.
-> - <b>Contains Property - containsProperty(Name of Property):</b> It will return TRUE/FALSE whether property exists or not.
-> - <b>Add Property - addProperty(Name of Property, Value of Property ):</b> It will add new property to the  collection of Database Descriptor properties.
-> - <b>Remove Property - removeProperty(Name of Property):</b> It will remove property from Database Descriptor properties based on name provided.
+
+```xml
+
+                 <!-- iOS Sample: Database Descriptor -->
+
+    <database-descriptor>
+
+        <property name="database_name">SIMINOV-WEB-PHONEGAP-SAMPLE</property>
+        <property name="description">Siminov Web Phonegap Sample Database Config</property>
+        <property name="version">1</property>
+        <property name="transaction_safe">true</property>
+        <property name="external_storage">false</property>
+
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
+            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
+
+    </database-descriptor>
+
+```
+
+> **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
+>
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:getProperties]**: It will return all properties associated with Database Descriptor.
+>
+> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
+>
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]:** It will return TRUE/FALSE whether property exists or not.
+>
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Database Descriptor properties.
+>
+> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Database Descriptor properties based on name provided.
 
 ## Database Descriptor Elements
 
@@ -71,11 +98,20 @@ Database Descriptor is the one who defines the schema of database.
 
 - _**database_name**_*: Name of database. It is mandatory field. All database files (.db)'s will be placed under the this folder name.
 
+**Android Sample: Application data folder structure**
 ***
 
-![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_database_name.png "Siminov Web Sample Application Data Folder Structure")
+![Android Sample: Application data folder structure] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_database_name.png "Android Sample: Application data folder structure")
 
 ***
+
+**iOS Sample: Application data folder structure**
+***
+
+![iOS Sample: Application data folder structure] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_database_name.png "iOS Sample: Application data folder structure")
+
+***
+
 
 - _**type**_: It defines the type of database. It is optional field. Default is sqlite.
 
