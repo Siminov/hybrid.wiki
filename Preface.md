@@ -33,6 +33,3 @@ Use Siminov and report any bugs or issues you find. Try your hand at fixing some
 * [Android Wiki] (https://github.com/Siminov/android-web/wiki), [iOS Wiki] (https://github.com/Siminov/ios-web/wiki), [Windows Wiki] (https://github.com/Siminov/windows-web/wiki)
 * [Android Issue Tracker] (https://github.com/Siminov/android-web/issues), [iOS Issue Tracker] (https://github.com/Siminov/ios-web/issues), [Windows Issue Tracker] (https://github.com/Siminov/windows-web/issues)
 
-
-### Getting Started Guide
-New users may want to first look through the Siminov Getting Started Guide for basic information as well as tutorials. Even seasoned veterans may want to considering perusing the sections pertaining to build artifacts for any changes.
