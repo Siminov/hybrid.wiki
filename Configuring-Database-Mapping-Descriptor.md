@@ -152,7 +152,7 @@ Database Mapping Descriptor is one which does ORM, it maps Native/JavaScript mod
 
 ###### 1. Entity Tag
 
-It map database table to its corresponding POJO class.
+It map database table to its corresponding model class.
 
 - _**table_name**_*: Name of table. It is mandatory field.
 - _**class name**_*: Name of Native/JavaScript model class name which is to be mapped to table name. It is mandatory field.
@@ -186,7 +186,8 @@ For more details see Data Type section of this developer guide.
 >
 >   **Java Data Type's**
 >
->   **Android**: _java.lang.int, java.lang.Integer, java.lang.long, java.lang.Long, java.lang.float, java.lang.Float, >java.lang.boolean, java.lang.Boolean, java.lang.char, java.lang.Character, java.lang.String, java.lang.byte, java.lang.Byte, java.lang.void, java.lang.Void, java.lang.short, java.lang.Short_
+>   **Android**: _java.lang.int, java.lang.Integer, java.lang.long, java.lang.Long, java.lang.float, java.lang.Float, java.lang.boolean, java.lang.Boolean, java.lang.char, java.lang.Character, java.lang.String, java.lang.byte, java.lang.Byte, java.lang.void, java.lang.Void, java.lang.short, java.lang.Short_
+>
 >   **iOS**: _int, long, float, bool, char, NSString, byte, void, short_
 >
 > - **Web Class**: If you have mapped model class in Web then specify JavaScript Variable data type.
