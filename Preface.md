@@ -8,32 +8,30 @@ Siminov Web Framework is a combination of Core and Connect Framework which handl
 
 - **Database**: Siminov not only takes care of the mapping from JavaScript/Native model classes to database tables (and from JavaScript/Native model data types to SQL data types), but also provides data query and retrieval facilities. It can significantly reduce development time otherwise spent with manual data handling in SQLite. Siminov design goal is to relieve the developer from 99\% of common data persistence-related programming tasks by eliminating the need for manual, hand-crafted data processing using SQLite. However, unlike many other persistence solutions, Siminov does not hide the power of SQLite from you and guarantees that your investment in relational technology and knowledge is as valid as always.
 
-- **Web Service**: Siminov is a lightweight, comprehensive, open source RESTful web API framework for the Java - Android, Objective C - iOS and C \# - Windows platform. It supports major internet transport, data format, and service descriptor standards like HTTP and HTTPS, SMTP, XML, JSON, Atom, and WADL.
+- **Web Service**: Siminov is a lightweight, comprehensive, open source RESTful web API framework for the **Java - Android, Objective C - iOS and C \# - Windows** platform. It supports major internet transport, data format, and service descriptor standards like **HTTP and HTTPS, SMTP, XML, JSON, Atom, and WADL**.
 
 
-### Get Involved
-Use Siminov and report any bugs or issues you find. Try your hand at fixing some bugs or implementing enhancements. Engage with the community using mailing lists, forums, IRC, or other ways listed at https://github.com/Siminov. Help improve or translate this documentation. Contact us on the developer mailing list if you have interest. Spread the word. Let the rest of your organization know about the benefits of Siminov Framework.
+## Get Involved
+Use Siminov and report any bugs or issues you find. Try your hand at fixing some bugs or implementing enhancements. Engage with the community using mailing lists, forums, IRC, or other ways listed at [Siminov](https://github.com/Siminov). Help improve or translate this documentation. Contact us on the developer mailing list if you have interest. Spread the word. Let the rest of your organization know about the benefits of Siminov Framework.
 
 
-###### Siminov Core Framework
-* [Web Site](https://siminov.github.io.com/android-core)
-* [Github Website] (https://github.com/Siminov/android-core)
-* [Wiki] (https://github.com/Siminov/android-core/wiki)
-* [Issue Tracker] (https://github.com/Siminov/android-core/issues)
+#### Core
+
+* [Android Github](https://github.com/Siminov/android-core), [iOS Github](https://github.com/Siminov/ios-core), [Windows Github](https://github.com/Siminov/windows-core)
+* [Android Wiki](https://github.com/Siminov/android-core/wiki), [iOS Wiki](https://github.com/Siminov/ios-core), [Windows Wiki](https://github.com/Siminov/windows-core)
+* [Android Issue Tracker](https://github.com/Siminov/android-core/issues), [iOS Issue Tracker](https://github.com/Siminov/ios-core/issues), [Windows Issue Tracker](https://github.com/Siminov/windows-core/issues)
 
 
-###### Siminov Native Connect Framework
-* [Web Site](https://siminov.github.io.com/android-connect)
-* [Github Website] (https://github.com/Siminov/android-connect)
-* [Wiki] (https://github.com/Siminov/android-connect/wiki)
-* [Issue Tracker] (https://github.com/Siminov/android-connect/issues)
+#### Connect
+* [Android Github](https://github.com/Siminov/android-connect), [iOS Github](https://github.com/Siminov/ios-connect), [Windows Github](https://github.com/Siminov/windows-connect)
+* [Android Wiki](https://github.com/Siminov/android-connect/wiki), [iOS Wiki](https://github.com/Siminov/ios-connect/wiki), [Windows Wiki](https://github.com/Siminov/windows-connect/wiki)
+* [Android Issue Tracker] (https://github.com/Siminov/android-connect/issues), [iOS Issue Tracker] (https://github.com/Siminov/ios-connect/issues), [Windows Issue Tracker] (https://github.com/Siminov/windows-connect/issues)
 
 
-###### Siminov Web Framework
-* [Web Site] (https://siminov.github.io.com/android-web)
-* [Github Website] (https://github.com/Siminov/android-web)
-* [Wiki] (https://github.com/Siminov/android-web/wiki)
-* [Issue Tracker] (https://github.com/Siminov/android-web/issues)
+#### Web
+* [Android Github] (https://github.com/Siminov/android-web), [iOS Github] (https://github.com/Siminov/ios-web), [Windows Github] (https://github.com/Siminov/windows-web)
+* [Android Wiki] (https://github.com/Siminov/android-web/wiki), [iOS Wiki] (https://github.com/Siminov/ios-web/wiki), [Windows Wiki] (https://github.com/Siminov/windows-web/wiki)
+* [Android Issue Tracker] (https://github.com/Siminov/android-web/issues), [iOS Issue Tracker] (https://github.com/Siminov/ios-web/issues), [Windows Issue Tracker] (https://github.com/Siminov/windows-web/issues)
 
 
 ### Getting Started Guide
