@@ -186,8 +186,8 @@ For more details see Data Type section of this developer guide.
 >
 >   **Java Data Type's**
 >
->   Android: java.lang.int, java.lang.Integer, java.lang.long, java.lang.Long, java.lang.float, java.lang.Float, >java.lang.boolean, java.lang.Boolean, java.lang.char, java.lang.Character, java.lang.String, java.lang.byte, >java.lang.Byte, java.lang.void, java.lang.Void, java.lang.short, java.lang.Short
->   iOS: int, long, float, bool, char, NSString, byte, void, short
+>   **Android**: _java.lang.int, java.lang.Integer, java.lang.long, java.lang.Long, java.lang.float, java.lang.Float, >java.lang.boolean, java.lang.Boolean, java.lang.char, java.lang.Character, java.lang.String, java.lang.byte, >java.lang.Byte, java.lang.void, java.lang.Void, java.lang.short, java.lang.Short_
+>   **iOS**: _int, long, float, bool, char, NSString, byte, void, short_
 >
 > - **Web Class**: If you have mapped model class in Web then specify JavaScript Variable data type.
 >
