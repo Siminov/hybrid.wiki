@@ -186,14 +186,14 @@ For more details see Data Type section of this developer guide.
 >
 >   **Java Data Type's**
 >
->   **Android**: _java.lang.int, java.lang.Integer, java.lang.long, java.lang.Long, java.lang.float, java.lang.Float, >java.lang.boolean, java.lang.Boolean, java.lang.char, java.lang.Character, java.lang.String, java.lang.byte, >java.lang.Byte, java.lang.void, java.lang.Void, java.lang.short, java.lang.Short_
+>   **Android**: _java.lang.int, java.lang.Integer, java.lang.long, java.lang.Long, java.lang.float, java.lang.Float, >java.lang.boolean, java.lang.Boolean, java.lang.char, java.lang.Character, java.lang.String, java.lang.byte, java.lang.Byte, java.lang.void, java.lang.Void, java.lang.short, java.lang.Short_
 >   **iOS**: _int, long, float, bool, char, NSString, byte, void, short_
 >
 > - **Web Class**: If you have mapped model class in Web then specify JavaScript Variable data type.
 >
 > **JavaScript Data Type's**
 >
->   String, Number, Boolean, Array, Object, Null, Undefined
+>   _String, Number, Boolean, Array, Object, Null, Undefined_
 >
 > - **Native and Web Class**: If your mapped model class is in both Native and Web then only specify Native Variable data type, for JavaScript Web will take care.
 
@@ -225,11 +225,12 @@ It defines the structure of index needed on the table.
 
 - _**name**_*: Name of the index. It is mandatory field.
 
-- _**unique**_: <i>TRUE/FALSE</i>. It defines whether index needs to be unique or not. It is not mandatory property. Default value is false.
+- _**unique**_: _TRUE/FALSE_. It defines whether index needs to be unique or not. It is not mandatory property. Default value is false.
 
 (A unique index guarantees that the index key contains no duplicate values and therefore every row in the table is in some way unique).
 
-<p><b>Index Column Tag</b>
+**Index Column Tag**
+
 - _**column**_*: Name of columns included in index. Atleast one column should be included.
 
 ###### 4. Relationship Tag
@@ -245,33 +246,48 @@ record does not need to be stored multiple times in the relating table.
 - _**Many To Many Relationship (many-to-many)**_: In a many-to-many relationship, one or more rows in a table can be related to 0, 1 or many rows in another table. A mapping table is required in order to implement such a relationship.
 
 
-<p><b>Relationship Attributes</b>
+**Relationship Attributes**
 
 - _**refer**_*: Name of variable which needs to be mapped. It is mandatory field.
 
 - _**refer_to**_*: Class name of mapped variable. It is mandatory field.
 
-> <b>Note</b>
-> - <b>POJO Class:</b> It can be define in both Native and Web.
-> - <b>Native Class:</b> If you have mapped POJO class in Native then specify Java class path and name in refer_to TAG.
-> - <b>Web Class:</b> If you have mapped POJO class in Web then specify only JavaScript function name in refer_to TAG.
-> - <b>Both (Native/Web) Class:</b> If you have mapped POJO class in both Native and Web then specify full Java class path and name in refer_to TAG, no need to define for JavaScript because Siminov will automatically assume same name for it.
+> **Note**
+>
+> - **Model Class**: It can be define in both Native and Web.
+>
+> - **Native Class**: If you have mapped model class in Native then specify Java class path and name in refer_to TAG.
+>
+> - **Web Class**: If you have mapped model class in Web then specify only JavaScript function name in refer_to TAG.
+>
+> - **Both (Native/Web) Class**: If you have mapped model class in both Native and Web then specify full model class path and name in refer_to TAG, no need to define for JavaScript because Web will automatically assume same name for it.
 
 
-- _**on_update**_*: <i>cascade/restrict/no action/set null/set_default</b>. It defines action needs to be done, when update occur.
+- _**on_update**_*: _cascade/restrict/no action/set null/set_default_. It defines action needs to be done, when update occur.
 
-- _**on_delete**_*: <i>cascade/restrict/no action/set null/set_default</b>. It defines action needs to be done, when delete occur.
+- _**on_delete**_*: _cascade/restrict/no action/set null/set_default_. It defines action needs to be done, when delete occur.
 
 
-<p><b>Relationship Properties</b>
+**Relationship Properties**
 
 - _**load**_*: It defines whether it need to be load or not.
 
-> <b>Note</b>
+> **Note**
+>
 > - Application developer can assign any name to DatabaseMappingDescriptor.si.xml file.
+>
 > - It descriptor le should be in same place as per defined in DatabaseDescriptor.si.xml file.
 
 
-## Example: Siminov Web Sample Application - Database Mapping Descriptor
+## Android Sample: Database Mapping Descriptor
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "Siminov Web Sample Application")
+***
+![Android Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "Android Sample: Database Mapping Descriptor")
+***
+
+## iOS Sample: Database Mapping Descriptor
+
+***
+![iOS Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "iOS Sample: Database Mapping Descriptor")
+***
+
