@@ -18,11 +18,21 @@ Siminov Framework works based on a set of defined descriptors which can be broad
 
 All these descriptor should be placed in application assets folder.
 
+**Android Sample: Application Structure**
 ***
 
 ![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/application_assests_structure.png "Siminov Web Sample Application")
 
 ***
 
+**iOS Sample: Application Structure**
+***
+
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/application_assests_structure.png "Siminov Web Sample Application")
+
+***
+
+
 > Note:
-- All descriptor file name should end with <b>si.xml</b>
+>
+> - All descriptor file name should end with **si.xml**
