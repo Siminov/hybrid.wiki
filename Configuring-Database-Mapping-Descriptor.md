@@ -154,12 +154,12 @@ Database Mapping Descriptor is one which does ORM, it maps Native/JavaScript mod
 
 It map database table to its corresponding model class.
 
-- _**table_name**_*: Name of table. It is mandatory field.
-- _**class name**_*: Name of Native/JavaScript model class name which is to be mapped to table name. It is mandatory field.
+- **table_name***: Name of table. It is mandatory field.
+- **class_name***: Name of Native/JavaScript model class name which is to be mapped to table name. It is mandatory field.
 
 > **Note**
 >
-> - **POJO Class:** It can be define in both Native and Web.
+> - **Model Class:** It can be define in both Native and Web.
 >
 > - **Native Class:** If you mapped model class is in Native then use the class name. Specify full model class name in class_name TAG.
 >
@@ -170,8 +170,8 @@ It map database table to its corresponding model class.
 ###### 2. Attribute Tag
 It map database table column to its corresponding variable of model class.
 
-- _**column_name**_*: Name of column. It is mandatory field.
-- _**variable_name**_*: Name of variable. It is mandatory field.
+- **column_name***: Name of column. It is mandatory field.
+- **variable_name***: Name of variable. It is mandatory field.
 
 **Properties Of Attribute Tag**
 - _**type**_*: Variable data type. It is mandatory property.
@@ -198,9 +198,9 @@ For more details see Data Type section of this developer guide.
 >
 > - **Native and Web Class**: If your mapped model class is in both Native and Web then only specify Native Variable data type, for JavaScript Web will take care.
 
-- _**primary_key**_*: **TRUE/FALSE**. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
+- **primary_key***: **TRUE/FALSE**. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
 
-- _**not_null**_*: **TRUE/FALSE**. It defines whether the column value can be empty or not. It is optional property. Default value is false.
+- **not_null***: **TRUE/FALSE**. It defines whether the column value can be empty or not. It is optional property. Default value is false.
 
 - _**unique**_*: **TRUE/FALSE**. It defines whether the column value should be unique or not. It is optional property. Default value is false.
 
@@ -251,7 +251,7 @@ record does not need to be stored multiple times in the relating table.
 
 - _**refer**_*: Name of variable which needs to be mapped. It is mandatory field.
 
-- _**refer_to**_*: Class name of mapped variable. It is mandatory field.
+- **refer_to***: Class name of mapped variable. It is mandatory field.
 
 > **Note**
 >
@@ -264,9 +264,9 @@ record does not need to be stored multiple times in the relating table.
 > - **Both (Native/Web) Class**: If you have mapped model class in both Native and Web then specify full model class path and name in refer_to TAG, no need to define for JavaScript because Web will automatically assume same name for it.
 
 
-- _**on_update**_*: _cascade/restrict/no action/set null/set_default_. It defines action needs to be done, when update occur.
+- **on_update***: _cascade/restrict/no action/set null/set_default_. It defines action needs to be done, when update occur.
 
-- _**on_delete**_*: _cascade/restrict/no action/set null/set_default_. It defines action needs to be done, when delete occur.
+- **on_delete***: _cascade/restrict/no action/set null/set_default_. It defines action needs to be done, when delete occur.
 
 
 **Relationship Properties**
