@@ -265,36 +265,55 @@ Application Descriptor is the one who connects application to Siminov framework.
 ###### 8. Event handlers implemented by application 
 
 - Siminov Framework provides two type of event handlers
-<p> <b>- ISiminovEvents:</b>
-It contains events associated with life cycle of Siminov Framework. such as <b>On Siminov Initialized</b>, <b>On First Time Siminov Initialized</b>, <b>On Siminov Stopped</b>.
-<p> <b>- IDatabaseEvents:</b>
-It contains events associated with database operations. such as <b>On Database Created</b>, <b>On Database Dropped</b>, <b>On Table Created</b>, <b>On Table Dropped</b>, <b>On Index Created</b>, <b>On Index Dropped</b>.
-<p> <b>- ISyncEvents:</b>
-It contain events associated with sync operations. such as <b>On Sync Start</b>, <b>On Sync Queued</b>, <b>On Sync Finished</b>, <b>On Sync Terminated</b>.
-<p> <b>- INotificationEvents:</b>
-It contain events associated with notification. such as <b>On Notification Registered</b>, <b>On Notification Unregistered</b>, <b>On Notification Message</b>, <b>On Notification Error</b>.
+
+- **ISiminovEvents:**
+It contains events associated with life cycle of Siminov Framework. such as **On Siminov Initialized**, **On First Time Siminov Initialized**, **On Siminov Stopped**.
+
+- **IDatabaseEvents:**
+It contains events associated with database operations. such as **On Database Created**, **On Database Dropped**, **On Table Created**, **On Table Dropped**, **On Index Created**, **On Index Dropped**.
+
+- **ISyncEvents:**
+It contain events associated with sync operations. such as **On Sync Start**, **On Sync Queued**, **On Sync Finished**, **On Sync Terminated**.
+
+- **INotificationEvents:**
+It contain events associated with notification. such as **On Notification Registered**, **On Notification Unregistered**, **On Notification Message**, **On Notification Error**.
 
 - Application can implement these event handlers based on there requirement.
 
-> <b>Note</b>
-> - <b>Event Handler:</b> It can be define in both Native and Web.
-> - <b>Native Event Handler:</b> If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
-> - <b>Web Event Handler:</b> If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
-> - <b>Both (Native/Web) Event Handler:</b> If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
+> **Note**
+>
+> - **Event Handler:** It can be define in both Native and Web.
+>
+> - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using **Android - Java, iOS - Objective C, Windows - C#**. Specify full class path and name in ApplicationDescriptor.si.xml.
+>
+> - **Web Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
+>
+> - **Both (Native/Web) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
 
 ###### 8. Paths of library descriptor needed by the application 
 
-> <b>Note</b>
+> **Note**
+>
 > - Provide full package name under which LibraryDescriptor.si.xml file is placed.
+>
 > - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
 
 
-<br>
-> <b>Note</b>
-> - Application descriptor le name should always be same as ApplicationDescriptor.si.xml only.
-> - It should always be in root folder of application assests.
+> **Note**
+>
+> - Application descriptor name should always be same as ApplicationDescriptor.si.xml only.
+>
+> - It should always be in root folder of application assets.
 
 
-## Example: Siminov Web Sample Application - Application Descriptor
+## Android Sample: Application Descriptor
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_descriptor_path_example.png "Siminov Web Sample Application")
+***
+![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_descriptor_path_example.png "Android Sample: Application Descriptor")
+***
+
+## iOS Sample: Application Descriptor
+
+***
+![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_descriptor_path_example.png "iOS Sample: Application Descriptor")
+***
