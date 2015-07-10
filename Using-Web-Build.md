@@ -1,7 +1,7 @@
-* Download Siminov Core jar from http://siminov.github.io/android-web/builds.html
-* Download Siminov Connect build from http://siminov.github.io/android-web/builds.html
-* Download Siminov Web build from http://siminov.github.io/android-web/builds.html
-* Extract Siminov Web build into folder.
+* Download Core from [Build](http://siminov.github.io/android-web/build.html)
+* Download Connect from [Build](http://siminov.github.io/android-web/builds.html)
+* Download Web from [Build](http://siminov.github.io/android-web/builds.html)
+* Extract Web build.
 
 ***
 
