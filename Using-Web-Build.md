@@ -3,6 +3,9 @@
 * Download Web from [Build](http://siminov.github.io/android-web/builds.html)
 * Extract Web build.
 
+
+#### Android Sample: Adding Web build file into app
+
 ***
 
 ![Extract Siminov Build] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_build_extract.png)
@@ -15,7 +18,7 @@
 
 ***
 
-* Add both <b>Native</b> and <b>Web</b> jar's into your application libs folder.
+* Add both **Native** and **Web** jar's into your application libs folder.
 
 ***
 
@@ -59,6 +62,6 @@
 
 ***
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_cordova_into_project.png)
+![Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_cordova_into_project.png)
 
 ***
