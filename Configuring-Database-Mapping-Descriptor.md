@@ -289,6 +289,6 @@ record does not need to be stored multiple times in the relating table.
 ## iOS Sample: Database Mapping Descriptor
 
 ***
-![iOS Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "iOS Sample: Database Mapping Descriptor")
+![iOS Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "iOS Sample: Database Mapping Descriptor")
 ***
 
