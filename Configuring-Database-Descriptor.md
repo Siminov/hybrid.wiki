@@ -118,27 +118,44 @@ Database Descriptor is the one who defines the schema of database.
 - _**descriptor**_: Description of database. It is optional field.
 
 - _**transaction_safe**_: (TRUE|FALSE), Control whether or not the database is made thread-safe by using locks around critical sections.
-<p>This is pretty expensive, so if you know that your DB will only be used by a multi threads then you should set this to true.
-<p>The default is false. It is optional field.
 
-- _**external_storage**_: It specifies whether database resources needs to be saved on external storage or not (SDCard). It is optional field. Default is false.
+This is pretty expensive, so if you know that your DB will only be used by a multi threads then you should set this to true.
 
-> <b>Note</b>
+The default is false. It is optional field.
+
+- _**external_storage**_: It specifies whether database resources needs to be saved on external storage or not (SDCard). It is optional field. Default is false.
+
+> **Note**
+>
 > Siminov does not provide any security for database. If you want your database data needs to encrypted, then you can include SQLCipher implementation provided by Siminov Framework in your application. For more detail see SQLCipher Encryption section of this developer guide.
 
 ###### 2. Paths of database mapping descriptor needed under this database descriptor.
 
-> <b>Note</b>
+> **Note**
+>
 > - Provide full database mapping descriptor file path if you have used XML format to define ORM.
+>
 > - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
 
 ###### 4. Important points about DatabaseDescriptor.si.xml
 
-> <b>Note</b>
+> **Note**
+>
 > - You can specify any name for DatabaseDescriptor.si.xml file.
+>
 > - If any database folder is created, it will be on the name of database defined in DatabaseDescriptor.si.xml file.
 
-## Example: Siminov Web Sample Application - DatabaseDescriptor.si.xml
+## Android Sample: Database Descriptor
 
-![Siminov Web Sample Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_database_descriptor_path_example.png "Siminov Web Sample Application - DatabaseDescriptor.si.xml")
+***
+![Android Sample: Database Descriptor] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_database_descriptor_path_example.png "Android Sample: Database Descriptor")
+***
+
+## iOS Sample: Database Descriptor
+
+***
+![iOS Sample: Database Descriptor] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_database_descriptor_path_example.png "iOS Sample: Database Descriptor")
+***
+
+
