@@ -1,163 +1,163 @@
 Application Descriptor is the one who connects application to Siminov framework. It provide basic information about application, which defines the behaviour of application.
+
 ```xml
-				<!-- Design Of ApplicationDescriptor.si.xml -->
 
-<siminov>
+                   <!-- Design Of ApplicationDescriptor.si.xml -->
+    <siminov>
     
-	<!-- General Application Description Properties -->
+        <!-- General Application Description Properties -->
+            <!-- Mandatory Field -->
+        <property name="name">application_name</property>	
 	
-		<!-- Mandatory Field -->
-	<property name="name">application_name</property>	
+            <!-- Optional Field -->
+        <property name="description">application_description</property>
 	
-		<!-- Optional Field -->
-	<property name="description">application_description</property>
-	
-		<!-- Mandatory Field (Default is 0.0) -->
-	<property name="version">application_version</property>
+            <!-- Mandatory Field (Default is 0.0) -->
+        <property name="version">application_version</property>
 
 
-	<!-- Database Descriptors Used By Application (zero-to-many) -->	
-		<!-- Optional Field's -->
-	<database-descriptors>
-		<database-descriptor>full_path_of_database_descriptor_file</database-descriptor>
-	</database-descriptors>
+        <!-- Database Descriptors Used By Application (zero-to-many) -->	
+            <!-- Optional Field's -->
+        <database-descriptors>
+            <database-descriptor>full_path_of_database_descriptor_file</database-descriptor>
+        </database-descriptors>
 		
-
-   	<!-- Services -->
-    <service-descriptors>
-  		
-  			<!-- Service -->
-        <service-descriptor>full_path_of_service</service-descriptor>
+        <!-- Services -->
+        <service-descriptors>
+  	
+                <!-- Service -->
+            <service-descriptor>full_path_of_service</service-descriptor>
     
-    </service-descriptors>
+        </service-descriptors>
 
-    
 	
-    <!-- Sync Handlers -->
-    	<!-- Sync Handler -->
-    <sync-descriptors>
+        <!-- Sync Handlers -->
+            <!-- Sync Handler -->
+        <sync-descriptors>
         
-        <sync-descriptor>
+            <sync-descriptor>
             
-           		<!-- Mandatory Field -->
-     		<property name="name">name_of_sync_handler</property>
+                    <!-- Mandatory Field -->
+                <property name="name">name_of_sync_handler</property>
 			
-     			<!-- Optional Field -->
-     		<property name="sync_interval">sync_interval_in_millisecond</property>
+                    <!-- Optional Field -->
+                <property name="sync_interval">sync_interval_in_millisecond</property>
      				
-     			<!-- Optional Field -->
-     				<!-- Default: SCREEN -->
-			<property name="type">INTERVAL|SCREEN</property>
+                    <!-- Optional Field -->
+                        <!-- Default: SCREEN -->
+                    <property name="type">INTERVAL|SCREEN</property>
 			
-     		<!-- Services -->
-     			<!-- Service -->
-     		<services>
-     		    
-     		    <service>name_of_service.name_of_api</service>
-     		    
-     		</services>
-        </sync-descriptor>
+                <!-- Services -->
+                    <!-- Service -->
+                <services>     		    
+                    <service>name_of_service.name_of_api</service>
+                </services>
+            </sync-descriptor>
         
-    </sync-descriptors>
+        </sync-descriptors>
     
-
-    <!-- Push Notification -->
-    <notification-descriptor>
+        <!-- Push Notification -->
+        <notification-descriptor>
         
-        	<!-- Optional Field -->
-        <property name="name_of_property">value_of_property</property>
+                <!-- Optional Field -->
+            <property name="name_of_property">value_of_property</property>
 
-    </notification-descriptor>
+        </notification-descriptor>
     
 	
-	<adapter-descriptors>
+        <adapter-descriptors>
         
-        <!-- Adapter Paths -->
-	    <adapter-descriptor>adapter_path</adapter-descriptor>
+                <!-- Adapter Paths -->
+            <adapter-descriptor>adapter_path</adapter-descriptor>
 	    	        
-    </adapter-descriptors>
+        </adapter-descriptors>
 		
 	
-	<!-- Library Descriptors Used By Application (zero-to-many) -->
-		<!-- Optional Field's -->
-	<library-descriptors>
-	 	<library-descriptor>full_path_of_library_descriptor_file</library-descriptor>   
-	</library-descriptors>
+        <!-- Library Descriptors Used By Application (zero-to-many) -->
+            <!-- Optional Field's -->
+        <library-descriptors>
+            <library-descriptor>full_path_of_library_descriptor_file</library-descriptor>   
+        </library-descriptors>
 	
 	
-	<!-- Event Handlers Implemented By Application (zero-to-many) -->
-	
-		<!-- Optional Field's -->
-	<event-handlers>
-		<event-handler>full_java_class_path_of_event_handler/javascript_class_path_of_event_handler (ISiminovHandler/IDatabaseHandler)</event-handler>
-	</event-handlers>
+         <!-- Event Handlers Implemented By Application (zero-to-many) -->
+             <!-- Optional Field's -->
+         <event-handlers>
+             <event-handler>full_java_class_path_of_event_handler/javascript_class_path_of_event_handler (ISiminovHandler/IDatabaseHandler)</event-handler>
+         </event-handlers>
 
-</siminov>
+    </siminov>
 
 ```
 
 
 ```xml
-								<!-- Example: ApplicationDescriptor.si.xml Of Siminov Web Sample -->
 
-<siminov>
+                <!-- Android Sample: Application Descriptor -->
 
-	<property name="name">SIMINOV WEB PHONEGAP SAMPLE</property>	
-	<property name="description">Siminov Web Phonegap Sample Application</property>
-	<property name="version">0.9</property>
+    <siminov>
+
+        <property name="name">SIMINOV WEB PHONEGAP SAMPLE</property>	
+        <property name="description">Siminov Web Phonegap Sample Application</property>
+        <property name="version">0.9</property>
 
 
-	<!-- Database Descriptors -->
-	<database-descriptors>
-		<database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
-	</database-descriptors>
+        <!-- Database Descriptors -->
+        <database-descriptors>
+            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+        </database-descriptors>
 
 	
-	<!-- Service Descriptors -->
-	<service-descriptors>
-	    <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
-	    <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
-	    <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
-	</service-descriptors>
+        <!-- Service Descriptors -->
+        <service-descriptors>
+            <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+        </service-descriptors>
 	
     
-	<!-- Sync Descriptors -->
-	<syn-descriptors>
-	    <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
-	    <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
-	</syn-descriptors>
+        <!-- Sync Descriptors -->
+        <syn-descriptors>
+            <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
+            <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+        </syn-descriptors>
 	
 	
-	<!-- Notification Descriptor -->
-	<notification-descriptor>
-        <property name="sender_id">853402201726</property>
-    </notification-descriptor>
+        <!-- Notification Descriptor -->
+        <notification-descriptor>
+            <property name="sender_id">853402201726</property>
+        </notification-descriptor>
 	
 
-	<!-- Event Handlers -->
- 	<event-handlers>
-	    <event-handler>siminov.web.phonegap.sample.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.web.phonegap.sample.events.DatabaseEventHandler</event-handler>
-	    <event-handler>siminov.web.phonegap.sample.events.NotificationEventHandler</event-handler>
-   	    <event-handler>siminov.web.phonegap.sample.events.SyncEventHandler</event-handler>
-	</event-handlers>
+        <!-- Event Handlers -->
+        <event-handlers>
+            <event-handler>siminov.web.phonegap.sample.events.SiminovEventHandler</event-handler>
+            <event-handler>siminov.web.phonegap.sample.events.DatabaseEventHandler</event-handler>
+            <event-handler>siminov.web.phonegap.sample.events.NotificationEventHandler</event-handler>
+            <event-handler>siminov.web.phonegap.sample.events.SyncEventHandler</event-handler>
+        </event-handlers>
 
  	
- 	<!-- Library Descriptors -->
- 	<library-descriptors>
- 	    <library-descriptor>siminov.web.phonegap.library.sample.resources</library-descriptor>
- 	</library-descriptors> 
+        <!-- Library Descriptors -->
+        <library-descriptors>
+            <library-descriptor>siminov.web.phonegap.library.sample.resources</library-descriptor>
+        </library-descriptors> 
  			
-</siminov>
+    </siminov>
 
 ```
 
-> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
-> - <b>Get Properties - getProperties():</b> It will return all properties associated with Application Descriptor.
-> - <b>Get Property - getProperty(Name of Property):</b> It will return property value associated with property name provided.
-> - <b>Contains Property - containsProperty(Name of Property):</b> It will return TRUE/FALSE whether property exists or not.
-> - <b>Add Property - addProperty(Name of Property, Value of Property ):</b> It will add new property to the  collection of Application Descriptor properties.
-> - <b>Remove Property - removeProperty(Name of Property):</b> It will remove property from Application Descriptor properties based on name provided.
+> **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
+>
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Application Descriptor.
+>
+> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
+>
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
+>
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Application Descriptor properties.
+>
+> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Application Descriptor properties based on name provided.
 
 ## Application Descriptor Elements
 
