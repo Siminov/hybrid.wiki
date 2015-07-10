@@ -67,17 +67,17 @@
 ***
 
 
-**iOS Sample:** Adding Web build file into app
+**Windows Sample:** Adding Web build file into app
 
 ***
 
-![Extract Siminov Build] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_build_extract.png)
+![Extract Siminov Build] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_build_extract.png)
 
 ***
 
 ***
 
-![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_build_extracted.png)
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_build_extracted.png)
 
 ***
 
@@ -85,7 +85,7 @@
 
 ***
 
-![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_siminov_jars.png)
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_siminov_jars.png)
 
 ***
 
@@ -93,7 +93,7 @@
 
 ***
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_siminov_js_to_application_assets.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_siminov_js_to_application_assets.png)
 
 ***
 
@@ -101,7 +101,7 @@
 
 ***
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_siminov_js_to_application_view.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_siminov_js_to_application_view.png)
 
 ***
 
@@ -117,7 +117,7 @@
 
 ***
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_cordova_jar.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_cordova_jar.png)
 
 ***
 
@@ -125,6 +125,69 @@
 
 ***
 
-![Web Sample Application] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_cordova_into_project.png)
+![Web Sample Application] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_cordova_into_project.png)
+
+***
+
+
+**iOS Sample:** Adding Web build file into app
+
+***
+
+![Extract Siminov Build] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_build_extract.png)
+
+***
+
+***
+
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_build_extracted.png)
+
+***
+
+* Add both **Native** and **Web** jar's into your application libs folder.
+
+***
+
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_siminov_jars.png)
+
+***
+
+* Add Siminov Web (Siminov.js) to your assets folder.
+
+***
+
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_siminov_js_to_application_assets.png)
+
+***
+
+* Include Siminov Web (Siminov.js) in your view.
+
+***
+
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_siminov_js_to_application_view.png)
+
+***
+
+* Invoke Siminov Initialization on device ready event.
+
+```javascript
+<script>
+       document.addEventListener("deviceready", Siminov.initialize, false);
+</script>
+````
+
+* Add Cordova Jar into your application libs folder.
+
+***
+
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_add_cordova_jar.png)
+
+***
+
+* Include Coredova JS file Into Your Project
+
+***
+
+![Web Sample Application] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_cordova_into_project.png)
 
 ***
