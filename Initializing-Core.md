@@ -241,53 +241,30 @@ Any resource created by siminov framework is places in resource layer of siminov
 
 ```
 
-#### Windows: Resource Manager
+#### JavaScript: Resource Manager
 
 
-```c#
+```javascript
 
-    public class ResourceManager 
-    {
+    var ResourceManager = (function() {
 
-        static ResourceManager GetInstance();
+        var resourceManager;
 	
-        ApplicationDescriptor GetApplicationDescriptor();
+        return {
+            getInstance : function();
+        }
 	
-        void SetApplicationDescriptor(ApplicationDescriptor applicationDescriptor);
+        function ResourceManager() {
+		
+            this.getApplicationDescriptor = function();
 	
-        IEnumerator<String> GetDatabaseDescriptorPaths();
-	
-        DatabaseDescriptor GetDatabaseDescriptorBasedOnPath(String databaseDescriptorPath);
-	
-        DatabaseDescriptor GetDatabaseDescriptorBasedOnName(String databaseDescriptorName);
-	
-        IEnumerator<DatabaseDescriptor> GetDatabaseDescriptors();
-	
-        DatabaseDescriptor GetDatabaseDescriptorBasedOnClassName(String className);
-	
-        String GetDatabaseDescriptorNameBasedOnClassName(String className);
-	
-        DatabaseDescriptor GetDatabaseDescriptorBasedOnTableName(String tableName);
-	
-        String GetDatabaseDescriptorNameBasedOnTableName(String tableName);
-	
-        DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnClassName(String className);
-	
-        DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnTableName(String tableName);
-	
-        IEnumerator<DatabaseMappingDescriptor> GetDatabaseMappingDescriptors();
-	
-        DatabaseMappingDescriptor RequiredDatabaseMappingDescriptorBasedOnClassName(String className);
-	
-        DatabaseBundle GetDatabaseBundle(String databaseName);
-	
-        IEnumerator<DatabaseBundle> GetDatabaseBundles();
-	
-        void RemoveDatabaseBundle(String databaseDescriptorName);
-	
-        ISiminovEvents GetSiminovEventHandler();
-	
-        IDatabaseEvents GetDatabaseEventHandler();
-    }
+            this.getDatabaseDescriptor = function(databaseName);
+
+            this.getDatabaseMappingDescriptorBasedOnClassName = function(className);
+
+            this.getDatabaseMappingDescriptorBasedOnTableName = function(tableName);
+        }
+		
+    }) ();
 
 ```
