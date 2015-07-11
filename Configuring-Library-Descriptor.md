@@ -67,6 +67,24 @@ Library Descriptor is the one who defines the properties of library.
 
 ```
 
+
+```xml
+
+                 <!-- iOS Sample: Library Descriptor -->
+
+    <library-descriptor>
+
+        <property name="name">SIMINOV-WEB-PHONEGAP-LIBRARY-SAMPLE</property>
+        <property name="description">Siminov Web Phonegap Library Sample</property>
+
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
+	 
+    </library-descriptor>
+
+```
+
 > **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
 >
 > - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Library Descriptor.
