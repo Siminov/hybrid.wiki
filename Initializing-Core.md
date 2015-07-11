@@ -118,53 +118,6 @@ _siminov.core.Siminov.initialize()_ API returns IInitializer interface implement
 > - Once Core is initialized it can not be re-initialized.
 
 
-## Windows Initialization
-
-#### - _**Initializing Core by extending application class**_
-
-```c#
-
-    sealed partial class App : Application
-    {
-        /// <summary>
-        /// Initializes the singleton application object.  This is the first line of authored code
-        /// executed, and as such is the logical equivalent of main() or WinMain().
-        /// </summary>
-        public App()
-        {
-            this.InitializeComponent();
-            this.Suspending += OnSuspending;
-
-            new Siminov.Core.Sample.Siminov().InitializeSiminov();
-        }
-    }
-
-```
-
-
-#### Windows:IInitializer Interface
-_Siminov.Core.Siminov.Initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
-
-
-```c#
-
-    public interface IInitializer 
-    {
-
-        void AddParameter(Object object);
-	
-        void Start();
-	
-    }
-
-```
-
-
-> **Note**
->
-> - Windows provides support in every application to create an application wide class. The base class for this is the _Windows.UI.Xaml.Application_ class.
-
-
 > **Note**
 >
 > - Application should call _Siminov.Core.Siminov_ initialize only once in the life time of application.
