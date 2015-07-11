@@ -31,7 +31,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
-## iOS API: Sync Event
+**iOS API: Sync Event**
 
 ```objective-c
 
