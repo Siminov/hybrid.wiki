@@ -1,34 +1,54 @@
 Siminov Framework provides few event notifiers which gets triggered based on particular action. Application have to provide implementation for these event notifiers and register them with Siminov.
 
-> <b>Note</b>
-> - If you use Siminov Web Framework it is mandatory to register for Events.
-> - If you use only Siminov Core Framework it is not mandatory to register for events.
-<br>
-> - <b>Event Handler:</b> It can be define in both Native and Web.
-> - <b>Native Event Handler:</b> If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
-> - <b>Web Event Handler:</b> If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
-> - <b>Both (Native/Web) Event Handler:</b> If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically accume same name for it.
+> **Note**
+>
+> - **Event Handler:** It can be define in both Native and Web.
+>
+> - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using Native language. Specify full model class path and name in ApplicationDescriptor.si.xml.
+>
+> - **Web Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript function name in ApplicationDescriptor.si.xml.
+>
+> - **Both (Native/Web) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full model class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
-***
-<b>ISync</b> is a event handler which automatically gets triggered when action happen with sync. Application have to provide implementation for <i>ISync</i> event notifier and register them with siminov.
 
-```xml
+**ISync** is a event handler which automatically gets triggered when action happen with sync. Application have to provide implementation for _ISync_ event notifier and register them with siminov.
 
-public interface ISyncEvents {
 
-	public void onStart(ISyncRequest syncRequest);
+**Java API: ISyncEvents**
 
-	
-	public void onQueue(ISyncRequest syncRequest);
+```java
 
-	
-	public void onFinish(ISyncRequest syncRequest);
+    public interface ISyncEvents {
 
-	
-	public void onTerminate(ISyncRequest syncRequest);
-}
+        public void onStart(ISyncRequest syncRequest);
+
+        public void onQueue(ISyncRequest syncRequest);
+
+        public void onFinish(ISyncRequest syncRequest);
+
+        public void onTerminate(ISyncRequest syncRequest);
+    }
 
 ```
+
+## iOS API: Sync Event
+
+```objective-c
+
+    @implementation DatabaseEventHandler
+
+        - (void)onStart:(SIKISyncRequest * const)syncRequest;
+
+        - (void)onQueue:(SIKISyncRequest * const)syncRequest;
+
+        - (void)onFinish:(SIKISyncRequest * const)syncRequest;
+
+        - (void)onTerminate:(SIKISyncRequest * const)syncRequest;
+    
+    @end
+
+```
+
 
 ###### On Start - (onStart): 
 This method is called then a Sync is started. In this you can initialize resources related to Sync. Once OnStart has finished, Connect will call OnQueue.
