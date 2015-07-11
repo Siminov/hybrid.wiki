@@ -49,67 +49,37 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
+**JavaScript API: ISyncEvents**
 
-###### On Start - (onStart): 
+```java
+
+    function ISyncEvents() {
+
+        this.onStart = function(syncRequest) {};
+
+        this.onQueue = function(syncRequest) {};
+
+        this.onFinish = function(syncRequest) {};
+
+        this.onTerminate = function(syncRequest) {};
+    }
+
+```
+
+
+
+###### On Start - [Android:onStart | iOS:onStart | JavaScript:onStart]:
+ 
 This method is called then a Sync is started. In this you can initialize resources related to Sync. Once OnStart has finished, Connect will call OnQueue.
 
-###### On Queue - (onQueue):
+###### On Queue - [Android:onQueue | iOS:onQueue | JavaScript:onQueue]:
 This method is called then the Sync request is added to the Queue.
 
 
-###### On Finish - (onFinish):
+###### On Finish - [Android:onFinish | iOS:onFinish | JavaScript:onFinish]:
 This method is called then Sync request completes its all synchronization data with web service.
 
 
-###### On Terminate - (onTerminate):
+###### On Terminate - [Android:onTerminate | iOS:onTerminate | JavaScript:onTerminate]:
 This method is called if there is any error/exception while synchronizing data with web service.
 
-<p>
-* <b>ISync Native Event Handler</b>:
-
-```java
-public class SyncEventHandler implements ISyncEvents {
-
-	public void onStart(ISyncRequest syncRequest) {
-		//On Start
-	}
-
-	public void onQueue(ISyncRequest syncRequest) {
-		//On Queue
-	}
-
-	public void onFinish(ISyncRequest syncRequest) {
-		//On Finish
-	}
-
-	public void onTerminate(ISyncRequest syncRequest) {
-		//On Terminate
-	}
-}
-
-```
-
-<p>
-* <b>ISync Web Event Handler</b>
-
-```java
-function SyncEventHandler() {
-
-	this.onStart = function(syncRequest) {
-		//On Start
-	}
-
-	this.onQueue = function(syncRequest) {
-		//On Queue
-	}
-
-	this.onFinish = function(syncRequest) {
-		//On Finish
-	}
-
-	this.onTerminate = function(syncRequest) {
-		//On Terminate
-	}
-}
-
-```
