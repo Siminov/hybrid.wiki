@@ -5,8 +5,10 @@ Web provides few event notifiers which gets triggered based on particular action
 > - **Event Handler:** It can be define in both Native and Web.
 >
 > - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using Native language. Specify full model class path and name in ApplicationDescriptor.si.xml.
+>
 > - **Web Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
-> - **Both (Native/Web) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it.
+>
+> - **Both (Native/Web) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full model class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
 ***
 **ISiminov**: It provide API's related to life cycle of Siminov Framework
@@ -44,7 +46,23 @@ Web provides few event notifiers which gets triggered based on particular action
 ```
 
 
-###### 1. On First Time Siminov Initialized - [Android:onFirstTimSiminovInitialized | iOS:onFirstTimSiminovInitialized]
+#### JavaScript API: Event Handler
+
+```javascript
+
+    function ISiminovEvents {
+
+        this.onFirstTimeSiminovInitialized = function() {};
+
+        this.onSiminovInitialized = function() {};
+
+        this.onSiminovStopped = function() {};
+    }
+
+```
+
+
+###### 1. On First Time Siminov Initialized - [Android:onFirstTimSiminovInitialized | iOS:onFirstTimSiminovInitialized | JavaScript:onFirstTimSiminovInitialized]
 
 It is triggered when core is initialized for first time. In this you can perform tasks which are related to initialization of things only first time of application starts.
 
@@ -71,13 +89,22 @@ time, Since it is to be done only once, therefore we will use this API:
 
 ```
 
+#### JavaScript Sample: First Time Siminov Initialized 
+
+```java
+
+    function onFirstTimeSiminovInitialized() {
+        new DatabaseUtils().prepareData();
+    }
+
+```
 
 > **Note**
 >
 > - This API will be triggered only once when Core is initialized first time.
 
 
-###### 2. On Siminov Initialized - [Android:onSiminovInitialized | iOS:onSiminovInitialized]
+###### 2. On Siminov Initialized - [Android:onSiminovInitialized | iOS:onSiminovInitialized | JavaScript:onSiminovInitialized]
 It is triggered whenever Core is initialized.
 
 > **Note**
@@ -85,7 +112,7 @@ It is triggered whenever Core is initialized.
 > - This doesn't gets triggered when Core is first time initialized, instead of this API will be triggered.
 
 
-###### 3. On Siminov Stopped - [Android:onSiminovStopped | iOS:onSiminovStopped]
+###### 3. On Siminov Stopped - [Android:onSiminovStopped | iOS:onSiminovStopped | JavaScript:onSiminovStopped]
 It is triggered when Core is shutdown.
 
 ## Android Sample: ISiminov Event Handler
