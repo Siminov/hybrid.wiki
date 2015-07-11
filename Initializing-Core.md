@@ -240,31 +240,3 @@ Any resource created by siminov framework is places in resource layer of siminov
     @end
 
 ```
-
-#### JavaScript: Resource Manager
-
-
-```javascript
-
-    var ResourceManager = (function() {
-
-        var resourceManager;
-	
-        return {
-            getInstance : function();
-        }
-	
-        function ResourceManager() {
-		
-            this.getApplicationDescriptor = function();
-	
-            this.getDatabaseDescriptor = function(databaseName);
-
-            this.getDatabaseMappingDescriptorBasedOnClassName = function(className);
-
-            this.getDatabaseMappingDescriptorBasedOnTableName = function(tableName);
-        }
-		
-    }) ();
-
-```
