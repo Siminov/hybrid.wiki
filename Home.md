@@ -110,9 +110,9 @@
 
 ## 8. Database Layer
 
-- [Database Interface] (https://github.com/Siminov/android-web/wiki/IDatabase-Interface)
-- [Data Type Handler Interface] (https://github.com/Siminov/android-web/wiki/IDataTypeHandler-Interface)
-- [Query Builder Interface] (https://github.com/Siminov/android-web/wiki/IQueryBuilder-Interface)
+- [Database Interface] (https://github.com/Siminov/android-web/wiki/Database-Interface)
+- [Data Type Handler Interface] (https://github.com/Siminov/android-web/wiki/Data-Type-Handler-Interface)
+- [Query Builder Interface] (https://github.com/Siminov/android-web/wiki/Query-Builder-Interface)
 
 ## 9. Service
 
