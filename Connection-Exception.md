@@ -1,39 +1,52 @@
 It exposes APIs to Get and Set connection exception information.
 
-* Connection Exception - Native
+#### Android Sample: Connection Exception
+
 ```java
-public class ConnectionException extends SiminovException {
 
-	public String getClassName() { }
-	public void setClassName(String className) { }
+    public class ConnectionException extends Exception {
 
-	public String getMethodName() { }
-	public void setMethodName(String methodName) { }
+        public String getClassName() { }
+        public void setClassName(String className) { }
 
-	public String getMessage() { }
+        public String getMethodName() { }
+        public void setMethodName(String methodName) { }
+
+        public String getMessage() { }
         public void setMessage(String message) { }
 
-}
+    }
+
 ```
 
-* Connection Exception - Web
+#### iOS Sample: Connection Exception 
+
+
+```java
+
+    @interface SIKConnectionException : SICSiminovException
+
+    - (id)initWithClassName:(NSString * const)classname methodName:(NSString * const)methodname message:(NSString * const)exceptionmessage;
+
+    @end
+
+```
+
+#### JavaScript Sample: Connection Exception
 
 ```javascript
 
-function ConnectionException(className, methodName, message) {
-	
-	this.getClassName = function() { }
-	
-	this.setClassName = function(className) { }
-	
-	this.getMethodName = function() { }
-	
-	this.setMethodName = function(className) { }
+    function ConnectionException() {
 
-	this.getMessage = function() { }
-	
-	this.setMessage = function(message) { }
-	
-}
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
+
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
+
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
+
+    }
 
 ```
