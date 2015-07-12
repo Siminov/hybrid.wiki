@@ -1,161 +1,239 @@
-## 1. Total API -  Native
-   - 
-   ```java
-      public ITotal total() throws DatabaseException;
-   ```
-   Returns the total based on column name provided.
-   
-   _**ITotal**_:  Exposes API's to return total of all non-NULL values in the group. The non-standard total() function is provided as a convenient way to work around this design problem in the SQL language. The result of total() is always a floating point value.
+## Total
 
-   ```java
-public interface ITotal {
+Exposes API's to return total of all non-NULL values in the group. The non-standard total() function is provided as a convenient way to work around this design problem in the SQL language. The result of total() is always a floating point value.
 
-	public ITotalClause where(String column);
-	
-	public ITotal whereClause(String whereClause);
-	
-	public ITotalClause and(String column);
-	
-	public ITotalClause or(String column);
+#### Android API: Total
 
-	public ITotal groupBy(String...columns);
-	
-	public ITotalClause having(String column);
+```java
 
-	public ITotal havingClause(String havingClause);
-	
-	public ITotal column(String column);
-	
-	public Object execute() throws DatabaseException;
-	
-}
+    public ITotal total() throws DatabaseException;
 
-   ```
+```
 
-   _**ITotalClause**_: Exposes API's to provide condition on where clause to calculate total.
-   ```java
-public interface ITotalClause {
+- _Android: ITotal Interface_
 
-	public ITotal equalTo(String value);
+```java
 
-	public ITotal notEqualTo(String value);
-	
-	public ITotal greaterThan(String value);
-	
-	public ITotal greaterThanEqual(String value);
-	
-	public ITotal lessThan(String value);
-	
-	public ITotal lessThanEqual(String value);
-	
-	public ITotal between(String start, String end);
-	
-	public ITotal like(String like);
-	
-	public ITotal in(String...values);
-	
-}
+    public interface ITotal {
 
-   ```
-   - <b>Example:</b> 
-   ```java
-	int total = 0;
+        public ITotalClause where(String column);
 	
-	try {
-		total = new Liquor().total()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
-	} catch(DatabaseException de) {
+        public ITotal whereClause(String whereClause);
+	
+        public ITotalClause and(String column);
+	
+        public ITotalClause or(String column);
+
+        public ITotal groupBy(String...columns);
+	
+        public ITotalClause having(String column);
+
+        public ITotal havingClause(String havingClause);
+	
+        public ITotal column(String column);
+	
+        public Object execute() throws DatabaseException;
+	
+    }
+
+```
+
+- _Android: ITotalClause Interface_
+
+```java
+
+    public interface ITotalClause {
+
+        public ITotal equalTo(String value);
+
+        public ITotal notEqualTo(String value);
+	
+        public ITotal greaterThan(String value);
+	
+        public ITotal greaterThanEqual(String value);
+	
+        public ITotal lessThan(String value);
+	
+        public ITotal lessThanEqual(String value);
+	
+        public ITotal between(String start, String end);
+	
+        public ITotal like(String like);
+	
+        public ITotal in(String...values);
+	
+    }
+
+```
+
+###### Android Sample: Get Total 
+
+```java
+
+    int total = 0;
+	
+    try {
+        total = new Liquor().total().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
 		//Log it.
-	} 
-   ```
-
-## 2. Total API -  Web
-   - 
-   ```java
-	this.total = function();
-   ```
-   Returns the total based on column name provided.
-   
-   _**ITotal**_: Exposes API's to return total of all non-NULL values in the group. The non-standard total() function is provided as a convenient way to work around this design problem in the SQL language. The result of total() is always a floating point value.
-
-   ```java
-function ITotal(select) {
-
-    return {
-
-        interfaceName : "ITotal",
-
-        where : select.where,
-
-        whereClause : select.whereClause,
-
-        and : select.and,
-
-        or : select.or,
-
-        groupBy : select.groupBy,
-
-        having : select.having,
-
-        havingClause : select.havingClause,
-
-        column : select.column,
-
-        execute : select.execute
-
     }
 
-}
+```
 
-   ```
+#### iOS API: Total
 
-   _**ITotalClause**_: Exposes API's to provide condition on where clause to calculate total.
-   ```java
-function ITotalClause(clause) {
 
-    return {
+```objective-c
 
-        interfaceName : "ITotalClause",
+    - (id<SICITotal>)total;
 
-        equalTo : clause.equalTo,
+```
 
-        notEqualTo : clause.notEqualTo,
+- _iOS: SICITotal Interface_
 
-        greaterThan : clause.greaterThan,
+```objective-c
 
-        greaterThanEqual : clause.greaterThanEqual,
+    @protocol SICITotal <NSObject>
 
-        lessThan : clause.lessThan,
+    - (id<SICITotalClause>)where:(NSString *)column;
 
-        lessThanEqual : clause.lessThanEqual,
+    - (id<SICITotal>)whereClause:(NSString *)whereClause;
 
-        between : clause.between,
+    - (id<SICITotalClause>)and:(NSString *)column;
+  
+    - (id<SICITotalClause>)or:(NSString *)column;
 
-        like : clause.like,
+    - (id<SICITotal>)groupBy:(NSArray *)columns;
 
-        'in' : clause['in']
+    - (id<SICITotalClause>)having:(NSString *)column;
 
-    }
+    - (id<SICITotal>)havingClause:(NSString *)havingClause;
 
-}
+    - (id<SICITotal>)column:(NSString *)column;
 
-   ```
+    - (id)execute;
+
+    @end
+
+```
+
+- _iOS: SICITotalClause Interface
+
+```objective-c
+
+    @protocol SICITotalClause <NSObject>
+
+    - (id<SICITotal>)equalTo:(id)value;
+
+    - (id<SICITotal>)notEqualTo:(id)value;
+
+    - (id<SICITotal>)greaterThan:(id)value;
  
-   - <b>Example:</b> 
+    - (id<SICITotal>)greaterThanEqual:(id)value;
 
-   ```java
-	var total = 0;
+    - (id<SICITotal>)lessThan:(id)value;
+
+    - (id<SICITotal>)lessThanEqual:(id)value;
+
+    - (id<SICITotal>)between:(id)start end:(id)end;
+
+    - (id<SICITotal>)like:(id)like;
+
+    - (id<SICITotal>)in:(id)values;
+
+    @end
+
+```
+
+
+###### iOS Sample: Get Total 
+
+```objective-c
+
+    double total = 0;
 	
-	try {
-		total = new Liquor().total()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
-	} catch(DatabaseException de) {
+    @try {
+        total = [[[[[[[Liquor alloc] init] total] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+    } @catch(SICDatabaseException *databaseException) {
 		//Log it.
-	}	 
-   ```   
+    }
+
+```
+
+#### JavaScript API: Total
+
+```javascript
+
+    this.total = function();
+
+```
+
+- _JavaScript: ITotal Interface_
+
+```javascript
+
+    function ITotal() {
+
+        this.where = function(column);
+	
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
+
+        this.groupBy = function(columns);
+	
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+	
+    }
+
+```
+
+- _JavaScript: ITotalClause Interface_
+
+```javascript
+
+    function ITotalClause() {
+
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like = function(like);
+	
+        this.in = function(values);
+	
+    }
+
+```
+
+###### JavaScript Sample: Get Total 
+
+```java
+
+    double total = 0;
+	
+    try {
+        total = new Liquor().total().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
