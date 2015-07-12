@@ -1,206 +1,198 @@
-## 1. Delete API -  Native
-   - 
-   ```java
-          public IDelete delete() throws DatabaseException;
-   ```
+## Delete
 
-   _**IDelete**_
-   ```java
+Database class provides following API's to delete tuples from table.
 
-public interface IDelete {
+#### Android API: Delete
 
-	public String INTERFACE_NAME = IDelete.class.getName();
+```java
 
+    public IDelete delete() throws DatabaseException { }
+
+```
+
+- Android API: IDelete Interface
+
+```java
+
+    public interface IDelete {
+
+        public IDeleteClause where(String column);
 	
-	/**
-	 * Column name of which condition will be specified.
-	 * @param column Name of column.
-	 * @return IDeleteClause Interface.
-	 */
-	public IDeleteClause where(String column);
+        public IDelete whereClause(String whereClause); 
+
+        public IDeleteClause and(String column);
 	
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param whereClause Manually created where clause.
-	 * @return IDelete Interface.
-	 */
-	public IDelete whereClause(String whereClause); 
+        public IDeleteClause or(String column);
 
-	/**
-	 * Used to specify AND condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return IDeleteClause Interface.
-	 */
-	public IDeleteClause and(String column);
-	
-	/**
-	 * Used to specify OR condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return IDeleteClause Interface.
-	 */
-	public IDeleteClause or(String column);
-
-	
-	/**
-	 * Used to delete, this method should be called in last to delete tuples from table.
-	 * @throws DatabaseException Throws exception if any error occur while deleting tuples from table. 
-	 */
-	public Object execute() throws DatabaseException;
-
-}
-   ```
-
-   _**IDeleteClause**_: 
-
-   ```java
-public interface IDeleteClause {
-
-	public String INTERFACE_NAME = IDeleteClause.class.getName();
-
-	
-	/**
-	 * Used to specify EQUAL TO (=) condition.
-	 * @param value Value for which EQUAL TO (=) condition will be applied.
-	 * @return IDelete Interface.
-	 */
-	public IDelete equalTo(String value);
-
-	/**
-	 * Used to specify NOT EQUAL TO (!=) condition.
-	 * @param value Value for which NOT EQUAL TO (=) condition will be applied.
-	 * @return IDelete Interface.
-	 */
-	public IDelete notEqualTo(String value);
-	
-	/**
-	 * Used to specify GREATER THAN (>) condition.
-	 * @param value Value for while GREATER THAN (>) condition will be specified.
-	 * @return IDelete Interface.
-	 */
-	public IDelete greaterThan(String value);
-	
-	/**
-	 * Used to specify GREATER THAN EQUAL (>=) condition.
-	 * @param value Value for which GREATER THAN EQUAL (>=) condition will be specified.
-	 * @return IDelete Interface.
-	 */
-	public IDelete greaterThanEqual(String value);
-	
-	/**
-	 * Used to specify LESS THAN (<) condition.
-	 * @param value Value for which LESS THAN (<) condition will be specified.
-	 * @return IDelete Interface.
-	 */
-	public IDelete lessThan(String value);
-	
-	/**
-	 * Used to specify LESS THAN EQUAL (<=) condition.
-	 * @param value Value for which LESS THAN EQUAL (<=) condition will be specified.
-	 * @return IDelete Interface.
-	 */
-	public IDelete lessThanEqual(String value);
-	
-	/**
-	 * Used to specify BETWEEN condition.
-	 * @param start Start Range.
-	 * @param end End Range.
-	 * @return IDelete Interface.
-	 */
-	public IDelete between(String start, String end);
-	
-	/**
-	 * Used to specify LIKE condition.
-	 * @param like LIKE condition.
-	 * @return IDelete Interface.
-	 */
-	public IDelete like(String like);
-	
-	/**
-	 * Used to specify IN condition.
-	 * @param values Values for IN condition.
-	 * @return IDelete Interface.
-	 */
-	public IDelete in(String...values);
-
-}
-   ```
-
-   - <b>Example</b> Siminov Web Sample Application
-
-   ```java
-
-	Liquor liquor = new Liquor();
-	liquor.delete().execute();
-
-   ```
-
-## 2. Delete API -  Web
-   - 
-   ```java
-          this.delete = function();
-   ```
-
-   _**IDelete**_
-   ```java
-
-function IDelete(select) {
-
-	return {
-	
-		interfaceName : "IDelete",
-		
-		where : select.where,
-		
-		whereClause : select.whereClause,
-		
-		and : select.and,
-		
-        or : select.or,
-
-        execute : select.execute
-		
-	}
-
-}
-   ```
-
-   _**IDeleteClause**_
-
-   ```java
-function IDeleteClause(clause) {
-
-    return {
-
-        interfaceName : "IDeleteClause",
-
-        equalTo : clause.equalTo,
-
-        notEqualTo : clause.notEqualTo,
-
-        greaterThan : clause.greaterThan,
-
-        greaterThanEqual : clause.greaterThanEqual,
-
-        lessThan : clause.lessThan,
-
-        lessThanEqual : clause.lessThanEqual,
-
-        between : clause.between,
-
-        like : clause.like,
-
-        'in' : clause['in']
+        public Object execute() throws DatabaseException;
 
     }
 
-}
-   ```
+```
 
-   - <b>Example</b> Siminov Web Sample Application
+- Android API: IDeleteClause Interface
 
-   ```java
+```java
 
-	var liquor = new Liquor();
-	liquor.delete().execute();
+    public interface IDeleteClause {
 
-   ```
+        public IDelete equalTo(String value);
+
+        public IDelete notEqualTo(String value);
+	
+        public IDelete greaterThan(String value);
+	
+        public IDelete greaterThanEqual(String value);
+	
+        public IDelete lessThan(String value);
+	
+        public IDelete lessThanEqual(String value);
+	
+        public IDelete between(String start, String end);
+	
+        public IDelete like(String like);
+	
+        public IDelete in(String...values);
+
+    }
+
+```
+
+###### Android Sample: Delete 
+
+```java
+
+    Liquor liquor = new Liquor();
+    liquor.delete().execute();
+
+```
+
+#### iOS API: Delete
+
+```objective-c
+
+    - (id<SICIDelete>)delete { }
+
+```
+
+- iOS API: SICIDelete
+
+```objective-c
+
+    @protocol SICIDelete <NSObject>
+
+    - (id<SICIDeleteClause>)where:(NSString *)column;
+
+    - (id<SICIDelete>)whereClause:(NSString *)whereClause;
+
+    - (id<SICIDeleteClause>)and:(NSString *)column;
+ 
+    - (id<SICIDeleteClause>)or:(NSString *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- iOS API: SICIDeleteClause
+
+```objective-c
+
+    @protocol SICIDeleteClause <NSObject>
+
+    - (id<SICIDelete>)equalTo:(id)value;
+
+    - (id<SICIDelete>)notEqualTo:(id)value;
+
+    - (id<SICIDelete>)greaterThan:(id)value;
+
+    - (id<SICIDelete>)greaterThan:(id)value;
+ 
+    - (id<SICIDelete>)lessThan:(id)value;
+
+    - (id<SICIDelete>)lessThanEqual:(id)value;
+
+    - (id<SICIDelete>)between:(id)start end:(id)end;
+
+    - (id<SICIDelete>)like:(id)like;
+
+    - (id<SICIDelete>)in:(id)values;
+
+    @end
+
+```
+
+###### iOS Sample: Delete
+
+```objective-c
+
+    Liquor *liquor = [[Liquor alloc] init];
+    [[liquor delete] execute];
+
+```
+
+
+## JavaScript API: Delete
+
+```javascript
+
+    this.delete = function() { }
+
+```
+
+- JavaScript API: IDelete
+
+```javascript
+
+    function IDelete() {
+
+        this.where = function(column) {};
+	
+        this.whereClause = function(whereClause) {}; 
+
+        this.and = function(column) {};
+	
+        this.or = function(column) {};
+
+        this.execute = function() {};
+
+    }
+```
+
+- JavaScript API: IDeleteClause
+
+```javascript
+
+    function IDeleteClause() {
+
+        this.equalTo = function(value) {};
+
+        this.notEqualTo = function(value) {};
+	
+        this.greaterThan = function(value) {};
+	
+        this.greaterThanEqual = function(value) {};
+	
+        this.lessThan = function(value) {};
+	
+        this.lessThanEqual = function(value) {};
+	
+        this.between = function(start, end) {};
+	
+        this.like = function(like) {};
+	
+        this.in = function(values) {};
+
+    }
+
+```
+
+###### JavaScript Sample: Delete 
+
+```c#
+
+    var liquor = new Liquor();
+    liquor.delete().execute();
+
+```
