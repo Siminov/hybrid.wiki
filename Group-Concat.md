@@ -237,7 +237,7 @@ Exposes API's to get group concat that returns a string which is the concatenati
 	
     try {
         groupConcat = new Liquor().groupConcat().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();				
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     }
 
