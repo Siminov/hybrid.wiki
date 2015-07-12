@@ -1,39 +1,51 @@
 It exposes APIs to Get and Set sync exception information.
 
-* Sync Exception - Native
+#### Android Sample: Sync Exception
+
 ```java
-public class SyncException extends SiminovException {
 
-	public String getClassName() { }
-	public void setClassName(String className) { }
+    public class SyncException extends Exception {
 
-	public String getMethodName() { }
-	public void setMethodName(String methodName) { }
+        public String getClassName() { }
+        public void setClassName(String className) { }
 
-	public String getMessage() { }
+        public String getMethodName() { }
+        public void setMethodName(String methodName) { }
+
+        public String getMessage() { }
         public void setMessage(String message) { }
 
-}
+    }
+
 ```
 
-* Sync Exception - Web
+#### iOS Sample: Sync Exception
+
+```objective-c
+
+    @interface SIKSyncException : SICSiminovException
+
+    - (id)initWithClassName:(NSString * const)classname methodName:(NSString * const)methodname message:(NSString * const)exceptionmessage;
+
+    @end
+
+```
+
+#### JavaScript Sample: Sync Exception
 
 ```javascript
 
-function SyncException(className, methodName, message) {
-	
-	this.getClassName = function() { }
-	
-	this.setClassName = function(className) { }
-	
-	this.getMethodName = function() { }
-	
-	this.setMethodName = function(className) { }
+    function SyncException() {
 
-	this.getMessage = function() { }
-	
-	this.setMessage = function(message) { }
-	
-}
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
+
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
+
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
+
+    }
 
 ```
