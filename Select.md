@@ -1,326 +1,334 @@
-## 1. Select API -  Native
-   - a.
-   ```java
-	public ISelect select() throws DatabaseException;
-   ```
+## Select
 
-     _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+Database class provides following API's to fetch tuples from table.
 
-   ```java
+### 1. Select API
 
-public interface ISelect {
+###### Android API: Select
 
-	/**
-	 * Used to specify DISTINCT condition.
-	 * @return ISelect Interface.
-	 */
-	public ISelect distinct();
-	
-	/**
-	 * Column name of which condition will be specified.
-	 * @param column Name of column.
-	 * @return ISelectClause Interface.
-	 */
-	public ISelectClause where(String column);
-	
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param whereClause Manually created where clause.
-	 * @return ISelect Interface.
-	 */
-	public ISelect whereClause(String whereClause);
-	
-	/**
-	 * Used to specify AND condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return ISelectClause Interface.
-	 */
-	public ISelectClause and(String column);
-	
-	/**
-	 * Used to specify OR condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return ISelectClause Interface.
-	 */
-	public ISelectClause or(String column);
-	
-	/**
-	 * Used to specify ORDER BY keyword to sort the result-set.
-	 * @param columns Name of columns which need to be sorted.
-	 * @return ISelect Interface.
-	 */
-	public ISelect orderBy(String...columns);
-	
-	/**
-	 * Used to specify ORDER BY ASC keyword to sort the result-set in ascending order.
-	 * @param columns Name of columns which need to be sorted.
-	 * @return ISelect Interface.
-	 */
-	public ISelect ascendingOrderBy(String...columns);
-	
-	/**
-	 * Used to specify ORDER BY DESC keyword to sort the result-set in descending order.
-	 * @param columns Name of columns which need to be sorted.
-	 * @return ISelect Interface.
-	 */
-	public ISelect descendingOrderBy(String...columns);
+```java
 
-	/**
-	 * Used to specify the range of data need to fetch from table.
-	 * @param limit LIMIT of data.
-	 * @return ISelect Interface.
-	 */
-	public ISelect limit(int limit);
-	
-	/**
-	 * Used to specify GROUP BY statement in conjunction with the aggregate functions to group the result-set by one or more columns.
-	 * @param columns Name of columns.
-	 * @return ISelect Interface.
-	 */
-	public ISelect groupBy(String...columns);
-	
-	/**
-	 * Used to specify HAVING clause to SQL because the WHERE keyword could not be used with aggregate functions.
-	 * @param column Name of column on which condition need to be applied.
-	 * @return ISelectClause Interface.
-	 */
-	public ISelectClause having(String column);
-	
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param havingClause Where clause.
-	 * @return ISelect Interface.
-	 */
-	public ISelect havingClause(String havingClause);
-	
-	/**
-	 * Used to provide name of columns only for which data will be fetched.
-	 * @param column Name of columns.
-	 * @return ISelect Interface.
-	 */
-	public ISelect columns(String...columns);
-	
-	/**
-	 * Used to get tuples, this method should be called in last to get tuples from table.
-	 * @return Return array of model objects.
-	 * @throws DatabaseException Throws exception if any error occur while getting tuples from table. 
-	 */
-	public Object[] execute() throws DatabaseException;
-	
-}
+    public ISelect select() throws DatabaseException;
 
-   ```
+```
 
-     _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+- _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
 
-   ```java
-public interface ISelectClause {
+```java
 
-	/**
-	 * Used to specify EQUAL TO (=) condition.
-	 * @param value Value for which EQUAL TO (=) condition will be applied.
-	 * @return ISelect Interface.
-	 */
-	public ISelect equalTo(String value);
+    public interface ISelect {
 
-	/**
-	 * Used to specify NOT EQUAL TO (!=) condition.
-	 * @param value Value for which NOT EQUAL TO (=) condition will be applied.
-	 * @return ISelect Interface.
-	 */
-	public ISelect notEqualTo(String value);
+        public ISelect distinct();
 	
-	/**
-	 * Used to specify GREATER THAN (>) condition.
-	 * @param value Value for while GREATER THAN (>) condition will be specified.
-	 * @return ISelect Interface.
-	 */
-	public ISelect greaterThan(String value);
+        public ISelectClause where(String column);
 	
-	/**
-	 * Used to specify GREATER THAN EQUAL (>=) condition.
-	 * @param value Value for which GREATER THAN EQUAL (>=) condition will be specified.
-	 * @return ISelect Interface.
-	 */
-	public ISelect greaterThanEqual(String value);
+        public ISelect whereClause(String whereClause);
 	
-	/**
-	 * Used to specify LESS THAN (<) condition.
-	 * @param value Value for which LESS THAN (<) condition will be specified.
-	 * @return ISelect Interface.
-	 */
-	public ISelect lessThan(String value);
+        public ISelectClause and(String column);
 	
-	/**
-	 * Used to specify LESS THAN EQUAL (<=) condition.
-	 * @param value Value for which LESS THAN EQUAL (<=) condition will be specified.
-	 * @return ISelect Interface.
-	 */
-	public ISelect lessThanEqual(String value);
+        public ISelectClause or(String column);
 	
-	/**
-	 * Used to specify BETWEEN condition.
-	 * @param start Start Range.
-	 * @param end End Range.
-	 * @return ISelect Interface.
-	 */
-	public ISelect between(String start, String end);
+        public ISelect orderBy(String...columns);
 	
-	/**
-	 * Used to specify LIKE condition.
-	 * @param like LIKE condition.
-	 * @return ISelect Interface.
-	 */
-	public ISelect like(String like);
+        public ISelect ascendingOrderBy(String...columns);
 	
-	/**
-	 * Used to specify IN condition.
-	 * @param values Values for IN condition.
-	 * @return ISelect Interface.
-	 */
-	public ISelect in(String...values);
-	
-}
+        public ISelect descendingOrderBy(String...columns);
 
-   ```
+        public ISelect limit(int limit);
+	
+        public ISelect groupBy(String...columns);
+	
+        public ISelectClause having(String column);
+	
+        public ISelect havingClause(String havingClause);
+	
+        public ISelect columns(String...columns);
+	
+        public Object[] execute() throws DatabaseException;
+	
+    }
 
-   #### Example:  Select Liquor Where Type Equal To Rum.
+```
 
-   ```java
+- _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
 
-LiquorBrand[] liquorBrands = new LiquorBrand().select()
-				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
-	 			.execute();
-   ```
+```java
 
-   - b.
-   ```java
-	public ISelect select(String query) throws DatabaseException;
-   ```
+    public interface ISelectClause {
+
+        public ISelect equalTo(String value);
+
+        public ISelect notEqualTo(String value);
+	
+        public ISelect greaterThan(String value);
+
+        public ISelect greaterThanEqual(String value);
+	
+        public ISelect lessThan(String value);
+	
+        public ISelect lessThanEqual(String value);
+	
+        public ISelect between(String start, String end);
+	
+        public ISelect like(String like);
+	
+        public ISelect in(String...values);
+	
+    }
+
+```
+
+- **Android Sample: Select**
+
+```java
+
+     LiquorBrand[] liquorBrands = new LiquorBrand().select().where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType).execute();
+```
 
 
-   #### Example: Select Liquor Where Type Equal To RUM.
+###### iOS API: Select
 
-   ```java
+```objective-c
+
+    - (id<SICISelect>)select;
+
+```
+
+- _**SICISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+
+
+```objective-c
+
+    @protocol SICISelect <NSObject>
+
+    - (id<SICISelect>)distinct;
+
+    - (id<SICISelectClause>)where:(NSString *)column;
+
+    - (id<ISelect>)whereClause:(NSString *)whereClause;
+
+    - (id<SICISelectClause>)and:(NSString *)column;
+
+    - (id<SICISelectClause>)or:(NSString *)column;
+
+    - (id<SICISelect>)orderBy:(NSArray *)columns;
+
+    - (id<SICISelect>)ascendingOrderBy:(NSArray *)columns;
+
+    - (id<SICISelect>)descendingOrderBy:(NSArray *)columns;
+
+    - (id<SICISelect>)limit:(int)limit;
+
+    - (id<SICISelect>)groupBy:(NSArray *)columns;
+
+    - (id<SICISelectClause>)having:(NSString *)column;
+
+    - (id<SICISelect>)havingClause:(NSString *)havingClause;
+
+    - (id<SICISelect>)columns:(NSArray *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- _**SICISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+
+
+```objective-c
+
+    @protocol SICISelectClause <NSObject>
+
+    - (id<SICISelect>)equalTo:(id)value;
+
+    - (id<SICISelect>)notEqualTo:(id)value;
+
+    - (id<SICISelect>)greaterThan:(id)value;
+
+    - (id<SICISelect>)greaterThanEqual:(id)value;
+
+    - (id<SICISelect>)lessThan:(id)value;
+ 
+    - (id<SICISelect>)lessThanEqual:(id)value;
+
+    - (id<SICISelect>)between:(id)start end:(id)end;
+
+    - (id<SICISelect>)like:(id)like;
+
+    - (id<SICISelect>)in:(id)values;
+ 
+    @end
+
+```
+
+- **iOS Sample: Select**
+
+```objective-c
+
+    NSArray *liquorBrands = [[[[[[LiquorBrand alloc] init] select] where:[LiquorBrand LIQUOR_TYPE]] equalTo:liquorType] execute];
+```
+
+###### JavaScript API: Select
+
+```javascript
+
+    this.select = function() {};
+
+```
+
+- _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+
+```javascript
+
+    function ISelect(select) {
+
+        return {
+
+            interfaceName: "ISelect",
+
+            distinct: select.distinct,
+
+            where: select.where,
+
+            whereClause: select.whereClause,
+
+            and: select.and,
+
+            or: select.or,
+
+            orderBy: select.orderBy,
+
+            ascendingOrderBy: select.ascendingOrderBy,
+
+            descendingOrderBy: select.descendingOrderBy,
+
+            limit: select.limit,
+
+            groupBy: select.groupBy,
+
+            having: select.having,
+
+            havingClause: select.havingClause,
+
+            columns: select.columns,
+
+            execute: select.execute
+        }
+    }
+
+```
+
+
+- _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+
+```javascript
+
+    function ISelectClause(clause) {
+
+        return {
+
+            interfaceName: "ISelectClause",
+
+            equalTo: clause.equalTo,
+
+            notEqualTo: clause.notEqualTo,
+
+            greaterThan: clause.greaterThan,
+
+            greaterThanEqual: clause.greaterThanEqual,
+
+            lessThan: clause.lessThan,
+
+            lessThanEqual: clause.lessThanEqual,
+
+            between: clause.between,
+
+            like: clause.like,
+
+            'in': clause['in']
+        }
+    }
+
+```
+
+- **JavaScript Sample: Select**
+
+```javascript
+
+    var liquorBrands = new LiquorBrand().select().where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType).execute();
+
+```
+
+## 2. Select Manually API
+
+###### Android API: Select Manually
+
+```java
+
+    public Object[] select(String query) throws DatabaseException;
+
+```
+
+
+- **Android Sample: Select Manually**
+
+```java
+
        String query = "SELECT * FROM LIQUOR";
 	
-	Liquor[] liquors = null;
-	try {
-		liquors = new Liquor().select(query);
-	} catch(DatabaseException de) {
+       Liquor[] liquors = null;
+       try {
+           liquors = new Liquor().select(query);
+       } catch(DatabaseException de) {
 		//Log it.
-	}
+       }
 
+```
 
-   ```
+###### iOS API: Select Manually
 
+```objective-c
 
-## 2. Select API -  Web
-   - a.
-   ```java
-	this.select = function();
-   ```
+    - (NSArray *)select:(NSString *)query;
 
-     _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+```
 
+- **iOS Sample: Select Manually**
 
-   ```java
-function ISelect(select) {
+```objective-c
 
-    return {
-
-        interfaceName : "ISelect",
-
-        distinct : select.distinct,
-
-        where : select.where,
-
-        whereClause : select.whereClause,
-
-        and : select.and,
-
-        or : select.or,
-
-        orderBy : select.orderBy,
-
-        ascendingOrderBy : select.ascendingOrderBy,
-
-        descendingOrderBy : select.descendingOrderBy,
-
-        limit : select.limit,
-
-        groupBy : select.groupBy,
-
-        having : select.having,
-
-        havingClause : select.havingClause,
-
-        columns : select.columns,
-
-        execute : select.execute
-
-    }
-
-}
-
-   ```
-
-     _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
-
-   ```java
-function ISelectClause(clause) {
-
-    return {
-
-        interfaceName : "ISelectClause",
-
-        equalTo : clause.equalTo,
-
-        notEqualTo : clause.notEqualTo,
-
-        greaterThan : clause.greaterThan,
-
-        greaterThanEqual : clause.greaterThanEqual,
-
-        lessThan : clause.lessThan,
-
-        lessThanEqual : clause.lessThanEqual,
-
-        between : clause.between,
-
-        like : clause.like,
-
-        'in' : clause['in']
-
-    }
-
-}
-   ```
-
-   #### Example:  Select Liquor Where Type Equal To Rum.
-   
-   ```java
-      var liquorBrands = new LiquorBrand().select()
-				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
-				.fetch();
-   ```
-
-   
-
-   - b. 
-   ```java
-	this.select = function(query);
-   ```
-
-   #### Example:  Select Liquor Where Type Equal To Rum.
-   ```java
-	String query = "SELECT * FROM LIQUOR";
+    NSString *query = @"SELECT * FROM LIQUOR";
 	
-	var[] liquors = null;
-	try {
-		liquors = new Liquor().select(query);
-	} catch(DatabaseException de) {
+    NSArray *liquors = nil;
+    @try {
+        liquors = [[[Liquor alloc] init] select:query];
+    } @catch(SICDatabaseException *databaseException) {
 		//Log it.
-	}
- 
-   ```
+    }
+
+```
+
+###### JavaScript API: Select Manually
+
+```javascript
+
+    this.select = function(query) {};
+
+```
+
+
+- **JavaScript Sample: Select Manually**
+
+```javascript
+
+       var query = "SELECT * FROM LIQUOR";
+	
+       var liquors = null;
+       try {
+           liquors = new Liquor().select(query);
+       } catch(DatabaseException de) {
+		//Log it.
+       }
+
+```
