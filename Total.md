@@ -232,7 +232,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 	
     try {
         total = new Liquor().total().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     }
 
