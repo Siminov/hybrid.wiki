@@ -103,7 +103,7 @@ Transactions can be nested. When the outer transaction is ended all of the work 
         beer.save();
   
         Database.commitTransaction(databaseDescriptor);
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     } finally {
         Database.endTransaction(databaseDescriptor);
