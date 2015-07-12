@@ -123,7 +123,7 @@ Call refered resource location to get value for property.
 
 ```xml
  
-               <!-- Windows Sample: Referring resource location -->
+               <!-- JavaScript Sample: Referring resource location -->
     <request>
 
         <property name="name">DELETE-LIQUOR</property>
