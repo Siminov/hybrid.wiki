@@ -232,7 +232,7 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 	
     try {
         sum = new Liquor().sum().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     }
 	
