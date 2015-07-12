@@ -1,165 +1,246 @@
-## 1. Count API -  Native
-   - 
-   ```java
-      public ICount count() throws DatabaseException;
-   ```
-   Returns the count of rows based on information provided.
-   
-   _**ICount**_: Exposes API's to get count of the number of times that X is not NULL in a group. The count(*) function (with no arguments) returns the total number of rows in the group.
+## Count
 
-   ```java
-public interface ICount {
+Exposes API's to get count of the number of times that X is not NULL in a group. The count(*) function (with no arguments) returns the total number of rows in the group.
 
-	public ICount distinct();
+#### Android API: Count
+
+```java
 	
-	public ICountClause where(String column);
+    public ICount count() throws DatabaseException;
+
+```
+
+- _Android: ICount_ 
+
+```java
+
+    public interface ICount {
+
+        public ICount distinct();
 	
-	public ICount whereClause(String whereClause);
+        public ICountClause where(String column);
 	
-	public ICountClause and(String column);
+        public ICount whereClause(String whereClause);
 	
-	public ICountClause or(String column);
-
-	public ICount groupBy(String...columns);
+        public ICountClause and(String column);
 	
-	public ICountClause having(String column);
+        public ICountClause or(String column);
 
-	public ICount havingClause(String havingClause);
+        public ICount groupBy(String...columns);
 	
-	public ICount column(String column);
+        public ICountClause having(String column);
+
+        public ICount havingClause(String havingClause);
+
+        public ICount column(String column);
 	
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 	
-}
+    }
 
-   ```
+```
 
-   _**ICountClause**_: Exposes API's to provide condition on where clause to calculate count.
-   ```java
-public interface ICountClause {
+- _Android: ICountClause_
 
-	public ICount equalTo(String value);
+```java
 
-	public ICount notEqualTo(String value);
+    public interface ICountClause {
+
+        public ICount equalTo(String value);
+
+        public ICount notEqualTo(String value);
 	
-	public ICount greaterThan(String value);
+        public ICount greaterThan(String value);
 	
-	public ICount greaterThanEqual(String value);
+        public ICount greaterThanEqual(String value);
 	
-	public ICount lessThan(String value);
+        public ICount lessThan(String value);
 	
-	public ICount lessThanEqual(String value);
+        public ICount lessThanEqual(String value);
 	
-	public ICount between(String start, String end);
+        public ICount between(String start, String end);
 	
-	public ICount like(String like);
+        public ICount like(String like);
 	
-	public ICount in(String...values);
-
-}
-
-   ```
-   - <b>Example:</b> Get count of liquors type equal to RUM.
-   ```java
-	int count = 0;
-	
-	try {
-		count = new Liquor().count().
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
-	} catch(DatabaseException de) {
-		//Log it.
-	}
- 
-   ```
-
-## 2. Count API -  Web
-   - 
-   ```java
-	this.count = function();
-   ```
-   Returns the count of rows based on information provided.
-   
-   _**ICount**_: Exposes API's to get count of the number of times that X is not NULL in a group. The count(*) function (with no arguments) returns the total number of rows in the group.
-
-   ```java
-function ICount(select) {
-
-    return {
-
-        interfaceName : "ICount",
-
-        distinct : select.distinct,
-
-        where : select.where,
-
-        whereClause : select.whereClause,
-
-        and : select.and,
-
-        or : select.or,
-
-        groupBy : select.groupBy,
-
-        having : select.having,
-
-        havingClause : select.havingClause,
-
-        column : select.column,
-
-        execute : select.execute
+        public ICount in(String...values);
 
     }
 
-}
+```
 
-   ```
+###### Android Sample: Get Count
 
-   _**ICountClause**_: Exposes API's to provide condition on where clause to calculate count.
-   ```java
-function ICountClause(clause) {
+```java
 
-    return {
+    int count = 0;
+	
+    try {
+        count = new Liquor().count().where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+	
+```
 
-        interfaceName : "ICountClause",
 
-        equalTo : clause.equalTo,
+#### iOS API: Count
 
-        notEqualTo : clause.notEqualTo,
+```objective-c
 
-        greaterThan : clause.greaterThan,
+    - (id<SICICount>)count;
 
-        greaterThanEqual : clause.greaterThanEqual,
+```
 
-        lessThan : clause.lessThan,
+- _iOS: ICount_
 
-        lessThanEqual : clause.lessThanEqual,
+```objective-c
 
-        between : clause.between,
+    @protocol SICICount <NSObject>
 
-        like : clause.like,
+    - (id<SICICount>)distinct;
 
-        'in' : clause['in']
+    - (id<SICICountClause>)where:(NSString *)column;
+
+    - (id<SICICount>)whereClause:(NSString *)whereClause;
+ 
+    - (id<SICICountClause>)and:(NSString *)column;
+
+    - (id<SICICountClause>)or:(NSString *)column;
+
+    - (id<SICICount>)groupBy:(NSArray *)columns;
+
+    - (id<SICICountClause>)having:(NSString *)column;
+
+    - (id<SICICount>)havingClause:(NSString *)havingClause;
+ 
+    - (id<SICICount>)column:(NSString *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- _iOS: SICICountClause_
+
+```objective-c
+
+    @protocol SICICountClause <NSObject>
+
+    - (id<SICICount>)equalTo:(id)value;
+
+    - (id<SICICount>)notEqualTo:(id)value;
+
+    - (id<SICICount>)greaterThan:(id)value;
+
+    - (id<SICICount>)greaterThanEqual:(id)value;
+
+    - (id<SICICount>)lessThan:(id)value;
+
+    - (id<SICICount>)lessThanEqual:(id)value;
+
+    - (id<SICICount>)between:(id)start end:(id)end;
+
+    - (id<SICICount>)like:(id)like;
+
+    - (id<SICICount>)in:(id)values;
+
+    @end
+
+```
+
+###### iOS Sample: Get Count
+
+```objective-c
+
+    int count = 0;
+	
+    @try {
+        count = [[[[[[Liquor alloc] init] count] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+	
+```
+
+
+#### JavaScript API: Count
+
+```javascript
+
+    this.count = function();
+
+```
+
+- _JavaScript: ICount_ 
+
+```javascript
+
+    function ICount() {
+
+        this.distinct = function();
+	
+        this.where = function(column);
+	
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
+
+        this.groupBy = function(columns);
+	
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+	
+    }
+
+```
+
+- _JavaScript: ICountClause_
+
+```javascript
+
+    function ICountClause() {
+
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like = function(like);
+	
+        this.in = function(values);
 
     }
 
-}
+```
 
-   ```
- 
-   - <b>Example:</b> Get count of liquors type equal to RUM.
+###### JavaScript Sample: Get Count
 
-   ```java
-	var count = 0;
+```javascript
+
+    int count = 0;
 	
-	try {
-		count = new Liquor().count().
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
-	} catch(DatabaseException de) {
+    try {
+        count = new Liquor().count().where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
-	 
-   ```   
+    }
+	
+```
+
