@@ -1,30 +1,65 @@
-## 1. Get Column Names API -  Native
-   - 
-   ```java
-      public Iterator<String> getColumnNames() throws DatabaseException;
-   ```
+## Get Column Names
 
-   - <b>Example:</b> Get Column Names Of Liquor Table
-   ```java
-	try {
-		Iterator<String> columnNames = new Liquor().getColumnNames();
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
-   ```
+#### Android API: Get Column Names
 
-## 2. Get Database Descriptor API -  Web
-   - 
-   ```java
-	this.getColumnNames = function();
-   ```
+```java
 
-   - <b>Example:</b> Get Column Names Of Liquor Table
-   ```java
-	try {
-		var columNames = new Liquor().getColumnNames();
-	} catch(DatabaseException de) {
+    public final Iterator<String> getColumnNames() throws DatabaseException;
+
+```
+
+- _Android Sample: Get Column Names_
+
+```java
+
+    String[] columnNames = null;
+    try {
+        columnNames = new Liquor().getColumnNames();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 
-   ```
+```
+
+#### iOS API: Get Column Names
+
+```objective-c
+
+    - (NSEnumerator *)getColumnNames;
+
+```
+
+- _iOS Sample: Get Column Names_
+
+```objective-c
+
+    NSArray *columnNames = nil;
+    @try {
+        columnNames = [[[Liquor alloc] init] getColumnNames];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+
+#### JavaScript API: Get Column Names
+
+```javascript
+
+    this.getColumnNames = function();
+
+```
+
+- _JavaScript Sample: Get Column Names_
+
+```javascript
+
+    var columnNames = null;
+    try {
+        columnNames = new Liquor().getColumnNames();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
