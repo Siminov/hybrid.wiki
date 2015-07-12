@@ -1,160 +1,239 @@
-## 1. Average API -  Native
-   - 
-   ```java
-      public IAverage avg() throws DatabaseException;
-   ```
-   Returns the average based on column name provided.
-   
-   _**IAverage**_: Exposes API's to get average value of all non-NULL X within a group. String and BLOB values that do not look like numbers are interpreted as 0. The result of avg() is always a floating point value as long as at there is at least one non-NULL input even if all inputs are integers. The result of avg() is NULL if and only if there are no non-NULL inputs.
+## Average
 
-   ```java
-public interface IAverage {
+Exposes API's to get average value of all non-NULL X within a group. String and BLOB values that do not look like numbers are interpreted as 0. The result of avg() is always a floating point value as long as at there is at least one non-NULL input even if all inputs are integers. The result of avg() is NULL if and only if there are no non-NULL inputs.
 
-	public IAverageClause where(String column);
+
+#### Android API: Average
+
+```java
+
+    public IAverage avg() throws DatabaseException;
+
+```
+
+- _Android: IAverage Interface_
+
+```java
+
+    public interface IAverage {
+
+        public IAverageClause where(String column);
 	
-	public IAverage whereClause(String whereClause);
+        public IAverage whereClause(String whereClause);
 	
-	public IAverageClause and(String column);
+        public IAverageClause and(String column);
 	
-	public IAverageClause or(String column);
+        public IAverageClause or(String column);
 
-	public IAverage groupBy(String...columns);
+        public IAverage groupBy(String...columns);
 
-	public IAverageClause having(String column);
+        public IAverageClause having(String column);
 
-	public IAverage havingClause(String havingClause);
+        public IAverage havingClause(String havingClause);
 	
-	public IAverage column(String column);
+        public IAverage column(String column);
 	
-	public Object execute() throws DatabaseException;
-
-}
-   ```
-
-   _**IAverageClause**_: Exposes API's to provide condition on where clause to calculate average.
-   ```java
-public interface IAverageClause {
-
-	public IAverage equalTo(String value);
-
-	public IAverage notEqualTo(String value);
-	
-	public IAverage greaterThan(String value);
-	
-	public IAverage greaterThanEqual(String value);
-	
-	public IAverage lessThan(String value);
-	
-	public IAverage lessThanEqual(String value);
-	
-	public IAverage between(String start, String end);
-	
-	public IAverage like(String like);
-	
-	public IAverage in(String...values);
-
-}
-
-   ```
-   - <b>Example:</b> 
-   ```java
-	int average = 0;
-	
-	try {
-		average = new Liquor().avg()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-
-	} catch(DatabaseException de) {
-		//Log it.
-	}
- 
-   ```
-
-## 2. Average API -  Web
-   - 
-   ```java
-	this.avg = function();
-   ```
-   Returns the average based on column name provided.
-   
-   _**IAverage**_: Exposes API's to get average value of all non-NULL X within a group. String and BLOB values that do not look like numbers are interpreted as 0. The result of avg() is always a floating point value as long as at there is at least one non-NULL input even if all inputs are integers. The result of avg() is NULL if and only if there are no non-NULL inputs.
-
-   ```java
-function IAverage(select) {
-
-    return {
-
-        interfaceName : "IAverage",
-
-        where : select.where,
-
-        whereClause : select.whereClause,
-
-        and : select.and,
-
-        or : select.or,
-
-        groupBy : select.groupBy,
-
-        having : select.having,
-
-        havingClause : select.havingClause,
-
-        column : select.column,
-
-        execute : select.execute
+        public Object execute() throws DatabaseException;
 
     }
 
-}
-   ```
+```
 
-   _**IAverageClause**_: Exposes API's to provide condition on where clause to calculate average.
-   ```java
-function IAverageClause(clause) {
+- _Android: IAverageClause Interface_
 
-    return {
+```java
 
-        interfaceName : "IAverageClause",
+    public interface IAverageClause {
 
-        equalTo : clause.equalTo,
+        public IAverage equalTo(String value);
 
-        notEqualTo : clause.notEqualTo,
+        public IAverage notEqualTo(String value);
+	
+        public IAverage greaterThan(String value);
+	
+        public IAverage greaterThanEqual(String value);
+	
+        public IAverage lessThan(String value);
+	
+        public IAverage lessThanEqual(String value);
+	
+        public IAverage between(String start, String end);
+	
+        public IAverage like(String like);
 
-        greaterThan : clause.greaterThan,
-
-        greaterThanEqual : clause.greaterThanEqual,
-
-        lessThan : clause.lessThan,
-
-        lessThanEqual : clause.lessThanEqual,
-
-        between : clause.between,
-
-        like : clause.like,
-
-        'in' : clause['in']
+        public IAverage in(String...values);
 
     }
 
-}
+```
 
-   ```
- 
-   - <b>Example:</b> 
+###### Android Sample: Get Average
 
-   ```java
-	var average = 0;
+```java
+
+    int average = 0;
 	
-	try {
-		average = new Liquor().avg()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-
-	} catch(DatabaseException de) {
+    try {
+        average = new Liquor().avg().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
-   ```   
+    }
+	
+```
+
+#### iOS API: Average
+
+```objective-c
+
+    - (id<SICIAverage>)avg;
+
+```
+
+- _iOS: SICIAverage Interface_
+
+```objective-c
+
+    @protocol SICIAverage <NSObject>
+
+    - (id<SICIAverageClause>)where:(NSString *)column;
+	
+    - (id<SICIAverage>)whereClause:(NSString *)whereClause;
+	
+    - (id<SICIAverageClause>)and:(NSString *)column;
+	
+    - (id<SICIAverageClause>)or:(NSString *)column;
+
+    - (id<SICIAverage>)groupBy:(NSArray *)columns;
+
+    - (id<SICIAverageClause>)having:(NSString *)column;
+
+    - (id<SICIAverage>)havingClause:(NSString *)havingClause;
+
+    - (id<SICIAverage>)column:(NSString *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- _iOS: SICIAverageClause Interface_
+
+```objective-c
+
+    @protocol SICIAverageClause <NSObject>
+
+    - (id<SICIAverage>)equalTo:(id)value;
+
+    - (id<SICIAverage>)notEqualTo:(id)value;
+
+    - (id<SICIAverage>)greaterThan:(id)value;
+
+    - (id<SICIAverage>)greaterThanEqual:(id)value;
+
+    - (id<SICIAverage>)lessThan:(id)value;
+
+    - (id<SICIAverage>)lessThanEqual:(id)value;
+
+    - (id<SICIAverage>)between:(id)start end:(id)end;
+
+    - (id<SICIAverage>)like:(id)like;
+
+    - (id<SICIAverage>)in:(id)values;
+
+    @end
+
+```
+
+###### iOS Sample: Get Average 
+
+```objective-c
+
+    double average = 0;
+	
+    @try {
+        average = [[[[[[[Liquor alloc] init] avg] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+	
+```
+
+#### JavaScript API: Average
+
+```javascript
+
+    this.avg = function();
+
+```
+
+- _JavaScript: IAverage Interface_
+
+```javascript
+
+    function IAverage() {
+
+        this.where = function(column);
+
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
+
+        this.groupBy = function(columns);
+
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+
+    }
+
+```
+
+- _JavaScript: IAverageClause Interface_
+
+```javascript
+
+    function IAverageClause() {
+
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like = function(like);
+	
+        this.in = function(values);
+ 
+    }
+
+```
+
+###### JavaScript Sample: Get Average 
+
+```javascript
+
+    double average = 0;
+
+    try {
+        average = new Liquor().avg().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+	
+```
+
