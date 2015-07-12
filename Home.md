@@ -104,17 +104,17 @@
 ## 6. Database Upgrade
 - [Database Version Handling] (https://github.com/Siminov/android-web/wiki/Database-Upgrade)
 
-## 6. Database Encryption
+## 7. Database Encryption
 
 - [SQLCipher] (https://github.com/Siminov/android-web/wiki/SQLCipher)
 
-## 7. Database Layer
+## 8. Database Layer
 
 - [Database Interface] (https://github.com/Siminov/android-web/wiki/IDatabase-Interface)
 - [Data Type Handler Interface] (https://github.com/Siminov/android-web/wiki/IDataTypeHandler-Interface)
 - [Query Builder Interface] (https://github.com/Siminov/android-web/wiki/IQueryBuilder-Interface)
 
-## 8. Service
+## 9. Service
 
 - [Creating a service] (https://github.com/Siminov/android-web/wiki/Creating-a-service)
 - [Creating a service descriptor] (https://github.com/Siminov/android-web/wiki/Creating-a-service-descriptor)
@@ -125,25 +125,25 @@
 - [Creating a service request] (https://github.com/Siminov/android-web/wiki/Creating-a-service-request)
 - [Referring resources] (https://github.com/Siminov/android-web/wiki/Referring-resources)
 
-## 9. Sync
+## 10. Sync
 
 - [Creating a sync request] (https://github.com/Siminov/android-web/wiki/Creating-a-sync-request)
 
-## 10. Notification
+## 11. Notification
 
 - [Handing notification] (https://github.com/Siminov/android-web/wiki/Handing-notification)
 
-## 11. Siminov Adapter
+## 12. Siminov Adapter
 - [Using Adapter] (https://github.com/Siminov/android-web/wiki/Siminov-Adapter)
 
 
-## 12. Handling Libraries
+## 13. Handling Libraries
 
 - [Setting Up A Library Project] (https://github.com/Siminov/android-web/wiki/Setting-Up-A-Library-Project)
 - [Referencing A Library Project] (https://github.com/Siminov/android-web/wiki/Referencing-A-Library-Project)
 - [Configure Application With Library] (https://github.com/Siminov/android-web/wiki/Configure-Application-With-Library)
 
-## 13. Exceptions
+## 14. Exceptions
 - [Siminov Exception] (https://github.com/Siminov/android-web/wiki/Siminov-Exception)
 - [Deployment Exception] (https://github.com/Siminov/android-web/wiki/Deployment-Exception)
 - [Database Exception] (https://github.com/Siminov/android-web/wiki/Database-Exception)
