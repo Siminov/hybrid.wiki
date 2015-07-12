@@ -1,31 +1,66 @@
-## 1. Get Column Types API -  Native
-   - 
-   ```java
-      public Map<String, String> getColumnTypes() throws DatabaseException;
-   ```
+## Get Column Types
 
-   - <b>Example:</b> Get Column Types Of Liquor Table
-   ```java
-	try {
-		Map<String, String> columnTypes = new Liquor().getColumnType();
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
-   ```
+#### Android API: Get Column Types
 
-## 2. Get Column Types API -  Web
-   - 
-   ```java
-	this.getColumnTypes = function();
-   ```
+```java
 
-   - <b>Example:</b> Get Column Types Of Liquor Table
-   ```java
-	  
-	try {
-		var columnTypes = new Liquor().getColumnTypes();
-	} catch(DatabaseException de) {
+    public final Map<String, String> getColumnTypes() throws DatabaseException;
+
+```
+
+- _Android Sample: Get Column Types_
+
+```java
+
+    Map<String, String> columnTypes = null;
+    try {
+        columnTypes = new Liquor().getColumnTypes();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 
-   ```
+```
+
+#### iOS API: Get Column Types
+
+```objective-c
+
+    - (NSMutableDictionary *)getColumnTypes;
+
+```
+
+
+- _iOS Sample: Get Column Types_
+
+```objective-c
+
+    NSMutableDictionary *columnTypes = nil;
+    @try {
+        columnTypes = [[[Liquor alloc] init] getColumnTypes];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+#### JavaScript API: Get Column Types
+
+```javascript
+
+    this.getColumnTypes = function();
+
+```
+
+- _JavaScript Sample: Get Column Types_
+
+```javascript
+
+    var columnTypes = null;
+    try {
+        columnTypes = new Liquor().getColumnTypes();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
+
