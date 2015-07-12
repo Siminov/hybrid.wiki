@@ -1,52 +1,94 @@
-## 1. Save Or Update API -  Native
-   - 
-   ```java
-          public final void saveOrUpdate() throws DatabaseException;
-   ```
+## Save Or Update
 
-   > <b>Note</b>
-   > - If tuple is not present in table then it will insert it into table else it will update the tuple.
+#### Android API: Save
 
-   - <b>Example:</b> Save Or Update Liquor Object.
+```java
 
-   ```java
-	Liquor beer = new Liquor();
-	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-	beer.setDescription(applicationContext.getString(R.string.beer_description));
-	beer.setHistory(applicationContext.getString(R.string.beer_history));
-	beer.setLink(applicationContext.getString(R.string.beer_link));
-	beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+    public final void saveOrUpdate() throws DatabaseException;
+
+```
+
+> **Note**
+>
+> - If tuple is not present in table then it will insert it into table else it will update the tuple.
+
+###### Android Sample: Save Or Update
+
+```java
+
+    Liquor beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription(applicationContext.getString(R.string.beer_description));
+    beer.setHistory(applicationContext.getString(R.string.beer_history));
+    beer.setLink(applicationContext.getString(R.string.beer_link));
+    beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
   
-	try {
-		beer.saveOrUpdate();
-	} catch(DatabaseException de) {
+    try {
+        beer.saveOrUpdate();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
-   ```
+    }
 
-## 2. Save Or Update API -  Web
-   - 
-   ```java
-	this.saveOrUpdate = function();
-   ```
+```
 
-   > <b>Note</b>
-   > - If tuple is not present in table then it will insert it into table else it will update the tuple.
+#### iOS API: Save Or Update
 
-   - <b>Example:</b> Save Or Update Liquor Object.
+```objective-c
 
-   ```java
-	var beer = new Liquor();
-	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-	beer.setDescription(applicationContext.getString(R.string.beer_description));
-	beer.setHistory(applicationContext.getString(R.string.beer_history));
-	beer.setLink(applicationContext.getString(R.string.beer_link));
-	beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+    - (void)saveOrUpdate;
+
+```
+
+> **Note**
+>
+> - If tuple is not present in table then it will insert it into table else it will update the tuple.
+
+###### iOS Sample: Save Or Update
+
+```objective-c
+
+    Liquor *beer = [[Liquor alloc] init];
+    [beer setLiquorType:[Liquor LIQUOR_TYPE_BEER]];
+    [beer setDescription:@"beer_description"];
+    [beer setHistory:@"beer_history"];
+    [beer setLink:@"beer_link"];
+    [beer setAlcholContent:@"beer_alchol_content"];
   
-	try {
-		beer.saveOrUpdate();
-	} catch(DatabaseException de) {
+    @try {
+        [beer saveOrUpdate];
+    } @catch(SICDatabaseException *databaseException) {
 		//Log it.
-	}
+    }
 
-   ```
+```
+
+#### JavaScript API: Save Or Update
+
+```javascript
+
+    this.saveOrUpdate = function() {};
+
+```
+
+> **Note**
+>
+> - If tuple is not present in table then it will insert it into table else it will update the tuple.
+
+###### JavaScript Sample: Save Or Update
+
+```javascript
+
+    var beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription("beer_description");
+    beer.setHistory("beer_history");
+    beer.setLink("beer_link");
+    beer.setAlcholContent("beer_alchol_content");
+  
+    try {
+        beer.saveOrUpdate();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
