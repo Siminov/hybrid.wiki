@@ -1,31 +1,62 @@
-## 1. Get Database Descriptor API -  Native
-   - 
-   ```java
-      public DatabaseDescriptor getDatabaseDescriptor() throws DatabaseException;
-   ```
+## Get Database Descriptor
 
-   - <b>Example:</b> Get Database Descriptor Object Which Contain Liquor Table
-   ```java
-	try {
-		DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
-	} catch(DatabaseException databaseException) {
+
+#### Android API: Get Database Descriptor
+
+```java
+
+    public final DatabaseDescriptor getDatabaseDescriptor() throws DatabaseException;
+
+```
+
+- _Android Sample: Get Database Descriptor_
+
+```java
+
+    try {
+        DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
+    } catch(DatabaseException databaseException) {
 		//Log It.
-	}
-   ```
+    }
 
-## 2. Get Database Descriptor API -  Web
-   - 
-   ```java
-	this.getDatabaseDescriptor = function();
-   ```
+```
 
-   - <b>Example:</b> Get Database Descriptor Object Which Contain Liquor Table
-   ```java
-	  
-	try {
-		var databaseDescriptor = new Liquor().getDatabaseDescriptor();
-	} catch(DatabaseException de) {
-		//Log it.
-	}
+#### iOS API: Get Database Descriptor
 
-   ```
+```objective-c
+
+    - (SICDatabaseDescriptor *)getDatabaseDescriptor;
+
+```
+
+- _iOS Sample: Get Database Descriptor_
+
+```objective-c
+
+    @try {
+        SICDatabaseDescriptor *databaseDescriptor = [[[Liquor alloc] init] getDatabaseDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It.
+    }
+
+```
+
+#### JavaScript API: Get Database Descriptor
+
+```javascript
+
+    this.getDatabaseDescriptor = function();
+
+```
+
+- _JavaScript Sample: Get Database Descriptor_
+
+```javascript
+
+    try {
+        var databaseDescriptor = new Liquor().getDatabaseDescriptor();
+    } catch(DatabaseException databaseException) {
+		//Log It.
+    }
+
+```
