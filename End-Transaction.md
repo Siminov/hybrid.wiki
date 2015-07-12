@@ -1,65 +1,109 @@
-## 1. End Transaction API -  Native
-   - 
-   ```java
-	public static final void endTransaction(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
-   ```
+## End Transaction
 
-   End the current transaction.
+End the current transaction.
 
-   <b>Example:</b> Saving Liquor Within Transaction.
+#### Android API: End Transaction
 
-   ```java
-	Liquor beer = new Liquor();
-	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-	beer.setDescription(applicationContext.getString(R.string.beer_description));
-	beer.setHistory(applicationContext.getString(R.string.beer_history));
-	beer.setLink(applicationContext.getString(R.string.beer_link));
-	beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+```java
 
-	DatabaseDescriptor databaseDescriptor = beer.getDatabaseDescriptor();
+    public static final void endTransaction(final DatabaseDescriptor databaseDescriptor);
+
+```
+
+
+###### Android Sample: End Transaction
+
+```java
+
+    Liquor beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription(applicationContext.getString(R.string.beer_description));
+    beer.setHistory(applicationContext.getString(R.string.beer_history));
+    beer.setLink(applicationContext.getString(R.string.beer_link));
+    beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+    DatabaseDescriptor databaseDescriptor = beer.getDatabaseDescriptor();
   
-	try {
-		Database.beginTransaction(databaseDescriptor);
-	
-		beer.save();
+    try {
+        Database.beginTransaction(databaseDescriptor);
+  		
+        beer.save();
   
-		Database.commitTransaction(databaseDescriptor);
-	} catch(DatabaseException de) {
+        Database.commitTransaction(databaseDescriptor);
+    } catch(DatabaseException de) {
 		//Log it.
-	} finally {
-		Database.endTransaction(databaseDescriptor);
-	}
-   ```
+    } finally {
+        Database.endTransaction(databaseDescriptor);
+    }
 
-## 2. End Transaction API -  Web
-   - 
-   ```java
-	this.beginTransaction = function();
-   ```
-   End the current transaction.
+```
 
-  <b>Example</b>:    
-  ```java
-	var beer = new Liquor();
-	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-	beer.setDescription(Constants.beer_description));
-	beer.setHistory(Constants.beer_history));
-	beer.setLink(Constants.beer_link));
-	beer.setAlcholContent(Constants.beer_alchol_content));
+#### iOS API: End Transaction
 
-	var databaseDescriptor = beer.getDatabaseDescriptor();
+```objective-c
+
+    + (void)endTransaction:(SICDatabaseDescriptor *)databaseDescriptor;
+
+```
+
+###### iOS Sample: End Transaction
+
+```objective-c
+
+    Liquor *beer = [[Liquor alloc] init];
+    [beer setLiquorType:[Liquor LIQUOR_TYPE_BEER]];
+    [beer setDescription:@"beer_description"];
+    [beer setHistory:@"beer_history"];
+    [beer setLink:@"beer_link"];
+    [beer setAlcholContent:@"beer_alchol_content"];
+
+    SICDatabaseDescriptor databaseDescriptor = [beer getDatabaseDescriptor];
   
-	try {
-		Database.beginTransaction(databaseDescriptor);
-	
-		beer.save();
+    @try {
+        [SICDatabase beginTransaction:databaseDescriptor];
+  		
+        [beer save];
   
-		Database.commitTransaction(databaseDescriptor);
-	} catch(DatabaseException de) {
+        [SICDatabase commitTransaction:databaseDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
 		//Log it.
-	} finally {
-		Database.endTransaction(databaseDescriptor);
-	}
+    } @finally {
+        [SICDatabase endTransaction:databaseDescriptor];
+    }
 
-  ```
-   
+```
+
+#### JavaScript API: End Transaction
+
+```javascript
+
+    this.endTransaction = function(databaseDescriptor);
+
+```
+
+###### JavaScript Sample: End Transaction
+
+```javascript
+
+    var beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription("beer_description");
+    beer.setHistory("beer_history");
+    beer.setLink("beer_link");
+    beer.setAlcholContent("beer_alchol_content");
+
+    var databaseDescriptor = beer.GetDatabaseDescriptor();
+  
+    try {
+        Database.beginTransaction(databaseDescriptor);
+  		
+        beer.save();
+  
+        Database.commitTransaction(databaseDescriptor);
+    } catch(de) {
+		//Log it.
+    } finally {
+        Database.endTransaction(databaseDescriptor);
+    }
+
+```
