@@ -1,31 +1,65 @@
-## 1. Get Table Name API -  Native
-   - 
-   ```java
-      public String getTableName() throws DatabaseException;
-   ```
+## Get Table Name
 
-   - <b>Example:</b> Get Table Name Of Liquor Object
-   ```java
-	try {
-		String tableName = new Liquor().getTableName();
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
-   ```
+#### Android API: Get Table Name
 
-## 2. Get Table Name API -  Web
-   - 
-   ```java
-	this.getTableName = function();
-   ```
+```java
 
-   - <b>Example:</b> Get Table Name Of Liquor Object
-   ```java
-	  
-	try {
-		var tableName = new Liquor().getTableName();
-	} catch(DatabaseException de) {
+    public final String getTableName() throws DatabaseException;
+
+```
+
+- _Android Sample: Get Table Name_
+
+```java
+
+    String tableName = null;
+    try {
+        tableName = new Liquor().getTableName();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 
-   ```
+```
+
+#### iOS API: Get Table Name
+
+```objective-c
+
+    - (NSString *)getTableName;
+
+```
+
+- _iOS Sample: Get Table Name_
+
+```objective-c
+
+    NSString *tableName = nil;
+    @try {
+        tableName = [[[Liquor alloc] init] getTableName];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+
+#### JavaScript API: Get Table Name
+
+```javascript
+
+    this.getTableName = function();
+
+```
+
+- _JavaScript Sample: Get Table Name_
+
+```javascript
+
+    var tableName = null;
+    try {
+        tableName = new Liquor().getTableName();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
