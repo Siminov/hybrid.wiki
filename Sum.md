@@ -1,159 +1,239 @@
-## 1. Sum API -  Native
-   - 
-   ```java
-      public ISum count() throws DatabaseException;
-   ```
-   Returns the sum based on column name provided.
-   
-   _**ISum**_: Exposes API's to return sum of all non-NULL values in the group. If there are no non-NULL input rows then sum() returns NULL but total() returns 0.0. NULL is not normally a helpful result for the sum of no rows but the SQL standard requires it and most other SQL database engines implement sum() that way so SQLite does it in the same way in order to be compatible. The result of sum() is an integer value if all non-NULL inputs are integers. 
+## Sum
 
-   ```java
-public interface ISum {
+Exposes API's to return sum of all non-NULL values in the group. If there are no non-NULL input rows then sum() returns NULL but total() returns 0.0. NULL is not normally a helpful result for the sum of no rows but the SQL standard requires it and most other SQL database engines implement sum() that way so SQLite does it in the same way in order to be compatible. The result of sum() is an integer value if all non-NULL inputs are integers. 
 
-	public ISumClause where(String column);
-	
-	public ISum whereClause(String whereClause);
-	
-	public ISumClause and(String column);
-	
-	public ISumClause or(String column);
+#### Android API: Sum
 
-	public ISum groupBy(String...columns);
-	
-	public ISumClause having(String column);
+```java
 
-	public ISum havingClause(String havingClause);
-	
-	public ISum column(String column);
-	
-	public Object execute() throws DatabaseException;
+    public ISum sum() throws DatabaseException;
 
-}
-   ```
+```
 
-   _**ISumClause**_: Exposes API's to provide condition on where clause to calculate sum.
-   ```java
-public interface ISumClause {
+- _Android: ISum Interface_
 
-	public ISum equalTo(String value);
+```java
 
-	public ISum notEqualTo(String value);
-	
-	public ISum greaterThan(String value);
-	
-	public ISum greaterThanEqual(String value);
-	
-	public ISum lessThan(String value);
-	
-	public ISum lessThanEqual(String value);
-	
-	public ISum between(String start, String end);
-	
-	public ISum like(String like);
-	
-	public ISum in(String...values);
+    public interface ISum {
 
-}
-
-   ```
-   - <b>Example:</b> 
-   ```java
-	int sum = 0;
+        public ISumClause where(String column);
 	
-	try {
-		sum = new Liquor().sum()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
+        public ISum whereClause(String whereClause);
+	
+        public ISumClause and(String column);
+	
+        public ISumClause or(String column);
 
-	} catch(DatabaseException de) {
+        public ISum groupBy(String...columns);
+	
+        public ISumClause having(String column);
+
+        public ISum havingClause(String havingClause);
+	
+        public ISum column(String column);
+	
+        public Object execute() throws DatabaseException;
+
+    }
+
+```
+
+- _Android: ISumClause Interface_
+
+```java
+
+    public interface ISumClause {
+
+        public ISum equalTo(String value);
+
+        public ISum notEqualTo(String value);
+	
+        public ISum greaterThan(String value);
+	
+        public ISum greaterThanEqual(String value);
+	
+        public ISum lessThan(String value);
+	
+        public ISum lessThanEqual(String value);
+	
+        public ISum between(String start, String end);
+	
+        public ISum like(String like);
+	
+        public ISum in(String...values);
+
+    }
+
+```
+
+
+###### Android Sample: Get Sum 
+
+```java
+
+    int sum = 0;
+	
+    try {
+        sum = new Liquor().sum().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
-   ```
-
-## 2. Sum API -  Web
-   - 
-   ```java
-	this.sum = function();
-   ```
-   Returns the sum based on column name provided.
-   
-   _**ISum**_: Exposes API's to return sum of all non-NULL values in the group. If there are no non-NULL input rows then sum() returns NULL but total() returns 0.0. NULL is not normally a helpful result for the sum of no rows but the SQL standard requires it and most other SQL database engines implement sum() that way so SQLite does it in the same way in order to be compatible. The result of sum() is an integer value if all non-NULL inputs are integers. 
-
-   ```java
-function ISum(select) {
-
-    return {
-
-        interfaceName : "ISum",
-
-        where : select.where,
-
-        whereClause : select.whereClause,
-
-        and : select.and,
-
-        or : select.or,
-
-        groupBy : select.groupBy,
-
-        having : select.having,
-
-        havingClause : select.havingClause,
-
-        column : select.column,
-
-        execute : select.execute
-
     }
+	
+```
 
-}
 
-   ```
+#### iOS API: Sum
 
-   _**ISumClause**_: Exposes API's to provide condition on where clause to calculate sum.
-   ```java
-function ISumClause(clause) {
+```objective-c
 
-    return {
+    - (id<SICISum>)sum;
 
-        interfaceName : "ISumClause",
+```
 
-        equalTo : clause.equalTo,
+- _iOS: SICISum Interface_
 
-        notEqualTo : clause.notEqualTo,
+```objective-c
 
-        greaterThan : clause.greaterThan,
+    @protocol SICISum <NSObject>
 
-        greaterThanEqual : clause.greaterThanEqual,
+    - (id<SICISumClause>)where:(NSString *)column;
 
-        lessThan : clause.lessThan,
+    - (id<SICISum>)whereClause:(NSString *)whereClause;
 
-        lessThanEqual : clause.lessThanEqual,
+    - (id<SICISumClause>)and:(NSString *)column;
 
-        between : clause.between,
+    - (id<SICISumClause>)or:(NSString *)column;
 
-        like : clause.like,
+    - (id<SICISum>)groupBy:(NSArray *)columns;
 
-        'in' : clause['in']
+    - (id<SICISumClause>)having:(NSString *)column;
 
-    }
+    - (id<SICISum>)havingClause:(NSString *)havingClause;
 
-}
-   ```
+    - (id<SICISum>)column:(NSString *)column;
+
+    - (id)execute;
+
+   @end
+
+```
+
+- _iOS: SICISumClause Interface_
+
+```objective-c
+
+    @protocol SICISumClause <NSObject>
+
+    - (id<SICISum>)equalTo:(id)value;
+
+    - (id<SICISum>)notEqualTo:(id)value;
+
+    - (id<SICISum>)greaterThan:(id)value;
  
-   - <b>Example:</b> 
+    - (id<SICISum>)greaterThanEqual:(id)value;
 
-   ```java
-	var sum = 0;
+    - (id<SICISum>)lessThan:(id)value;
+
+    - (id<SICISum>)lessThanEqual:(id)value;
+
+    - (id<SICISum>)between:(id)start end:(id)end;
+
+    - (id<SICISum>)like:(id)like;
+
+    - (id<SICISum>)in:(id)values;
+
+    @end
+
+```
+
+###### iOS Sample: Get Sum 
+
+```objective-c
+
+    double sum = 0;
 	
-	try {
-		sum = new Liquor().sum()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-
-	} catch(DatabaseException de) {
+    @try {
+        sum = [[[[[[[Liquor alloc] init] sum] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+    } @catch(SICDatabaseException *databaseException) {
 		//Log it.
-	}
-   ```   
+    }
+	
+```
+
+#### JavaScript API: Sum
+
+```javascript
+
+    this.sum = function();
+
+```
+
+- _JavaScript: ISum Interface_
+
+```javascript
+    
+    function ISum() {
+
+        this.where = function(column);
+	
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
+
+        this.groupBy = function(columns);
+	
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+
+    }
+
+```
+
+- _JavaScript: ISumClause Interface_
+
+```javascript
+
+    function ISumClause {
+
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like = function(like);
+	
+        this.in = function(values);
+
+    }
+
+```
+
+####### JavaScript Sample: Get Sum 
+
+```javascript
+
+    double sum = 0;
+	
+    try {
+        sum = new Liquor().sum().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+	
+```
