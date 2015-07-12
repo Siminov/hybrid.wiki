@@ -231,7 +231,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
     try {
         average = new Liquor().avg().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     }
 	
