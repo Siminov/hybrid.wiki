@@ -51,7 +51,6 @@
 
 #### 5.1 Data Types
 - [Native Model - SQLite] (https://github.com/Siminov/android-web/wiki/Data-Types)
-- [JavaScript - SQLite] (http://github.com/Siminov/android-web/wiki/Data-Types)
 
 #### 5.2 Basic Database APS's
 - [Create Database] (https://github.com/Siminov/android-web/wiki/Create-Database)
