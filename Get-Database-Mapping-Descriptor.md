@@ -1,31 +1,62 @@
-## 1. Get Database Mapping Descriptor API -  Native
-   - 
-   ```java
-      public DatabaseMappingDescriptor getDatabaseMappingDescriptor() throws DatabaseException;
-   ```
+## Get Database Mapping Descriptor
 
-   - <b>Example:</b> Get Database Mapping Descriptor Object Which Contain Liquor Table
-   ```java
-	try {
-		DatabaseMappingDescriptor databaseMappingDescriptor = new Liquor().getDatabaseMappingDescriptor();
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
-   ```
+```java
 
-## 2. Get Database Mapping Descriptor API -  Web
-   - 
-   ```java
-	this.getDatabaseMappingDescriptor = function();
-   ```
+    public final DatabaseMappingDescriptor getDatabaseMappingDescriptor() throws DatabaseException;
 
-   - <b>Example:</b> Get Database Mapping Descriptor Object Which Contain Liquor Table
-   ```java
-	  
-	try {
-		var databaseMappingDescriptor = new Liquor().getDatabaseMappingDescriptor();
-	} catch(DatabaseException de) {
+```
+
+- _Android Sample: Get Database Mapping Descriptor_
+
+```java
+
+    DatabaseMappingDescriptor databaseMappingDescriptor = null;
+    try {
+        databaseMappingDescriptor = new Liquor().getDatabaseMappingDescriptor();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 
-   ```
+```
+
+#### iOS API: Get Database Mapping Descriptor
+
+```objective-c
+
+    - (SICDatabaseMappingDescriptor *)getDatabaseMappingDescriptor;
+
+```
+
+- _iOS Sample: Get Database Mapping Descriptor_
+
+```objective-c
+
+    SICDatabaseMappingDescriptor *databaseMappingDescriptor = nil;
+    @try {
+        databaseMappingDescriptor = [[[Liquor alloc] init] getDatabaseMappingDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+#### JavaScript API: Get Database Mapping Descriptor
+
+```javascript
+
+    this.getDatabaseMappingDescriptor = function();
+
+```
+
+- _JavaScript Sample: Get Database Mapping Descriptor_
+
+```javascript
+
+    var databaseMappingDescriptor = null;
+    try {
+        databaseMappingDescriptor = new Liquor().getDatabaseMappingDescriptor();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
