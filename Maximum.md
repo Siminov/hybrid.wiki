@@ -231,7 +231,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 	
     try {
         maximum = new Liquor().max().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     }
 	
