@@ -101,6 +101,9 @@
 #### 5.7 Making Transaction Thread Safe
 - [How It Works] (https://github.com/Siminov/android-web/wiki/Making-Transaction-Thread-Safe)
 
+## 6. Database Upgrade
+- [Database Version Handling] (https://github.com/Siminov/android-web/wiki/Database-Upgrade)
+
 ## 6. Database Encryption
 
 - [SQLCipher] (https://github.com/Siminov/android-web/wiki/SQLCipher)
@@ -148,4 +151,3 @@
 - [Sync Exception] (https://github.com/Siminov/android-web/wiki/Sync-Exception)
 - [Connection Exception] (https://github.com/Siminov/android-web/wiki/Connection-Exception)
 - [Notification Exception] (https://github.com/Siminov/android-web/wiki/Notification-Exception)
-
