@@ -99,7 +99,7 @@ Marks the current transaction as successful. Finally it will End a transaction.
         beer.save();
   
         Database.commitTransaction(databaseDescriptor);
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     } finally {
         Database.endTransaction(databaseDescriptor);
