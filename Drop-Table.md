@@ -1,31 +1,63 @@
-Database class provides following API's to drop a table.
+## Drop Table
+
+Database class provides following API to drop a table.
+
+#### Android API: Drop Table
+```java
+
+    public void dropTable() throws DatabaseException;
+
+```
+
+###### Android Sample: Drop Table
 
 ```java
-	public void dropTable() throws DatabaseException;
+
+    try {
+        new Liquor().dropTable();
+    } catch(DatabaseException databaseException) {
+		//Log It.
+    }
+
 ```
+
+#### iOS API: Drop Table
+
+```objective-c
+
+    + (void)dropTable;
+
+```
+
+###### iOS Sample: Drop Table
+
+```objective-c
+
+    @try {
+        [[[Liquor alloc] init] dropTable];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It.
+    }
+
+```
+
+
+#### iOS API: Drop Table
 
 ```javascript
-	function dropTable() {};
+
+    function dropTable() {};
+
 ```
 
-
-<b>Example</b>: Drop Liquor Table Through Liquor Class Object - Native
-
-```java
-	try {
-		new Liquor().dropTable();
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
-```
-
-
-<b>Example</b>: Drop Liquor Table Through Liquor Class Object - Web
+###### iOS Sample: Drop Table
 
 ```javascript
-	try {
-		new Liquor().dropTable();
-	} catch(DatabaseException databaseException) {
+
+    try {
+        new Liquor().dropTable();
+    } catch(DatabaseException databaseException) {
 		//Log It.
-	}
+    }
+
 ```
