@@ -238,7 +238,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 	
     try {
         count = new Liquor().count().where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     }
 	
