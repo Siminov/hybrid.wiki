@@ -1,31 +1,64 @@
-## 1. Get Mandatory Fields API -  Native
-   - 
-   ```java
-      public Iterator<String> getMandatoryFields() throws DatabaseException;
-   ```
+## Get Mandatory Fields
 
-   - <b>Example:</b> Get Mandatory Fields Of Liquor Table
-   ```java
-	try {
-		Iterator<String> mandatoryFields = new Liquor().getMandatoryFields();
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
-   ```
+#### Android API: Get Mandatory Fields
 
-## 2. Get Mandatory Fields API -  Web
-   - 
-   ```java
-	this.getMandatoryFields = function();
-   ```
+```java
 
-   - <b>Example:</b> Get Mandatory Fields Of Liquor Table.
-   ```java
-	  
-	try {
-		var mandatoryFields = new Liquor().getMandatoryFields();
-	} catch(DatabaseException de) {
+    public final Iterator<String> getMandatoryFields() throws DatabaseException;
+
+```
+
+- _Android Sample: Get Column Names_
+
+```java
+
+    Iterator<String> mandatoryFields = null;
+    try {
+        mandatoryFields = new Liquor().getMandatoryFields();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 
-   ```
+```
+
+#### iOS API: Get Mandatory Fields
+
+```objective-c
+
+    - (NSArray *)getMandatoryFields;
+
+```
+
+- _iOS Sample: Get Column Names_
+
+```objective-c
+
+    NSArray *mandatoryFields = nil;
+    @try {
+        mandatoryFields = [[[Liquor alloc] init] getMandatoryFields];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+#### JavaScript API: Get Mandatory Fields
+
+```javascript
+
+    this.getMandatoryFields = function();
+
+```
+
+- _JavaScript Sample: Get Column Names_
+
+```javascript
+
+    var mandatoryFields = null;
+    try {
+        mandatoryFields = new Liquor().getMandatoryFields();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
