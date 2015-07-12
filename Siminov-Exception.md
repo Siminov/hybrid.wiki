@@ -1,40 +1,57 @@
 This is a general exception, which is thrown through basic Siminov API, if any exception occur while performing any tasks.
 
-
-* <b>Siminov Exception - Native</b>
+#### Android API: Siminov Exception
 
 ```java
-public class SiminovException extends Exception {
 
-	public String getClassName() { }
-	public void setClassName(String className) { }
+    public class SiminovException extends Exception {
 
-	public String getMethodName() { }
-	public void setMethodName(String methodName) { }
+        public String getClassName() { }
+        public void setClassName(String className) { }
 
-	public String getMessage() { }
+        public String getMethodName() { }
+        public void setMethodName(String methodName) { }
+
+        public String getMessage() { }
         public void setMessage(String message) { }
 
-}
+    }
+
 ```
 
+#### iOS API: Siminov Exception
 
-* <b>Siminov Exception - Web</b>
+```objective-c
+    @interface SICSiminovException:NSException {
+    }
+
+    - (id)initWithClassName:(NSString* const)className methodName:(NSString* const)methodName message:(NSString* const)message;
+    - (NSString *)getClassName;
+    - (void)setClassName:(NSString* const)className;
+    - (NSString *)getMethodName;
+    - (void)setMethodName:(NSString* const)methodName;
+    - (NSString *)getMessage;
+    - (void)setMessage:(NSString* const)message;
+
+    @end 
+
+```
+
+#### JavaScript API: Siminov Exception
 
 ```javascript
-function SiminovException(className, methodName, message) {
 
-    this.getClassName = function() { }
+    function SiminovException() {
 
-    this.setClassName = function(className) { }
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
 
-    this.getMethodName = function() { }
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
 
-    this.setMethodName = function(className) { }
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
 
-    this.getMessage = function() { }
+    }
 
-    this.setMessage = function(message) { }
-
-}
 ```
