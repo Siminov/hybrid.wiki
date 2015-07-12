@@ -1,90 +1,78 @@
 Siminov Framework provides few event notifiers which gets triggered based on particular action. Application have to provide implementation for these event notifiers and register them with Siminov.
 
-> <b>Note</b>
-> - If you use Siminov Web Framework it is mandatory to register for Events.
-> - If you use only Siminov Core Framework it is not mandatory to register for events.
-<br>
-> - <b>Event Handler:</b> It can be define in both Native and Web.
-> - <b>Native Event Handler:</b> If you want to handle Event in Native then define Event Handler using Java. Specify full Java class path and name in ApplicationDescriptor.si.xml.
-> - <b>Web Event Handler:</b> If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
-> - <b>Both (Native/Web) Event Handler:</b> If you want to handle Event in both Native and Web then define Event Handler in both Java and JavaScript. Specify full Java class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically accume same name for it.
+> **Note**
+> - **Event Handler:** It can be define in both Native and Web.
+>
+> - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using Native language. Specify full model class path and name in ApplicationDescriptor.si.xml.
+>
+> - **Web Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
+>
+> - **Both (Native/Web) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full model class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
 ***
-<b>INotification</b> It contain events associated with notification.
+**INotification** It contain events associated with notification.
+
+**Android API: Notification Event**
 
 ```java
-public interface INotificationEvents {
 
-	public void onRegistration(IRegistration registration);
+    public interface INotificationEvents {
 
-	public void onUnregistration(IRegistration registration);
+        public void onRegistration(IRegistration registration);
 
-	public void onNotification(IMessage message);
+        public void onUnregistration(IRegistration registration);
+
+        public void onNotification(IMessage message);
 	
-	public void onError(NotificationException notificationException);
-}
+        public void onError(NotificationException notificationException);
+    }
 
 ```
 
-###### On Registration - onRegistration():
+**iOS API: Notification Event**
+
+```objective-c
+
+    @interface SIKINotificationEvents
+
+    - (void)onRegistration:(id<SIKIRegistration>)registration;
+
+    - (void)onUnregistration:(id<SIKIRegistration>)registration;
+
+    - (void)onNotification:(id<SIKIMessage>)message;
+	
+    - (void)onError:(SIKNotificationException *)notificationException;
+
+    @end
+
+```
+
+**JavaScript API: Notification Event**
+
+```java
+
+    function INotificationEvents() {
+
+        this.onRegistration = function(registration) {};
+
+        this.onUnregistration = function(registration) {};
+
+        this.onNotification = function(message) {};
+	
+        this.onError = function(notificationException) {};
+    }
+
+```
+
+
+###### On Registration - [Android:onRegistration | iOS:onRegistration | JavaScript:onRegistration]:
 This is the first method to be called when application is successfully registered with push notification platform service.
 
-###### On Unregistration - OnUnregistration():
+###### On Unregistration - [Android:OnUnregistration | iOS:OnUnregistration | JavaScript:OnUnregistration]:
 This method is called when application get unregistered on the push notification platform.
 
-###### On Notification - OnNotification():
+###### On Notification - [Android:OnNotification | iOS:OnNotification | JavaScript:OnNotification]:
 This method is called when application gets any message/notification from server.
 
-###### On Error - OnError():
+###### On Error - [Android:OnError | iOS:OnError | JavaScript:OnError]:
 This method is called if there is any error in process of registration/notification.
-
-
-* <b>INotification Native Event Handler</b>
-
-```java
-public class NotificationEventHandler implements INotificationEvents {
-
-	public void onRegistration(IRegistration registration) {
-		//On Registration
-	}
-
-	public void onUnregistration(IRegistration registration) {
-		//On Unregistration
-	}
-
-	public void onNotification(IMessage message) {
-		//On Notification
-	}
-
-	public void onError(NotificationException notificationException) {
-		//On Error
-	}
-}
-
-```
-
-* <b>INotification Web Event Handler</b>
-
-```java
-function NotificationEventHandler() {
-
-	this.onRegistration = function(registration) {
-		//On Registration
-	}
-
-	this.onUnregistration = function(registration) {
-		//On Unregistration
-	}
-
-	this.onNotification = function(message) {
-		//On Notification
-	}
-
-	this.onError = function(notificationException) {
-		//On Error
-	}
-}
-
-```
-
-
