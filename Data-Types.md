@@ -287,28 +287,34 @@ Based on model variable type Core decides the data type of column.
 
 ## JavaScript Data-Types
 
-- _**String**_: JavaScript String data type is converted to <b>TEXT</b> SQLite data type.
+- _**String**_: JavaScript String data type is converted to **TEXT** SQLite data type.
 
 ```xml
-	<attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">String</property>
-	</attribute>
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">String</property>
+    </attribute>
+
 ```
 
-- _**Number**_: JavaScript Number data type is converted to <b>REAL</b> SQLite data type.
+- _**Number**_: JavaScript Number data type is converted to **REAL** SQLite data type.
 
 ```xml
-	<attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">Real</property>
-	</attribute>
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">Real</property>
+    </attribute>
+
 ```
 
-- _**Boolean**_: JavaScript Boolean data type is converted to <b>NUMERIC</b> SQLite data type.
+- _**Boolean**_: JavaScript Boolean data type is converted to **NUMERIC** SQLite data type.
 
 ```xml
-	<attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">Boolean</property>
-	</attribute>
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">Boolean</property>
+    </attribute>
+
 ```
 
 
