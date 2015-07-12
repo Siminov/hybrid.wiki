@@ -53,18 +53,21 @@ Database class also provides API to create table programmatically:
 #### JavaScript API: Create Table
 
 ```javascript
-	function createTable() {};
+
+    function createTable() {};
+
 ```
 
 ###### JavaScript Sample: Create Table
 
 ```javascript
 	
-	var liquor = new Liquor();
+    var liquor = new Liquor();
 	
-	try {
-		liquor.createTable();
-	} catch(DatabaseException databaseException) {
+    try {
+        liquor.createTable();
+    } catch(DatabaseException databaseException) {
 		//Log It
-	}
+    }
+
 ```
