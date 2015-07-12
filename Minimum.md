@@ -1,160 +1,238 @@
-## 1. Minimum API -  Native
-   - 
-   ```java
-      public IMinimum min() throws DatabaseException;
-   ```
-   Returns the minimum based on column name provided.
-   
-   _**IMin**_: Exposes API's to returns the minimum non-NULL value of all values in the group. The minimum value is the first non-NULL value that would appear in an ORDER BY of the column. Aggregate min() returns NULL if and only if there are no non-NULL values in the group.
+## Minimum
 
-   ```java
-public interface IMin {
+Exposes API's to returns the minimum non-NULL value of all values in the group. The minimum value is the first non-NULL value that would appear in an ORDER BY of the column. Aggregate min() returns NULL if and only if there are no non-NULL values in the group.
 
-	public IMinClause where(String column);
-	
-	public IMin whereClause(String whereClause);
-	
-	public IMinClause and(String column);
-	
-	public IMinClause or(String column);
+#### Android API: Minimum
 
-	public IMin groupBy(String...columns);
-	
-	public IMinClause having(String column);
+```java
 
-	public IMin havingClause(String havingClause);
-	
-	public IMin column(String column);
-	
-	public Object execute() throws DatabaseException;
+    public IMin min() throws DatabaseException;
 
-}
+```
 
-   ```
+- _Android: IMin Interface_
 
-   _**IMinClause**_: Exposes API's to provide condition on where clause to calculate minimum.
-   ```java
-public interface IMinClause {
+```java
 
-	public IMin equalTo(String value);
+    public interface IMin {
 
-	public IMin notEqualTo(String value);
+        public IMinClause where(String column);
 	
-	public IMin greaterThan(String value);
+        public IMin whereClause(String whereClause);
 	
-	public IMin greaterThanEqual(String value);
+        public IMinClause and(String column);
 	
-	public IMin lessThan(String value);
-	
-	public IMin lessThanEqual(String value);
-	
-	public IMin between(String start, String end);
-	
-	public IMin like(String like);
-	
-	public IMin in(String...values);
-	
-}
+        public IMinClause or(String column);
 
-   ```
-   - <b>Example:</b> 
-   ```java
-	int minimum = 0;
+        public IMin groupBy(String...columns);
 	
-	try {
-		minimum = new Liquor().min()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
-	} catch(DatabaseException de) {
+        public IMinClause having(String column);
+
+        public IMin havingClause(String havingClause);
+	
+        public IMin column(String column);
+	
+        public Object execute() throws DatabaseException;
+
+    }
+
+```
+
+- _Android: IMinClause Interface_
+
+```java
+
+    public interface IMinClause {
+
+        public IMin equalTo(String value);
+
+        public IMin notEqualTo(String value);
+	
+        public IMin greaterThan(String value);
+	
+        public IMin greaterThanEqual(String value);
+	
+        public IMin lessThan(String value);
+	
+        public IMin lessThanEqual(String value);
+	
+        public IMin between(String start, String end);
+	
+        public IMin like(String like);
+	
+        public IMin in(String...values);
+	
+    }
+
+```
+
+###### Android Sample: Get Minimum 
+
+```java
+
+    int minimum = 0;
+	
+    try {
+        minimum = new Liquor().min().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
-   ```
+    }
+	
+```
 
-## 2. Minimum API -  Web
-   - 
-   ```java
-	this.min = function();
-   ```
-   Returns the minimum based on column name provided.
+#### iOS API: Minimum
+
+```objective-c
+
+    - (id<SICIMin>)min;
+
+```
+
+- _iOS: SICIMin Interface_
+
+```objective-c
+
+    @protocol SICIMin <NSObject>
+
+    - (id<SICIMinClause>)where:(NSString *)column;
+
+    - (id<SICIMin>)whereClause:(NSString *)whereClause;
+
+    - (id<SICIMinClause>)and:(NSString *)column;
+
+    - (id<SICIMinClause>)or:(NSString *)column;
+
+    - (id<SICIMin>)groupBy:(NSArray *)columns;
+
+    - (id<SICIMinClause>)having:(NSString *)column;
+
+    - (id<SICIMin>)havingClause:(NSString *)havingClause;
+
+    - (id<SICIMin>)column:(NSString *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- _iOS: SICIMinClause Interface_
+
+```objective-c
+
+    @protocol SICIMinClause <NSObject>
+
+    - (id<SICIMin>)equalTo:(id)value;
+
+    - (id<SICIMin>)notEqual:(id)value;
+
+    - (id<SICIMin>)greaterThan:(id)value;
    
-   _**IMin**_: Exposes API's to returns the minimum non-NULL value of all values in the group. The minimum value is the first non-NULL value that would appear in an ORDER BY of the column. Aggregate min() returns NULL if and only if there are no non-NULL values in the group.
+    - (id<SICIMin>)greaterThanEqual:(id)value;
 
-   ```java
-function IMin(select) {
+    - (id<SICIMin>)lessThan:(id)value;
 
-    return {
+    - (id<SICIMin>)lessThanEqual:(id)value;
 
-        interfaceName : "IMin",
+    - (id<SICIMin>)between:(id)start end:(id)end;
 
-        where : select.where,
+    - (id<SICIMin>)like:(id)like;
 
-        whereClause : select.whereClause,
+    - (id<SICIMin>)in:(id)values;
 
-        and : select.and,
+    @end
 
-        or : select.or,
+```
 
-        groupBy : select.groupBy,
+###### iOS Sample: Minimum 
 
-        having : select.having,
+```objective-c
 
-        havingClause : select.havingClause,
-
-        column : select.column,
-
-        execute : select.execute
-
+    double minimum = 0;
+	
+    @try {
+        minimum = [[[[[[[Liquor alloc] init] min] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
     }
 
-}
-   ```
+	
+```
 
-   _**IMinClause**_: Exposes API's to provide condition on where clause to calculate minimum.
-   ```java
-function IMinClause(clause) {
+#### JavaScript API: Minimum
 
-    return {
+```javascript
 
-        interfaceName : "IMinClause",
+    this.min = function();
 
-        equalTo : clause.equalTo,
+```
 
-        notEqualTo : clause.notEqualTo,
+- _JavaScript: IMin Interface_
 
-        greaterThan : clause.greaterThan,
+```javascript
 
-        greaterThanEqual : clause.greaterThanEqual,
-
-        lessThan : clause.lessThan,
-
-        lessThanEqual : clause.lessThanEqual,
-
-        between : clause.between,
-
-        like : clause.like,
-
-        'in' : clause['in']
-
-    }
-
-}
-   ```
+    function IMin() {
  
-   - <b>Example:</b> 
+        this.where = function(column);
+	
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
 
-   ```java
-	var minimum = 0;
+        this.groupBy = function(columns);
 	
-	try {
-		minimum = new Liquor().min()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
-	} catch(DatabaseException de) {
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+
+    }
+
+```
+
+- _JavaScript: IMinClause Interface_
+
+```javascript
+
+    function IMinClause() {
+
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like = function(like);
+	
+        this.in = function(values);
+	
+    }
+
+```
+
+###### JavaScript Sample: Minimum 
+
+```javascript
+    
+    double minimum = 0;
+	
+    try {
+        minimum = new Liquor().min().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 	
-   ```   
+```
