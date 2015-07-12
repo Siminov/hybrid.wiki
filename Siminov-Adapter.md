@@ -11,111 +11,106 @@ Adapter Descriptor is one which describes properties required to map Web to Nati
 
 ```xml
 
-<!-- Adapter Descriptor -->
-<adapter-descriptor>
+                 <!-- Adapter Descriptor -->
+    <adapter-descriptor>
     
-    <!-- General Adapter Properties -->
-    	<!-- Mandatory Field -->
-    <property name="name">adapter_name</property>
+        <!-- General Adapter Properties -->
+            <!-- Mandatory Field -->
+        <property name="name">adapter_name</property>
     	
-    	<!-- Optional Field -->
-    <property name="description">adapter_description</property>
+            <!-- Optional Field -->
+        <property name="description">adapter_description</property>
     
-    	<!-- Mandatory Field -->
-    <property name="type">WEB-TO-NATIVE|NATIVE-TO-WEB</property>
+            <!-- Mandatory Field -->
+        <property name="type">WEB-TO-NATIVE|NATIVE-TO-WEB</property>
     
-    	<!-- Optional Field -->
-    <property name="map_to">name_of_adapter_class</property>
+            <!-- Optional Field -->
+        <property name="map_to">name_of_adapter_class</property>
 
-    	<!-- Optional Field (DEFAULT: FALSE)-->
-    <property name="cache">true/false</property>
+            <!-- Optional Field (DEFAULT: FALSE)-->
+        <property name="cache">true/false</property>
     
-    <!-- Handlers -->
-    	<!-- Handler -->
-    <handlers>
-        
-     <handler>
+        <!-- Handlers -->
+            <!-- Handler -->
+        <handlers>        
+            <handler>
          
-         <!-- General Handler Properties -->
-         	<!-- Mandatory Field -->
-         <property name="name">handler_name</property>
+                <!-- General Handler Properties -->
+                    <!-- Mandatory Field -->
+                <property name="name">handler_name</property>
          
-         	<!-- Optional Field -->
-         <property name="description">handler_description</property>	            
+                    <!-- Optional Field -->
+                <property name="description">handler_description</property>	            
           	            
-         	<!-- Mandatory Field -->
-         <property name="map_to">name_of_handler_method</property>	            
-         
-         		            	            	           
-         <!-- Parameters -->
-         <parameters>
+                    <!-- Mandatory Field -->
+                <property name="map_to">name_of_handler_method</property>	            
+         	            	            	           
+                <!-- Parameters -->
+                <parameters>
              
-             <!-- Parameter -->
-             <parameter>
+                    <!-- Parameter -->
+                    <parameter>
                  
-                 	<!-- Mandatory Field -->
-                 <property name="name">name_of_parameter</property>
+                            <!-- Mandatory Field -->
+                        <property name="name">name_of_parameter</property>
                  
-                 	<!-- Mandatory Field -->
-                 <property name="type">parameter_type</property>
+                            <!-- Mandatory Field -->
+                        <property name="type">parameter_type</property>
                  
-                 	<!-- Optional Field -->
-                 <property name="description">description_of_parameter</property>
+                            <!-- Optional Field -->
+                        <property name="description">description_of_parameter</property>
                  
-             </parameter>
-             
-         </parameters>
+                    </parameter>
+                </parameters>
          
-         <return>
+                <return>
              
-             	<!-- Mandatory Field -->
-             <property name="type">return_type</property>
+                        <!-- Mandatory Field -->
+                    <property name="type">return_type</property>
              
-             	<!-- Optional Field -->
-             <property name="description">return_data_description</property>
+                        <!-- Optional Field -->
+                    <property name="description">return_data_description</property>
              
-         </return>
-         
-     </handler>
-         
-    </handlers>
+                </return>
 
-</adapter-descriptor>
+            </handler>
+
+        </handlers>
+    </adapter-descriptor>
 
 ```
 
 ```xml
   
-<adapter-descriptor>
+    <adapter-descriptor>
     
-    <property name="name">SIMINOV</property>
-    <property name="description">Siminov Web Handler</property>
-    <property name="type">WEB-TO-NATIVE</property>
-    <property name="map_to">siminov.web.adapter.handlers.SiminovHandler</property>
+        <property name="name">SIMINOV</property>
+        <property name="description">Siminov Web Handler</property>
+        <property name="type">WEB-TO-NATIVE</property>
+        <property name="map_to">siminov.web.adapter.handlers.SiminovHandler</property>
     		
-    <handlers>
+        <handlers>
         
-        <handler>
+            <handler>
             
-            <property name="name">INITIALIZE-SIMINOV</property>
-            <property name="map_to">initializeSiminov</property>
-            <property name="description">Initialize Siminov</property>
-			<property name="type">SYNC</property>
+                <property name="name">INITIALIZE-SIMINOV</property>
+                <property name="map_to">initializeSiminov</property>
+                <property name="description">Initialize Siminov</property>
+                <property name="type">SYNC</property>
             	            
-        </handler>
-        
-        <handler>
+            </handler>
+            <handler>
             
-            <property name="name">SHUTDOWN-SIMINOV</property>
-            <property name="map_to">shutdownSiminov</property>
-            <property name="description">Shutdown Siminov</property>
-			<property name="type">SYNC</property>
+                <property name="name">SHUTDOWN-SIMINOV</property>
+                <property name="map_to">shutdownSiminov</property>
+                <property name="description">Shutdown Siminov</property>
+                <property name="type">SYNC</property>
             	            
-        </handler>
+            </handler>
         
-    </handlers>
+        </handlers>
     	    
-</adapter-descriptor>
+    </adapter-descriptor>
 
 ```
 
@@ -132,7 +127,7 @@ Adapter allows Web and Native to work together that is normally not possible bec
       - _**WEB-TO-NATIVE**_: It says this adapter maps JavaScript functions to Native functions.
       - _**NATIVE-TO-WEB**_: It says this adapter maps Native functions to JavaScript functions.
 
-- _**map_to**_*:  Name of Class (Web/Native) mapped to this adapter. It is not mandatory field.
+- **map_to***:  Name of Class (Web/Native) mapped to this adapter. It is not mandatory field.
 - _**cache**_*:  TRUE/FALSE: It says that adapter mapped to Class needs to be cached or not. It is optional field. Default is false.
      
 
@@ -141,7 +136,7 @@ Handler is one which handle request from WEB-TO-NATIVE or NATIVE-TO-WEB.
 
 - _**name**_*:  Name of Handler. It is mandatory field.
 - _**description**_*:  Description about Handler. It is optional field.
-- _**map_to**_*:  Name of Handler function which handles request from WEB-TO-NATIVE or NATIVE-TO-WEB.
+- **map_to***:  Name of Handler function which handles request from WEB-TO-NATIVE or NATIVE-TO-WEB.
 
 ###### 3. Parameter
 Parameters are bacially arguments passed to handler.
@@ -157,6 +152,8 @@ Return defines about data returned from handler.
 - _**description**_*:  Description about Return Data. It is optional field.
 
 
-> <b>Note</b>
+> **Note**
+>
 > - If you define Adapter in AdapterDescriptor.si.xml file then define it in adapters TAG.
+>
 > - If you Adapter in seprate xml file then specify Adapter file path in AdapterDescriptor.si.xml file.
