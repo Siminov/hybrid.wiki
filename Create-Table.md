@@ -1,33 +1,63 @@
-Database and its table creation is automatically handled by Siminov. Table structure is defined using database mapping descriptor.
+## Create Table
 
-<p>
+Database and its table creation is handled by Core itself. Table structure is defined using database mapping descriptor file.
+
 Database class also provides API to create table programmatically:
 
 
-- API: Create table programmatically - Native
+#### Android API: Create Table
+
 ```java
-	public void createTable() throws DatabaseException;
+
+    public void createTable() throws DatabaseException;
+
 ```
 
-- API: Create table programmatically - Web
+###### Android Sample: Create Table
+
+```java
+	
+    Liquor liquor = new Liquor();
+	
+    try {
+        liquor.createTable();
+    } catch(DatabaseException databaseException) {
+		//Log It
+    }
+
+```
+
+#### iOS API: Create Table
+
+```objective-c
+
+    - (void)createTable;
+
+```
+
+###### iOS Sample: Create Table
+
+```objective-c
+	
+    Liquor *liquor = [[Liquor alloc] init];
+	
+    @try {
+        [liquor createTable];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It
+    }
+
+```
+
+
+#### JavaScript API: Create Table
+
 ```javascript
 	function createTable() {};
 ```
 
+###### JavaScript Sample: Create Table
 
-- Example: Create table programmatically - Native
-```java
-	
-	Liquor liquor = new Liquor();
-	
-	try {
-		liquor.createTable();
-	} catch(DatabaseException databaseException) {
-		//Log It
-	}
-```
-
-- Example: Create table programmatically - Web
 ```javascript
 	
 	var liquor = new Liquor();
