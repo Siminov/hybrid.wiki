@@ -1,39 +1,52 @@
-It exposes APIs to Get and Set notification exception information.
+It exposes APIs to Get and Set notification exception message information.
 
-* Notification Exception - Native
+
+#### Android Sample: Notification Exception
+
 ```java
-public class NotificationException extends Exception {
 
-	public String getClassName() { }
-	public void setClassName(String className) { }
+    public class NotificationException extends Exception {
 
-	public String getMethodName() { }
-	public void setMethodName(String methodName) { }
+        public String getClassName() { }
+        public void setClassName(String className) { }
 
-	public String getMessage() { }
+        public String getMethodName() { }
+        public void setMethodName(String methodName) { }
+
+        public String getMessage() { }
         public void setMessage(String message) { }
 
-}
+    }
+
 ```
 
-* Notification Exception - Web
+#### iOS Sample: Notification Exception
+
+```objective-c
+ 
+    @interface SIKNotificationException : SICSiminovException
+
+    - (id)initWithClassName:(NSString * const)classname methodName:(NSString * const)methodname message:(NSString * const)exceptionmessage;
+
+    @end
+
+```
+
+#### JavaScript Sample: Notification Exception
 
 ```javascript
 
-function NotificationException(className, methodName, message) {
-	
-	this.getClassName = function() { }
-	
-	this.setClassName = function(className) { }
-	
-	this.getMethodName = function() { }
-	
-	this.setMethodName = function(className) { }
+    function NotificationException() {
 
-	this.getMessage = function() { }
-	
-	this.setMessage = function(message) { }
-	
-}
+        this.GetClassName = function() { }
+        this.SetClassName = function(className) { }
+
+        this.GetMethodName = function() { }
+        this.SetMethodName = function(methodName) { }
+
+        this.GetMessage = function() { }
+        this.SetMessage = function(message) { }
+
+    }
 
 ```
