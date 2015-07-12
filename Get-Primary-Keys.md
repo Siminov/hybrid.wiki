@@ -1,31 +1,64 @@
-## 1. Get Primary Keys API -  Native
-   - 
-   ```java
-      public Iterator<String> getPrimaryKeys() throws DatabaseException;
-   ```
+## Get Primary Keys
 
-   - <b>Example:</b> Get Primary Keys Of Liquor Table
-   ```java
-	try {
-		Iterator<String> primaryKeys = new Liquor().getPrimaryKeys();
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
-   ```
+#### Android API: Get Primary Keys
 
-## 2. Get Primary Keys API -  Web
-   - 
-   ```java
-	this.getPrimaryKeys = function();
-   ```
+```java
 
-   - <b>Example:</b> Get Primary Keys Of Liquor Table
-   ```java
-	  
-	try {
-		var primaryKeys = new Liquor().getDatabaseDescriptor();
-	} catch(DatabaseException de) {
+    public final Iterator<String> getPrimaryKeys() throws DatabaseException;
+
+```
+
+- _Android Sample: Get Primary Keys_
+
+```java
+
+    Iterator<String> primaryKeys = null;
+    try {
+        primaryKeys = new Liquor().getPrimeryKeys();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 
-   ```
+```
+
+#### iOS API: Get Primary Keys
+
+```objective-c
+
+    - (NSArray *)getPrimaryKeys;
+
+```
+
+- _iOS Sample: Get Primary Keys_
+
+```objective-c
+
+    NSArray *primaryKeys = nil;
+    @try {
+        primaryKeys = [[[Liquor alloc] init] getPrimeryKeys];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+#### JavaScript API: Get Primary Keys
+
+```javascript
+
+    this.getPrimaryKeys = function();
+
+```
+
+- _JavaScript Sample: Get Primary Keys_
+
+```javascript
+
+    var primaryKeys = null;
+    try {
+        primaryKeys = new Liquor().getPrimeryKeys();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
