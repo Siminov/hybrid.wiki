@@ -1,31 +1,65 @@
-## 1. Get Unique Fields API -  Native
-   - 
-   ```java
-      public Iterator<String> getUniqueFields() throws DatabaseException;
-   ```
+## Get Unique Fields
 
-   - <b>Example:</b> Get Unique Fields Of Liquor Table
-   ```java
-	try {
-		Iterator<String> uniqueFields = new Liquor().getUniqueFields();
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
-   ```
+#### Android API: Get Unique Fields
 
-## 2. Get Unique Fields API -  Web
-   - 
-   ```java
-	this.getUniqueFields = function();
-   ```
+```java
 
-   - <b>Example:</b> Get Unique Fields Of Liquor Table
-   ```java
-	  
-	try {
-		var uniqueFields = new Liquor().getUniqueFields();
-	} catch(DatabaseException de) {
+    public final Iterator<String> getUniqueFields() throws DatabaseException;
+
+```
+
+- _Android Sample: Get Unique Fields_
+
+```java
+
+    Iterator<String> uniqueFields = null;
+    try {
+        uniqueFields = new Liquor().getUniqueFields();
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 
-   ```
+```
+
+#### iOS API: Get Unique Fields
+
+```objective-c
+
+    - (NSArray *)getUniqueFields;
+
+```
+
+- _iOS Sample: Get Unique Fields_
+
+```objective-c
+
+    NSArray *uniqueFields = nil;
+    @try {
+        uniqueFields = [[[Liquor alloc] init] getUniqueFields];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+
+#### JavaScript API: Get Unique Fields
+
+```javascript
+
+    this.getUniqueFields = function();
+
+```
+
+- _JavaScript Sample: Get Column Names_
+
+```javascript
+
+    var uniqueFields = null;
+    try {
+        uniqueFields = new Liquor().getUniqueFields();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
