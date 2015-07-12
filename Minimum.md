@@ -231,7 +231,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 	
     try {
         minimum = new Liquor().min().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
-    } catch(DatabaseException de) {
+    } catch(de) {
 		//Log it.
     }
 	
