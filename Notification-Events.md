@@ -47,22 +47,22 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
-**Windows API: Notification Event**
+**Windows API: Sync Event**
 
 ```c#
 
-    public interface INotificationEvents {
+    public interface ISyncEvents {
 
-        void OnRegistration(IRegistration registration);
+        void OnStart(ISyncRequest syncRequest);
 
-        void OnUnregistration(IRegistration registration);
+        void OnQueue(ISyncRequest syncRequest);
 
-        void OnNotification(IMessage message);
-	
-        void OnError(NotificationException notificationException);
+        void OnFinish(ISyncRequest syncRequest);
+
+        void OnTerminate(ISyncRequest syncRequest);
     }
-
 ```
+
 
 
 **JavaScript API: Notification Event**
