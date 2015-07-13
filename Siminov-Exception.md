@@ -38,6 +38,26 @@ This is a general exception, which is thrown through basic Siminov API, if any e
 
 ```
 
+#### Windows API: Siminov Exception
+
+```c#
+
+    public class SiminovException : System.Exception, IException 
+    {
+
+        String GetClassName() { }
+        void SetClassName(String className) { }
+
+        String GetMethodName() { }
+        void SetMethodName(String methodName) { }
+
+        String GetMessage() { }
+        void SetMessage(String message) { }
+
+    }
+```
+
+
 #### JavaScript API: Siminov Exception
 
 ```javascript
