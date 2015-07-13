@@ -62,6 +62,42 @@
 
 ```
 
+#### Windows API: Save
+
+```c#
+
+    public final void SaveOrUpdate() throws DatabaseException;
+
+```
+
+> **Note**
+>
+> - If tuple is not present in table then it will insert it into table else it will update the tuple.
+
+###### Windows Sample: Save Or Update
+
+```c#
+
+    Liquor beer = new Liquor();
+    beer.SetLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.SetDescription("beer_description");
+    beer.SetHistory("beer_history");
+    beer.SetLink("beer_link");
+    beer.SetAlcholContent("beer_alchol_content");
+  
+    try 
+    {
+        beer.SaveOrUpdate();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
+
+
+
 #### JavaScript API: Save Or Update
 
 ```javascript
