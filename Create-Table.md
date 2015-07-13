@@ -53,7 +53,7 @@ Database class also provides API to create table programmatically:
 
 ```c#
 
-    public void CreateTable() throws DatabaseException;
+    public void CreateTable();
 
 ```
 
@@ -73,6 +73,7 @@ Database class also provides API to create table programmatically:
     }
 
 ```
+
 
 
 #### JavaScript API: Create Table
