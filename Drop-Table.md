@@ -41,6 +41,29 @@ Database class provides following API to drop a table.
 
 ```
 
+#### Windows API: Drop Table
+
+```c#
+
+    public void DropTable() throws DatabaseException;
+
+```
+
+###### Windows Sample: Drop Table
+
+```c#
+
+    try 
+    {
+        new Liquor().DropTable();
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+```
+
 
 #### iOS API: Drop Table
 
