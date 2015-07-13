@@ -49,17 +49,17 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 **Windows API: Notification Event**
 
-```java
+```c#
 
     public interface INotificationEvents {
 
-        public void OnRegistration(IRegistration registration);
+        void OnRegistration(IRegistration registration);
 
-        public void OnUnregistration(IRegistration registration);
+        void OnUnregistration(IRegistration registration);
 
-        public void OnNotification(IMessage message);
+        void OnNotification(IMessage message);
 	
-        public void OnError(NotificationException notificationException);
+        void OnError(NotificationException notificationException);
     }
 
 ```
