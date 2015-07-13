@@ -164,6 +164,94 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 ```
 
 
+
+#### Windows API: Count
+
+```c#
+
+    public ICount Count();
+
+```
+
+- _Windows: ICount_ 
+
+```c#
+
+    public interface ICount 
+    {
+
+        ICount Distinct();
+	
+        ICountClause Where(String column);
+	
+        ICount WhereClause(String whereClause);
+	
+        ICountClause And(String column);
+	
+        ICountClause Or(String column);
+
+        ICount GroupBy(String[] columns);
+	
+        ICountClause Having(String column);
+
+        ICount HavingClause(String havingClause);
+	
+        ICount Column(String column);
+	
+        int execute();
+	
+    }
+
+```
+
+- _Windows: ICountClause_
+
+```c#
+
+    public interface ICountClause 
+    {
+
+        ICount EqualTo(String value);
+
+        ICount NotEqualTo(String value);
+	
+        ICount GreaterThan(String value);
+	
+        ICount GreaterThanEqual(String value);
+	
+        ICount LessThan(String value);
+	
+        ICount LessThanEqual(String value);
+	
+        ICount Between(String start, String end);
+	
+        public ICount Like(String like);
+	
+        public ICount In(String[] values);
+
+    }
+
+```
+
+###### Windows Sample: Get Count
+
+```c#
+
+    int count = 0;
+	
+    try 
+    {
+        count = new Liquor().Count().Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+	
+```
+
+
+
 #### JavaScript API: Count
 
 ```javascript
