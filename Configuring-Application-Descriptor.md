@@ -204,6 +204,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ```
 
+```xml
                 <!-- Windows Sample: Application Descriptor -->
 
     <siminov>
