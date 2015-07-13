@@ -29,7 +29,7 @@ Web provides few event notifiers which gets triggered based on particular action
 ```
 
 
-#### iOS API: Event Handler
+**iOS API: Event Handler**
 
 ```objective-c
 
@@ -46,7 +46,22 @@ Web provides few event notifiers which gets triggered based on particular action
 ```
 
 
-#### JavaScript API: Event Handler
+**Windows API: Event Handler**
+```c#
+
+    public interface ISiminovEvents {
+
+        public void OnFirstTimeSiminovInitialized();
+
+        public void OnSiminovInitialized();
+
+        public void OnSiminovStopped();
+    }
+
+```
+
+
+**JavaScript API: Event Handler**
 
 ```javascript
 
@@ -62,7 +77,7 @@ Web provides few event notifiers which gets triggered based on particular action
 ```
 
 
-###### 1. On First Time Siminov Initialized - [Android:onFirstTimSiminovInitialized | iOS:onFirstTimSiminovInitialized | JavaScript:onFirstTimSiminovInitialized]
+###### 1. On First Time Siminov Initialized - [Android:onFirstTimSiminovInitialized | iOS:onFirstTimSiminovInitialized | Windows:OnFirstTimSiminovInitialized | JavaScript:onFirstTimSiminovInitialized]
 
 It is triggered when core is initialized for first time. In this you can perform tasks which are related to initialization of things only first time of application starts.
 
@@ -89,6 +104,17 @@ time, Since it is to be done only once, therefore we will use this API:
 
 ```
 
+#### Windows Sample: First Time Siminov Initialized
+
+```c#
+
+    public void OnFirstTimeSiminovInitialized() {
+        new DatabaseUtils().PrepareData();
+    }
+
+```
+
+
 #### JavaScript Sample: First Time Siminov Initialized 
 
 ```java
@@ -104,7 +130,7 @@ time, Since it is to be done only once, therefore we will use this API:
 > - This API will be triggered only once when Core is initialized first time.
 
 
-###### 2. On Siminov Initialized - [Android:onSiminovInitialized | iOS:onSiminovInitialized | JavaScript:onSiminovInitialized]
+###### 2. On Siminov Initialized - [Android:onSiminovInitialized | iOS:onSiminovInitialized | Windows:OnSiminovInitialized | JavaScript:onSiminovInitialized]
 It is triggered whenever Core is initialized.
 
 > **Note**
@@ -112,7 +138,7 @@ It is triggered whenever Core is initialized.
 > - This doesn't gets triggered when Core is first time initialized, instead of this API will be triggered.
 
 
-###### 3. On Siminov Stopped - [Android:onSiminovStopped | iOS:onSiminovStopped | JavaScript:onSiminovStopped]
+###### 3. On Siminov Stopped - [Android:onSiminovStopped | iOS:onSiminovStopped | Windows:OnSiminovStopped | JavaScript:onSiminovStopped]
 It is triggered when Core is shutdown.
 
 ## Android Sample: ISiminov Event Handler
@@ -128,5 +154,14 @@ It is triggered when Core is shutdown.
 ***
 
 ![iOS Sample: SICISiminov Event Handler] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/isiminov_core_application_sample_example.png "iOS Sample: SICISiminov Event Handler")
+
+***
+
+
+## Windows Sample: ISiminov Event Handler
+
+***
+
+![Windows Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/isiminov_core_application_sample_example.png "Windows Sample: ISiminov Event Handler")
 
 ***
