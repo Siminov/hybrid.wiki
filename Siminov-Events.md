@@ -46,16 +46,18 @@ Web provides few event notifiers which gets triggered based on particular action
 ```
 
 
-**Windows API: Event Handler**
+**Windows Sample: Event Handler**
+
 ```c#
 
-    public interface ISiminovEvents {
+    public interface ISiminovEvents 
+    {
 
-        public void OnFirstTimeSiminovInitialized();
+        void OnFirstTimeSiminovInitialized();
 
-        public void OnSiminovInitialized();
+        void OnSiminovInitialized();
 
-        public void OnSiminovStopped();
+        void OnSiminovStopped();
     }
 
 ```
