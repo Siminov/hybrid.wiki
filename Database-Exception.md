@@ -31,6 +31,26 @@ This is general exception, which is thrown through Siminov database API's, if an
 
 ```
 
+#### Windows API: Database Exception
+
+```c#
+
+    public class DatabaseException : SiminovCriticalException 
+    {
+
+        String GetClassName() { }
+        void SetClassName(String className) { }
+
+        String GetMethodName() { }
+        void SetMethodName(String methodName) { }
+
+        String GetMessage() { }
+        void SetMessage(String message) { }
+ 
+    }
+```
+
+
 #### JavaScript API: Database Exception
 
 ```javascript
