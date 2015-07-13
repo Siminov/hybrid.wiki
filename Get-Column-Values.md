@@ -43,6 +43,30 @@
 ```
 
 
+#### Windows API: Get Column Values
+
+```c#
+
+    public IDictionary<String, Object> GetColumnValues();
+
+```
+
+- _Windows Sample: Get Column Values_
+
+```c#
+
+    Dictionary<String, Object> values = null;
+    try 
+    {
+        values = new Liquor().GetColumnValues();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
+
 #### JavaScript API: Get Column Values
 
 ```javascript
