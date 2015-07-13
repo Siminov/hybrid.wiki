@@ -42,6 +42,29 @@
 
 ```
 
+#### Windows API: Get Unique Fields
+
+```c#
+
+    public IEnumerator<String> GetUniqueFields();
+
+```
+
+- _Windows Sample: Get Column Names_
+
+```c#
+
+    IEnumerator<String> uniqueFields = null;
+    try 
+    {
+        uniqueFields = new Liquor().GetUniqueFields();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
 
 #### JavaScript API: Get Unique Fields
 
