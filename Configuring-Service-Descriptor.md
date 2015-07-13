@@ -247,17 +247,94 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 ```
 
 
+```xml
+
+               <!-- Windows Sample: Service Descriptor -->
+    <service-descriptor>
+    
+        <property name="name">SIMINOV-WEB-LIQUORS-SERVICE</property>
+        <property name="description">Siminov Web Liquors Service</property>
+        <property name="protocol">HTTP</property>
+        <property name="instance">10.0.2.2<!--10.0.2.2--></property>
+        <property name="port">8080</property>
+        <property name="context">CONNECT-ENTERPRISE</property>    
+
+        <requests>
+            <request>
+
+                <property name="name">GET-LIQUORS</property>
+                <property name="type">GET</property>
+                <property name="api">get-liquors</property>
+                <property name="handler">GetLiquors</property>
+                <property name="mode">SYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">ADD-LIQUOR</property>
+                <property name="type">POST</property>
+                <property name="api">add-liquor</property>
+                <property name="handler">AddLiquor</property>
+                <property name="mode">ASYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">MODIFY-LIQUOR</property>
+                <property name="type">PUT</property>
+                <property name="api">modify-liquor</property>
+                <property name="handler">ModifyLiquor</property>
+                <property name="mode">ASYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">DELETE-LIQUOR</property>
+                <property name="type">DELETE</property>
+                <property name="api">delete-liquor</property>
+                <property name="handler">DeleteLiquor</property>
+                <property name="mode">ASYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                    <header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
+                </header-parameters>
+     	
+            </request>
+        </requests>
+    
+    </service-descriptor>
+
+```
+
+
 > **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
 >
-> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:getProperties]**: It will return all properties associated with Application Descriptor.
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties | JavaScript:getProperties]**: It will return all properties associated with Application Descriptor.
 >
-> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
+> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property) | JavaScript:getProperty(Name-of-Property)]**: It will return property value associated with property name provided.
 >
-> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property) | JavaScript:containsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
 >
-> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Application Descriptor properties.
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property) | JavaScript:addProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Application Descriptor properties.
 >
-> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Application Descriptor properties based on name provided.
+> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property) | JavaScript:removeProperty(Name-of-Property)]**: It will remove property from Application Descriptor properties based on name provided.
 
 
 ## Service Descriptor Elements
@@ -325,4 +402,12 @@ Data part under request. Is is optional property.
 
 ***
 ![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_service_descriptor_path_example.png "iOS Sample: Application Descriptor")
+***
+
+
+
+## Windows Sample: Application Descriptor
+
+***
+![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_service_descriptor_path_example.png "Windows Sample: Application Descriptor")
 ***
