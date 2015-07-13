@@ -133,6 +133,71 @@ Database class provides following API's to delete tuples from table.
 ```
 
 
+#### Windows API: Delete
+
+```c#
+
+    public IDelete Delete() throws DatabaseException { }
+
+```
+
+- Windows API: IDelete Interface
+
+```c#
+
+    public interface IDelete {
+
+        public IDeleteClause Where(String column);
+	
+        public IDelete WhereClause(String whereClause); 
+
+        public IDeleteClause And(String column);
+	
+        public IDeleteClause Or(String column);
+
+        public Object Execute() throws DatabaseException;
+
+    }
+
+```
+
+- Windows API: IDeleteClause Interface
+
+```c#
+
+    public interface IDeleteClause {
+
+        public IDelete EqualTo(String value);
+
+        public IDelete NotEqualTo(String value);
+	
+        public IDelete GreaterThan(String value);
+	
+        public IDelete GreaterThanEqual(String value);
+	
+        public IDelete LessThan(String value);
+	
+        public IDelete LessThanEqual(String value);
+	
+        public IDelete Between(String start, String end);
+	
+        public IDelete Like(String like);
+	
+        public IDelete In(String[] values);
+
+    }
+
+```
+
+###### Windows Sample: Delete 
+
+```c#
+
+    Liquor liquor = new Liquor();
+    liquor.Delete().Execute();
+
+```
+
 ## JavaScript API: Delete
 
 ```javascript
