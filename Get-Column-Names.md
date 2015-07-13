@@ -46,7 +46,7 @@
 
 ```c#
 
-    public final IEnumerator<String> GetColumnNames() throws DatabaseException;
+    public IEnumerator<String> GetColumnNames();
 
 ```
 
@@ -65,6 +65,7 @@
     }
 
 ```
+
 
 #### JavaScript API: Get Column Names
 
