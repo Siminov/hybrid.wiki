@@ -51,29 +51,26 @@ Database class provides API to drop complete database from an application.
 ```
 
 
-#### Windows - Drop Database API
+###### Windows API: Drop Table
 
 ```c#
 
-    public class DatabaseHepler {
-        public static void DropDatabase(DatabaseDesriptor) throws DatabaseException;
-    }
+    public void DropTable();
 
 ```
 
-###### _**Windows Sample**_: Drop Database
+#### Windows Sample: Drop Table
 
 ```c#
 
-    DatabaseDescriptor databaseDescriptor = new Liquor().GetDatabaseDescriptor();
-	
     try 
     {
-        DatabaseHelper.DropDatabase(databaseDescriptor);
+        new Liquor().DropTable();
     } 
     catch(DatabaseException databaseException) 
     {
 		//Log It.
     }
- 
+
 ```
+
