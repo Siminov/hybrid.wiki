@@ -295,6 +295,14 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ***
 
+**Windows Sample: Application data folder based on name defined**
+
+***
+
+![Application data folder based on name defined] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_application_name.png "Application data folder based on name defined")
+
+***
+
 
 - _**descriptor**_: Description of application. It is optional field. 
 
