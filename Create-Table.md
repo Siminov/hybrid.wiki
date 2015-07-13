@@ -49,6 +49,31 @@ Database class also provides API to create table programmatically:
 
 ```
 
+#### Windows API: Create Table
+
+```c#
+
+    public void CreateTable() throws DatabaseException;
+
+```
+
+###### Windows Sample: Create Table
+
+```c#
+	
+    Liquor liquor = new Liquor();
+	
+    try 
+    {
+        liquor.CreateTable();
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It
+    }
+
+```
+
 
 #### JavaScript API: Create Table
 
