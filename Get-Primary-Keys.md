@@ -42,6 +42,32 @@
 
 ```
 
+
+#### Windows API: Get Primary Keys
+
+```c#
+
+    public IEnumerator<String> GetPrimaryKeys();
+
+```
+
+- _Windows Sample: Get Primary Keys_
+
+```c#
+
+    IEnumerator<String> primaryKeys = null;
+    try 
+    {
+        primaryKeys = new Liquor().GetPrimeryKeys();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
+
+
 #### JavaScript API: Get Primary Keys
 
 ```javascript
