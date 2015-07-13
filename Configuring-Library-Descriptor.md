@@ -168,8 +168,8 @@ Library Descriptor is the one who defines the properties of library.
 
 
 
-## iOS Sample: Library Descriptor
+## Windows Sample: Library Descriptor
 
 ***
-![iOS Sample: Library Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_library_sample_path_example.png "iOS Sample: Library Descriptor")
+![Windows Sample: Library Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_library_sample_path_example.png "Windows Sample: Library Descriptor")
 ***
