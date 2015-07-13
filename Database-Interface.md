@@ -44,6 +44,29 @@ Exposes methods to deal with actual database object. It has methods to open, cre
 
 ```
 
+#### Windows API: IDatabase Interface
+
+```c#
+
+    public interface IDatabase 
+    {
+
+        void OpenOrCreate(DatabaseDescriptor databaseDescriptor);
+
+        void Close(DatabaseDescriptor databaseDescriptor);
+
+        void ExecuteQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
+
+        void ExecuteBindQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query, IEnumerator<Object> columnValues);
+
+        IEnumerator<IDictionary<String, Object>> ExecuteFetchQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
+
+        void ExecuteMethod(String methodName, Object parameters);
+
+    }
+
+```
+
 
 ##### 1. Open Or Create - openOrCreate(Path)
 Open/Create the database through Database Descriptor. By default add **CREATE_IF_NECESSARY** flag so that if database does not exist it will create.
@@ -87,6 +110,34 @@ _iOS Sample: Open Or Create_
     @try {
         [database openOrCreate:databasePath + [databaseDescriptor getDatabaseName]];			
     } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+_Windows Sample: Open Or Create_
+
+```c#
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+        database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+
+    try 
+    {
+        database.OpenOrCreate(databasePath + databaseDescriptor.GetDatabaseName());			
+    } 
+    catch(DatabaseException databaseException) 
+    {
 		// Log It.
     }
 
@@ -136,6 +187,35 @@ _iOS Sample: Close_
     @try {
         [database close];
     } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+_Windows Sample: Close_
+
+
+```c#
+	
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+        database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+
+    try 
+    {
+        database.Close();
+    } 
+    catch(DatabaseException databaseException) 
+    {
 		// Log It.
     }
 
@@ -191,6 +271,35 @@ _iOS Sample: Execute Query_
 
 ```
 
+_Windows Sample: Execute Query_
+
+```c#
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+        database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+
+    try 
+    {
+        database.ExecuteQuery(Query);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		// Log It.
+    }
+
+```
+
+
 ##### 4. Execute Bind Query - executeBindQuery(Query, Column Values)
 
 A pre-compiled statement that can be reused. The statement cannot return multiple rows, but 1x1 result sets are allowed.
@@ -233,6 +342,33 @@ _iOS Sample: Execute Bind Query_
     @try {
         [database executeBindQuery:Query values:Column-Values];
     } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+_Windows Sample: Execute Bind Query_
+
+```c#
+	
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+        database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+    try 
+    {
+        database.ExecuteBindQuery(Query, Column Values);
+    } 
+    catch(DatabaseException databaseException) 
+    {
 		// Log It.
     }
 
@@ -285,6 +421,34 @@ _iOS Sample: Execute Fetch Query_
 
 ```
 
+_Windows Sample: Execute Fetch Query_
+
+```c#
+	
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+        database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+    try 
+    {
+        database.ExecuteFetchQuery(Query);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		// Log It.
+    }
+
+```
+
+
 
 ##### 6. Execute Method - executeMethod(Method Name, Parameters)
 
@@ -329,6 +493,33 @@ _iOS Sample: Execute Method_
     @try {
         [database executeMethod:Method Name parameters:Parameters;
     } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+_Windows API: Execute Method_
+
+```c#
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+        database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+
+    try 
+    {
+        database.ExecuteMethod(Method Name, Parameters);
+    } catch(DatabaseException databaseException) 
+    {
 		// Log It.
     }
 
