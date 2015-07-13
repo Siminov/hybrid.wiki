@@ -58,7 +58,7 @@
 
 ```c#
 
-    public final void Update() throws DatabaseException;
+    public void Update();
 
 ```
 
@@ -83,7 +83,6 @@
     }
 
 ```
-
 
 #### JavaScript API: Update
 
