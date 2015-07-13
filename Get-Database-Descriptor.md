@@ -45,7 +45,7 @@
 
 ```c#
 
-    public final DatabaseDescriptor GetDatabaseDescriptor() throws DatabaseException;
+    public DatabaseDescriptor GetDatabaseDescriptor();
 
 ```
 
@@ -53,9 +53,12 @@
 
 ```c#
 
-    try {
+    try 
+    {
         DatabaseDescriptor databaseDescriptor = new Liquor().GetDatabaseDescriptor();
-    } catch(DatabaseException databaseException) {
+    } 
+    catch(DatabaseException databaseException) 
+    {
 		//Log It.
     }
 
