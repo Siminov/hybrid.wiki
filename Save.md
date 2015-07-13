@@ -54,6 +54,15 @@
 
 ```
 
+
+#### Windows API: Save
+
+```c#
+
+    public void Save();
+
+```
+
 ###### Windows Sample: Save
 
 ```c#
