@@ -133,57 +133,59 @@ Database class provides following API's to delete tuples from table.
 ```
 
 
-#### Windows API: Delete
+
+## Windows API: Delete
 
 ```c#
 
-    public IDelete Delete() throws DatabaseException { }
+    public IDelete Delete() { }
 
 ```
 
-- Windows API: IDelete Interface
+- Windows API: IDelete
 
 ```c#
 
-    public interface IDelete {
+    public interface IDelete 
+    {
 
-        public IDeleteClause Where(String column);
+        IDeleteClause Where(String column);
 	
-        public IDelete WhereClause(String whereClause); 
+        IDelete WhereClause(String whereClause); 
 
-        public IDeleteClause And(String column);
+        IDeleteClause And(String column);
 	
-        public IDeleteClause Or(String column);
+        IDeleteClause Or(String column);
 
-        public Object Execute() throws DatabaseException;
+        void Execute();
 
     }
-
 ```
 
-- Windows API: IDeleteClause Interface
+- Windows API: IDeleteClause
 
 ```c#
 
-    public interface IDeleteClause {
+    public interface IDeleteClause 
+    {
 
-        public IDelete EqualTo(String value);
+        IDelete EqualTo(String value);
 
-        public IDelete NotEqualTo(String value);
+        IDelete NotEqualTo(String value);
 	
-        public IDelete GreaterThan(String value);
+        IDelete GreaterThan(String value);
 	
-        public IDelete GreaterThanEqual(String value);
+        IDelete GreaterThanEqual(String value);
 	
-        public IDelete LessThan(String value);
+        IDelete LessThan(String value);
 	
-        public IDelete LessThanEqual(String value);
+        IDelete LessThanEqual(String value);
 	
-        public IDelete Between(String start, String end);
+        IDelete Between(String start, String end);
 	
-        public IDelete Like(String like);
+        IDelete Like(String like);
 	
-        public IDelete In(String[] values);
+        IDelete In(String[] values);
 
     }
 
@@ -197,6 +199,7 @@ Database class provides following API's to delete tuples from table.
     liquor.Delete().Execute();
 
 ```
+
 
 ## JavaScript API: Delete
 
