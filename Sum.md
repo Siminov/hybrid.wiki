@@ -160,6 +160,91 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 	
 ```
 
+
+#### Windows API: Sum
+
+```c#
+
+    public ISum Sum();
+
+```
+
+- _Windows: ISum Interface_
+
+```c#
+    
+    public interface ISum 
+    {
+
+        ISumClause Where(String column);
+	
+        ISum WhereClause(String whereClause);
+	
+        ISumClause And(String column);
+	
+        ISumClause Or(String column);
+
+        ISum GroupBy(String[] columns);
+	
+        ISumClause Having(String column);
+
+        ISum HavingClause(String havingClause);
+	
+        ISum Column(String column);
+	
+        double Execute();
+
+    }
+
+```
+
+- _Windows: ISumClause Interface_
+
+```c#
+
+    public interface ISumClause 
+    {
+
+        ISum EqualTo(String value);
+
+        ISum NotEqualTo(String value);
+	
+        ISum GreaterThan(String value);
+	
+        ISum GreaterThanEqual(String value);
+	
+        ISum LessThan(String value);
+	
+        ISum LessThanEqual(String value);
+	
+        ISum Between(String start, String end);
+	
+        ISum Like(String like);
+	
+        ISum In(String[] values);
+
+    }
+
+```
+
+####### Windows Sample: Get Sum 
+
+```java
+
+    double sum = 0;
+	
+    try 
+    {
+        sum = new Liquor().Sum().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+	
+```
+
+
 #### JavaScript API: Sum
 
 ```javascript
