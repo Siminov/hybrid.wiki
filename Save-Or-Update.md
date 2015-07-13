@@ -62,11 +62,12 @@
 
 ```
 
-#### Windows API: Save
+
+#### Windows API: Save Or Update
 
 ```c#
 
-    public final void SaveOrUpdate() throws DatabaseException;
+    public void SaveOrUpdate();
 
 ```
 
@@ -95,7 +96,6 @@
     }
 
 ```
-
 
 
 #### JavaScript API: Save Or Update
