@@ -181,63 +181,66 @@ Database class provides following API's to fetch tuples from table.
 
 ```c#
 
-    public interface ISelect {
+    public interface ISelect 
+    {
 
-        public ISelect Distinct();
+        ISelect Distinct();
 	
-        public ISelectClause Where(String column);
+        ISelectClause Where(String column);
 	
-        public ISelect WhereClause(String whereClause);
+        ISelect whereClause(String whereClause);
 	
-        public ISelectClause And(String column);
+        ISelectClause And(String column);
 	
-        public ISelectClause Or(String column);
+        ISelectClause Or(String column);
 	
-        public ISelect OrderBy(String[] columns);
+        ISelect OrderBy(String[] columns);
 	
-        public ISelect AscendingOrderBy(String[] columns);
+        ISelect AscendingOrderBy(String[] columns);
 	
-        public ISelect DescendingOrderBy(String[] columns);
+        ISelect DescendingOrderBy(String[] columns);
 
-        public ISelect Limit(int limit);
+        ISelect Limit(int limit);
 	
-        public ISelect GroupBy(String[] columns);
+        ISelect GroupBy(String[] columns);
 	
-        public ISelectClause Having(String column);
+        ISelectClause Having(String column);
 	
-        public ISelect HavingClause(String havingClause);
+        ISelect HavingClause(String havingClause);
 	
-        public ISelect Columns(String[] columns);
+        ISelect Columns(String...columns);
 	
-        public Object[] Execute() throws DatabaseException;
+        Object[] Execute();
 	
     }
 
 ```
 
+
 - _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
 
 ```c#
 
-    public interface ISelectClause {
+    public interface ISelectClause 
+    {
 
-        public ISelect EqualTo(String value);
+        ISelect EqualTo(String value);
 
-        public ISelect NotEqualTo(String value);
+        ISelect NotEqualTo(String value);
 	
-        public ISelect GreaterThan(String value);
-
-        public ISelect GreaterThanEqual(String value);
+        ISelect GreaterThan(String value);
 	
-        public ISelect LessThan(String value);
+        ISelect GreaterThanEqual(String value);
 	
-        public ISelect LessThanEqual(String value);
+        ISelect LessThan(String value);
 	
-        public ISelect Between(String start, String end);
+        ISelect LessThanEqual(String value);
 	
-        public ISelect Like(String like);
+        ISelect Between(String start, String end);
 	
-        public ISelect In(String[] values);
+        ISelect Like(String like);
+	
+        ISelect In(String...values);
 	
     }
 
@@ -247,7 +250,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```c#
 
-     LiquorBrand[] liquorBrands = new LiquorBrand().Select().Where(LiquorBrand.LIQUOR_TYPE).EqualTo(liquorType).Execute();
+    LiquorBrand[] liquorBrands = new LiquorBrand().Select().Where(LiquorBrand.LIQUOR_TYPE).EqualTo(liquorType).Execute();
 ```
 
 
@@ -390,6 +393,31 @@ Database class provides following API's to fetch tuples from table.
     }
 
 ```
+
+###### Windows API: Select Manually
+
+```c#
+
+    public Object[] Select(String query) throws DatabaseException;
+
+```
+
+
+- **Windows Sample: Select Manually**
+
+```c#
+
+       String query = "SELECT * FROM LIQUOR";
+	
+       Liquor[] liquors = null;
+       try {
+           liquors = new Liquor().Select(query);
+       } catch(DatabaseException de) {
+		//Log it.
+       }
+
+```
+
 
 ###### JavaScript API: Select Manually
 
