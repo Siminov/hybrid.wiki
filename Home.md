@@ -14,8 +14,8 @@
 
 ## 1. Project Setup
 
-* [Core] (https://github.com/Siminov/android-web/wiki/Using-Core-Build)
-* [Connect] (http://github.com/Siminov/android-web/wiki/Using-Connect-Build)
+* [Core] (https://github.com/Siminov/android-core/wiki/Using-Core-Build)
+* [Connect] (http://github.com/Siminov/android-core/wiki/Using-Connect-Build)
 * [Web] (http://github.com/Siminov/android-web/wiki/Using-Web-Build)
 
 ## 2. Configuring Application
@@ -33,10 +33,10 @@
 
 ## 3. Start With Web
 
-- [Initializing Core] (https://github.com/Siminov/android-web/wiki/Initializing-Core)
-- [Initializing Connect] (https://github.com/Siminov/android-web/wiki/Initializing-Connect)
+- [Initializing Core] (https://github.com/Siminov/android-core/wiki/Initializing-Core)
+- [Initializing Connect] (https://github.com/Siminov/android-connect/wiki/Initializing-Connect)
 - [Initializing Web] (https://github.com/Siminov/android-web/wiki/Initializing-Web)
-- [Handling Multiple Schema] (https://github.com/Siminov/android-web/wiki/Handling-Multiple-Schema's)
+- [Handling Multiple Schema] (https://github.com/Siminov/android-core/wiki/Handling-Multiple-Schema)
 
 
 ## 4. Event Notifiers
@@ -134,14 +134,14 @@
 - [Handing notification] (https://github.com/Siminov/android-web/wiki/Handing-notification)
 
 ## 12. Siminov Adapter
-- [Using Adapter] (https://github.com/Siminov/android-web/wiki/Using-Adapter)
+- [Using Adapter] (https://github.com/Siminov/android-web/wiki/Siminov-Adapter)
 
 
 ## 13. Handling Libraries
 
-- [Setting Up A Library Project] (https://github.com/Siminov/android-core/wiki/Setting-Up-A-Library-Project)
-- [Referencing A Library Project] (https://github.com/Siminov/android-core/wiki/Referencing-A-Library-Project)
-- [Configure Application With Library] (https://github.com/Siminov/android-core/wiki/Configure-Application-With-Library)
+- [Setting Up A Library Project] (https://github.com/Siminov/android-web/wiki/Setting-Up-A-Library-Project)
+- [Referencing A Library Project] (https://github.com/Siminov/android-web/wiki/Referencing-A-Library-Project)
+- [Configure Application With Library] (https://github.com/Siminov/android-web/wiki/Configure-Application-With-Library)
 
 ## 14. Exceptions
 - [Siminov Exception] (https://github.com/Siminov/android-web/wiki/Siminov-Exception)
