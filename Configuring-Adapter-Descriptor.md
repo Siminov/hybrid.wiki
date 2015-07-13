@@ -140,6 +140,37 @@ Adapter allows Web and Native to work together that is normally not possible bec
 ```
 
 
+```xml
+
+                <!-- Windows Sample: Adapter Descriptor -->
+
+    <adapter-descriptor>
+    
+        <property name="name">SIMINOV</property>
+        <property name="description">Siminov Web Handler</property>
+        <property name="type">WEB-TO-NATIVE</property>
+        <property name="map_to">Siminov.Web.Adapter.Handlers.SiminovHandler</property>
+    		
+       <handlers>
+           <handler>
+               <property name="name">INITIALIZE-SIMINOV</property>
+               <property name="map_to">initializeSiminov</property>
+               <property name="description">Initialize Siminov</property>
+               <property name="type">SYNC</property>
+           </handler>
+           <handler>
+               <property name="name">SHUTDOWN-SIMINOV</property>
+               <property name="map_to">shutdownSiminov</property>
+               <property name="description">Shutdown Siminov</property>
+               <property name="type">SYNC</property>
+           </handler>
+        
+       </handlers>
+    	     
+    </adapter-descriptor>
+
+```
+
 ## Adapter Descriptor Elements
 
 ###### 1. General properties of adapter descriptor
