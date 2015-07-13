@@ -36,7 +36,20 @@ Exposes convert API which is responsible to provide column data type based on mo
 
 ```
 
+#### Windows API: IDataTypeHandler
 
-## 1. Convert Data Type - [Android: convert(Data Type) | iOS:convert:(NSString *)Data-Type]
+```c#
+
+    public interface IDataTypeHandler 
+    {
+
+        String Convert(String dataType);
+	
+    }
+
+```
+
+
+## 1. Convert Data Type - [Android:convert(Data Type) | iOS:convert:(NSString *)Data-Type | Windows:convert(Data Type)]
 Converts java variable data type to database column data type.
  
