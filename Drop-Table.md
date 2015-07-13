@@ -65,7 +65,7 @@ Database class provides following API to drop a table.
 ```
 
 
-#### iOS API: Drop Table
+#### JavaScript API: Drop Table
 
 ```javascript
 
@@ -73,7 +73,7 @@ Database class provides following API to drop a table.
 
 ```
 
-###### iOS Sample: Drop Table
+###### JavaScript Sample: Drop Table
 
 ```javascript
 
