@@ -159,6 +159,92 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 	
 ```
 
+#### Windows API: Average
+
+```c#
+
+    public IAverage Avg();
+
+```
+
+- _Windows: IAverage Interface_
+
+```c#
+
+    public interface IAverage 
+    {
+
+        IAverageClause Where(String column);
+
+        IAverage WhereClause(String whereClause);
+	
+        IAverageClause And(String column);
+	
+        IAverageClause Or(String column);
+
+        IAverage GroupBy(String[] columns);
+
+        IAverageClause Having(String column);
+
+        IAverage HavingClause(String havingClause);
+	
+        IAverage Column(String column);
+	
+        double Execute();
+
+    }
+
+```
+
+- _Windows: IAverageClause Interface_
+
+```c#
+
+    public interface IAverageClause 
+    {
+
+        IAverage EqualTo(String value);
+
+        IAverage NotEqualTo(String value);
+	
+        IAverage GreaterThan(String value);
+	
+        IAverage GreaterThanEqual(String value);
+	
+        IAverage LessThan(String value);
+	
+        IAverage LessThanEqual(String value);
+	
+        IAverage Between(String start, String end);
+	
+        IAverage Like(String like);
+	
+        IAverage In(String[] values);
+ 
+    }
+
+```
+
+###### Windows Sample: Get Average 
+
+```java
+
+    double average = 0;
+
+    try 
+    {
+        average = new Liquor().Avg().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+	
+```
+
+
+
+
 #### JavaScript API: Average
 
 ```javascript
