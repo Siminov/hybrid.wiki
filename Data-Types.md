@@ -285,7 +285,101 @@ Based on model variable type Core decides the data type of column.
 
 ```
 
-## JavaScript Data-Types
+
+## 3. Windows - C# Data-Types
+
+- _**int**_: C# int primitive data type is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">int</property>
+    </attribute>
+
+```
+
+- _**long**_: C# long primitive data type is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+         <property name="type">long</property>
+    </attribute>
+
+```
+
+- _**float**_: C# float primitive data type is converted to **REAL** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">float</property>
+    </attribute>
+
+```
+
+- _**bool**_: C# boolean primitive data type is converted to **NUMERIC** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">bool</property>
+    </attribute>
+
+```
+
+- _**char**_: C# char array primitive data type is converted to **TEXT** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">char</property>
+    </attribute>
+
+```
+
+- _**String**_: C# String class data type is converted to **TEXT** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">System.String</property>
+    </attribute>
+
+```
+
+- _**byte**_: C# byte array data type is converted to **NONE** SQLite data type.
+
+```xml
+
+     <attribute variable_name="name-of-variable" column_name="name-of-column">
+         <property name="type">byte</property>
+     </attribute>
+
+```
+
+- _**void**_: C# void primitive data type is converted to **NONE** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">void</property>
+    </attribute>
+
+```
+
+- _**short**_: C# short primitive is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+        <property name="type">short</property>
+    </attribute>
+
+```
+
+
+## 4: JavaScript Data-Types
 
 - _**String**_: JavaScript String data type is converted to **TEXT** SQLite data type.
 
@@ -318,7 +412,7 @@ Based on model variable type Core decides the data type of column.
 ```
 
 
-## 4. SQLite Data-Types
+## 5. SQLite Data-Types
 
 - _**INTEGER**_: This SQLite data type generally contain _INT_, _INTEGER_, _TINYINT_, _SMALLINT_, _MEDIUMINT_, _BIGINT_, _UNSIGNED BIG INT_, _INT2_, _INT8_.
 
