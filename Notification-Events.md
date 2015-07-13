@@ -47,6 +47,24 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
+**Windows API: Notification Event**
+
+```java
+
+    public interface INotificationEvents {
+
+        public void OnRegistration(IRegistration registration);
+
+        public void OnUnregistration(IRegistration registration);
+
+        public void OnNotification(IMessage message);
+	
+        public void OnError(NotificationException notificationException);
+    }
+
+```
+
+
 **JavaScript API: Notification Event**
 
 ```java
@@ -65,14 +83,14 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 ```
 
 
-###### On Registration - [Android:onRegistration | iOS:onRegistration | JavaScript:onRegistration]:
+###### On Registration - [Android:onRegistration | iOS:onRegistration | Windows:OnRegistration | JavaScript:onRegistration]:
 This is the first method to be called when application is successfully registered with push notification platform service.
 
-###### On Unregistration - [Android:OnUnregistration | iOS:OnUnregistration | JavaScript:OnUnregistration]:
+###### On Unregistration - [Android:onUnregistration | iOS:onUnregistration | Windows:OnUnregistration | JavaScript:onUnregistration]:
 This method is called when application get unregistered on the push notification platform.
 
-###### On Notification - [Android:OnNotification | iOS:OnNotification | JavaScript:OnNotification]:
+###### On Notification - [Android:onNotification | iOS:onNotification | Windows:OnNotification | JavaScript:onNotification]:
 This method is called when application gets any message/notification from server.
 
-###### On Error - [Android:OnError | iOS:OnError | JavaScript:OnError]:
+###### On Error - [Android:onError | iOS:onError | Windows:onError | JavaScript:onError]:
 This method is called if there is any error in process of registration/notification.
