@@ -72,6 +72,49 @@ Marks the current transaction as successful. Finally it will End a transaction.
 
 ```
 
+
+#### Windows API: Commit Transaction
+
+```c#
+
+    public static void CommitTransaction(DatabaseDescriptor databaseDescriptor);
+
+```
+
+###### Windows Sample: Commit Transaction
+
+```c#
+
+    Liquor beer = new Liquor();
+    beer.SetLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.SetDescription("beer_description");
+    beer.SetHistory("beer_history");
+    beer.SetLink("beer_link");
+    beer.SetAlcholContent("beer_alchol_content");
+
+    DatabaseDescriptor databaseDescriptor = beer.GetDatabaseDescriptor();
+  
+    try 
+    {
+        Database.BeginTransaction(databaseDescriptor);
+  		
+        beer.Save();
+  
+        Database.CommitTransaction(databaseDescriptor);
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    } 
+    finally 
+    {
+        Database.EndTransaction(databaseDescriptor);
+    }
+
+```
+
+
+
 #### JavaScript API: Commit Transaction
 
 ```javascript
