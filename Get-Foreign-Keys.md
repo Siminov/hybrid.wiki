@@ -42,6 +42,30 @@
 
 ```
 
+#### Windows API: Get Foreign Keys
+
+```c#
+
+    public IEnumerator<String> GetForeignKeys();
+
+```
+
+- _Windows Sample: Get Foreign Keys_
+
+```c#
+
+    IEnumerator<String> foreignKeys = null;
+    try 
+    {
+        foreignKeys = new Liquor().GetForeignKeys();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
+
 #### JavaScript API: Get Foreign Keys
 
 ```javascript
