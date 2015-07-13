@@ -73,6 +73,47 @@ End the current transaction.
 
 ```
 
+#### Windows API: End Transaction
+
+```c#
+
+    public static void EndTransaction(DatabaseDescriptor databaseDescriptor);
+
+```
+
+###### Windows Sample: End Transaction
+
+```c#
+
+    Liquor beer = new Liquor();
+    beer.SetLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.SetDescription("beer_description");
+    beer.SetHistory("beer_history");
+    beer.SetLink("beer_link");
+    beer.SetAlcholContent("beer_alchol_content");
+
+    DatabaseDescriptor databaseDescriptor = beer.GetDatabaseDescriptor();
+  
+    try 
+    {
+        Database.BeginTransaction(databaseDescriptor);
+  		
+        beer.Save();
+  
+        Database.CommitTransaction(databaseDescriptor);
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    } 
+    finally 
+    {
+        Database.EndTransaction(databaseDescriptor);
+    }
+
+```
+
+
 #### JavaScript API: End Transaction
 
 ```javascript
