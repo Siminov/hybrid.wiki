@@ -31,6 +31,26 @@ This is run-time exception, which is thrown if any exception occur at time of in
 
 ```
 
+#### Windows API: Deployment Exception
+
+```c#
+ 
+    public class DeploymentException : SiminovCriticalException 
+    {
+
+        String GetClassName() { }
+        void SetClassName(String className) { }
+
+        String GetMethodName() { }
+        void SetMethodName(String methodName) { }
+
+        String GetMessage() { }
+        void SetMessage(String message) { }
+ 
+    }
+
+```
+
 
 #### JavaScript API: Deployment Exception
 
