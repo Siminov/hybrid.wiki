@@ -134,14 +134,14 @@
 - [Handing notification] (https://github.com/Siminov/android-web/wiki/Handing-notification)
 
 ## 12. Siminov Adapter
-- [Using Adapter] (https://github.com/Siminov/android-web/wiki/Siminov-Adapter)
+- [Using Adapter] (https://github.com/Siminov/android-web/wiki/Using-Adapter)
 
 
 ## 13. Handling Libraries
 
-- [Setting Up A Library Project] (https://github.com/Siminov/android-web/wiki/Setting-Up-A-Library-Project)
-- [Referencing A Library Project] (https://github.com/Siminov/android-web/wiki/Referencing-A-Library-Project)
-- [Configure Application With Library] (https://github.com/Siminov/android-web/wiki/Configure-Application-With-Library)
+- [Setting Up A Library Project] (https://github.com/Siminov/android-core/wiki/Setting-Up-A-Library-Project)
+- [Referencing A Library Project] (https://github.com/Siminov/android-core/wiki/Referencing-A-Library-Project)
+- [Configure Application With Library] (https://github.com/Siminov/android-core/wiki/Configure-Application-With-Library)
 
 ## 14. Exceptions
 - [Siminov Exception] (https://github.com/Siminov/android-web/wiki/Siminov-Exception)
