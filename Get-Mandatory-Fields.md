@@ -42,6 +42,32 @@
 
 ```
 
+
+#### Windows API: Get Mandatory Fields
+
+```c#
+
+    public IEnumerator<String> GetMandatoryFields();
+
+```
+
+- _Windows Sample: Get Column Names_
+
+```c#
+
+    IEnumerator<String> mandatoryFields = null;
+    try 
+    {
+        mandatoryFields = new Liquor().GetMandatoryFields();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
+
+
 #### JavaScript API: Get Mandatory Fields
 
 ```javascript
