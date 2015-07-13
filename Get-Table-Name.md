@@ -42,6 +42,27 @@
 
 ```
 
+#### Windows API: Get Table Name
+
+```c#
+
+    public final String GetTableName() throws DatabaseException;
+
+```
+
+- _Windows Sample: Get Table Name_
+
+```c#
+
+    String tableName = null;
+    try {
+        tableName = new Liquor().GetTableName();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
+
 
 #### JavaScript API: Get Table Name
 
