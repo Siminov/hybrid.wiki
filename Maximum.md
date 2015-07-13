@@ -159,6 +159,91 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 	
 ```
 
+
+
+#### Windows API: Maximum
+
+```c#
+
+    public IMax Max();
+
+```
+
+- _Windows: IMax Interface_
+
+```c#
+
+    public interface IMax 
+    {
+
+        IMaxClause Where(String column);
+	
+        IMax WhereClause(String whereClause);
+	
+        IMaxClause And(String column);
+	
+        IMaxClause Or(String column);
+
+        IMax GroupBy(String[] columns);
+	
+        IMaxClause Having(String column);
+
+        IMax HavingClause(String havingClause);
+	
+        IMax Column(String column);
+	
+        double Execute();
+	 
+    }
+
+```
+
+- _Windows: IMaxClause Interface_
+
+```c#
+
+    public interface IMaxClause 
+    {
+ 
+        IMax EqualTo(String value);
+
+        IMax NotEqualTo(String value);
+	
+        IMax GreaterThan(String value);
+	
+        IMax GreaterThanEqual(String value);
+	
+        IMax LessThan(String value);
+	
+        IMax LessThanEqual(String value);
+	
+        IMax Between(String start, String end);
+	
+        IMax Like(String like);
+	
+        IMax In(String[] values);
+	
+    }
+
+```
+
+###### Windows Sample: Get Maximum 
+
+```c#
+
+    double maximum = 0;
+	
+    try 
+    {
+        maximum = new Liquor().Max().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+	
+```
+
 #### JavaScript API: Maximum
 
 ```javascript
