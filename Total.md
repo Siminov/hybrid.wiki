@@ -160,6 +160,91 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 
 ```
 
+
+#### Windows API: Total
+
+```c#
+
+    public ITotal Total();
+
+```
+
+- _Windows: ITotal Interface_
+
+```c#
+
+    public interface ITotal 
+    {
+
+        ITotalClause Where(String column);
+	
+        ITotal WhereClause(String whereClause);
+	
+        ITotalClause And(String column);
+	
+        ITotalClause Or(String column);
+
+        ITotal GroupBy(String[] columns);
+	
+        ITotalClause Having(String column);
+
+        ITotal HavingClause(String havingClause);
+	
+        ITotal Column(String column);
+	
+        double Execute();
+	
+    }
+
+```
+
+- _Windows: ITotalClause Interface_
+
+```c#
+
+    public interface ITotalClause 
+    {
+
+        ITotal EqualTo(String value);
+
+        ITotal NotEqualTo(String value);
+	
+        ITotal GreaterThan(String value);
+	
+        ITotal GreaterThanEqual(String value);
+	
+        ITotal LessThan(String value);
+	
+        ITotal LessThanEqual(String value);
+	
+        ITotal Between(String start, String end);
+	
+        ITotal Like(String like);
+	
+        ITotal In(String[] values);
+	
+    }
+
+```
+
+###### Windows Sample: Get Total 
+
+```java
+
+    double total = 0;
+	
+    try 
+    {
+        total = new Liquor().Total().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
+
+
 #### JavaScript API: Total
 
 ```javascript
