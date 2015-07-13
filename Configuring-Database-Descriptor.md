@@ -80,17 +80,39 @@ Database Descriptor is the one who defines the schema of database.
 
 ```
 
+```xml
+
+                 <!-- Windows Sample: Database Descriptor -->
+
+    <database-descriptor>
+
+        <property name="database_name">SIMINOV-WEB-PHONEGAP-SAMPLE</property>
+        <property name="description">Siminov Web Phonegap Sample Database Config</property>
+        <property name="version">1</property>
+        <property name="transaction_safe">true</property>
+        <property name="external_storage">false</property>
+
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
+            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
+
+    </database-descriptor>
+
+```
+
+
 > **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
 >
-> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:getProperties]**: It will return all properties associated with Database Descriptor.
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:getProperties | JavaScript:getProperties]**: It will return all properties associated with Database Descriptor.
 >
-> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
+> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property) | JavaScript:getProperty(Name-of-Property)]**: It will return property value associated with property name provided.
 >
-> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]:** It will return TRUE/FALSE whether property exists or not.
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property) | JavaScript:containsProperty(Name-of-Property)]:** It will return TRUE/FALSE whether property exists or not.
 >
-> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Database Descriptor properties.
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property) | JavaScript:addProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Database Descriptor properties.
 >
-> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Database Descriptor properties based on name provided.
+> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property) | JavaScript:removeProperty(Name-of-Property)]**: It will remove property from Database Descriptor properties based on name provided.
 
 ## Database Descriptor Elements
 
@@ -108,10 +130,17 @@ Database Descriptor is the one who defines the schema of database.
 **iOS Sample: Application data folder structure**
 ***
 
-![iOS Sample: Application data folder structure] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_database_name.png "iOS Sample: Application data folder structure")
+![iOS Sample: Application data folder structure] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_database_name.png "iOS Sample: Application data folder structure")
 
 ***
 
+
+**Windows Sample: Application data folder structure**
+***
+
+![Windows Sample: Application data folder structure] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_data_folder_structure_for_database_name.png "Windows Sample: Application data folder structure")
+
+***
 
 - _**type**_: It defines the type of database. It is optional field. Default is sqlite.
 
@@ -157,5 +186,13 @@ The default is false. It is optional field.
 ***
 ![iOS Sample: Database Descriptor] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_database_descriptor_path_example.png "iOS Sample: Database Descriptor")
 ***
+
+
+## Windows Sample: Database Descriptor
+
+***
+![iOS Sample: Database Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_database_descriptor_path_example.png "iOS Sample: Database Descriptor")
+***
+
 
 
