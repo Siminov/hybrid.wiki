@@ -46,7 +46,7 @@
 
 ```c#
 
-    public final String GetTableName() throws DatabaseException;
+    public String GetTableName();
 
 ```
 
@@ -55,14 +55,16 @@
 ```c#
 
     String tableName = null;
-    try {
+    try 
+    {
         tableName = new Liquor().GetTableName();
-    } catch(DatabaseException de) {
+    } 
+    catch(DatabaseException de) 
+    {
 		//Log it.
     }
 
 ```
-
 
 #### JavaScript API: Get Table Name
 
