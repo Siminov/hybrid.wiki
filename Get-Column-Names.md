@@ -42,6 +42,29 @@
 
 ```
 
+#### Windows API: Get Column Names
+
+```c#
+
+    public final IEnumerator<String> GetColumnNames() throws DatabaseException;
+
+```
+
+- _Windows Sample: Get Column Names_
+
+```c#
+
+    IEnumerator<String> columnNames = null;
+    try 
+    {
+        columnNames = new Liquor().GetColumnNames();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
 
 #### JavaScript API: Get Column Names
 
