@@ -41,15 +41,15 @@ Database class provides following API to drop a table.
 
 ```
 
-#### Windows API: Drop Table
+###### Windows API: Drop Table
 
 ```c#
 
-    public void DropTable() throws DatabaseException;
+    public void DropTable();
 
 ```
 
-###### Windows Sample: Drop Table
+#### Windows Sample: Drop Table
 
 ```c#
 
