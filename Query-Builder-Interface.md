@@ -102,3 +102,57 @@ Exposes API's to build database queries.
     @end
 
 ```
+
+
+#### Windows API: Query Builder Interface
+
+
+```c#
+
+    public interface IQueryBuilder 
+    {
+
+        String FormTableInfoQuery(IDictionary<String, Object> parameters);
+
+        String FormFetchDatabaseVersionQuery(IDictionary<String, Object> parameters);
+	
+        String FormUpdateDatabaseVersionQuery(IDictionary<String, Object> parameters);
+	
+        String FormAlterAddColumnQuery(IDictionary<String, Object> parameters);
+
+        String FormTableNames(IDictionary<String, Object> parameters);
+	
+        String FormCreateTableQuery(IDictionary<String, Object> parameters);
+
+        String FormCreateIndexQuery(IDictionary<String, Object> parameters);
+	
+        String FormDropTableQuery(IDictionary<String, Object> parameters);
+	
+        String FormDropIndexQuery(IDictionary<String, Object> parameters);
+	
+        String FormSelectQuery(IDictionary<String, Object> parameters);
+
+        String FormSaveBindQuery(IDictionary<String, Object> parameters);
+	
+        String FormUpdateBindQuery(IDictionary<String, Object> parameters);
+	
+        String FormDeleteQuery(IDictionary<String, Object> parameters);
+	
+        String FormCountQuery(IDictionary<String, Object> parameters);
+	
+        String FormAvgQuery(IDictionary<String, Object> parameters);
+	
+        String FormSumQuery(IDictionary<String, Object> parameters);
+	
+        String FormTotalQuery(IDictionary<String, Object> parameters);
+
+        String FormMaxQuery(IDictionary<String, Object> parameters);
+	
+        String FormMinQuery(IDictionary<String, Object> parameters);
+	
+        String FormGroupConcatQuery(IDictionary<String, Object> parameters);
+	
+        String FormForeignKeyQuery(IDictionary<String, Object> parameters);
+    }
+
+```
