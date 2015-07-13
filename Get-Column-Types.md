@@ -43,6 +43,32 @@
 
 ```
 
+#### Windows API: Get Column Types
+
+```c#
+
+    public IDictionary<String, String> GetColumnTypes();
+
+```
+
+- _Windows Sample: Get Column Types_
+
+```c#
+
+    IDictionary<String, String> columnTypes = null;
+    try 
+    {
+        columnTypes = new Liquor().GetColumnTypes();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
+
+
+
 #### JavaScript API: Get Column Types
 
 ```javascript
