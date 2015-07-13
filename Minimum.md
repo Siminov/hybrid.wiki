@@ -159,6 +159,89 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 	
 ```
 
+#### Windows API: Minimum
+
+```c#
+
+    public IMin Min();
+
+```
+
+- _Windows: IMin Interface_
+
+```c#
+
+    public interface IMin 
+    {
+ 
+        IMinClause Where(String column);
+	
+        IMin WhereClause(String whereClause);
+	
+        IMinClause And(String column);
+	
+        IMinClause Or(String column);
+
+        IMin GroupBy(String[] columns);
+	
+        IMinClause Having(String column);
+
+        IMin HavingClause(String havingClause);
+	
+        IMin Column(String column);
+	
+        double Execute();
+
+    }
+
+```
+
+- _Windows: IMinClause Interface_
+
+```c#
+
+    public interface IMinClause 
+    {
+
+        IMin EqualTo(String value);
+
+        IMin NotEqualTo(String value);
+	
+        IMin GreaterThan(String value);
+	
+        IMin GreaterThanEqual(String value);
+	
+        IMin LessThan(String value);
+	
+        IMin LessThanEqual(String value);
+	
+        IMin Between(String start, String end);
+	
+        IMin Like(String like);
+	
+        IMin In(String[] values);
+	
+    }
+
+```
+
+###### Windows Sample: Minimum 
+
+```c#
+    double minimum = 0;
+	
+    try 
+    {
+        minimum = new Liquor().Min().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+	
+```
+
+
 #### JavaScript API: Minimum
 
 ```javascript
