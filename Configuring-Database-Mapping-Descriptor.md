@@ -100,7 +100,7 @@ Database Mapping Descriptor is one which does ORM, it maps Native/JavaScript mod
 
 ```xml
 
-                      <!-- Android Sample: Database Mapping Descriptor -->
+                      <!-- JavaScript Sample: Database Mapping Descriptor -->
 
     <database-mapping-descriptor>
 
@@ -211,15 +211,15 @@ For more details see Data Type section of this developer guide.
 
 > **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
 >
-> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:getProperties]**: It will return all properties associated with Database Mapping Descriptor Column.
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties | JavaScript:getProperties]**: It will return all properties associated with Database Mapping Descriptor Column.
 >
-> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
+> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property) | JavaScript:getProperty(Name-of-Property)]**: It will return property value associated with property name provided.
 >
-> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property) | JavaScript:containsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
 >
-> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Database Mapping Descriptor Column properties.
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property) | JavaScript:addProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Database Mapping Descriptor Column properties.
 >
-> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Database Mapping Descriptor Column properties based on name provided.
+> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property) | JavaScript:removeProperty(Name-of-Property)]**: It will remove property from Database Mapping Descriptor Column properties based on name provided.
 
 ###### 3. Index Tag
 It defines the structure of index needed on the table.
@@ -232,7 +232,7 @@ It defines the structure of index needed on the table.
 
 **Index Column Tag**
 
-- _**column**_*: Name of columns included in index. Atleast one column should be included.
+- _**column**_*: Name of columns included in index. At least one column should be included.
 
 ###### 4. Relationship Tag
 It defines relationship between object. Relationship can be of four types:
@@ -292,3 +292,9 @@ record does not need to be stored multiple times in the relating table.
 ![iOS Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "iOS Sample: Database Mapping Descriptor")
 ***
 
+
+## Windows Sample: Database Mapping Descriptor
+
+***
+![Windows Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "Windows Sample: Database Mapping Descriptor")
+***
