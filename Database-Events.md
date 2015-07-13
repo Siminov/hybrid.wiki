@@ -57,6 +57,28 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
+**Windows API: Database Event**
+
+```java
+
+    public interface IDatabaseEvents {
+
+        public void OnDatabaseCreated(DatabaseDescriptor databaseDescriptor);
+	
+        public void OnDatabaseDropped(DatabaseDescriptor databaseDescriptor);
+	
+        public void OnTableCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
+	
+        public void OnTableDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
+	
+        public void OnIndexCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, Index index);
+	
+        public void OnIndexDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping, Index index);
+	
+    }
+
+```
+
 **JavaScript API: Database Event**
 
 ```javascript
@@ -81,27 +103,27 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 
 
-###### 1. On Database Created - [Android:onDatabaseCreated(DatabaseDescriptor) | iOS:onDatabaseCreated:DatabaseDescriptor | JavaScript:Android:onDatabaseCreated(databaseDescriptor)]
+###### 1. On Database Created - [Android:onDatabaseCreated(DatabaseDescriptor) | iOS:onDatabaseCreated:DatabaseDescriptor | Windows:OnDatabaseCreated(DatabaseDescriptor) | JavaScript:Android:onDatabaseCreated(databaseDescriptor)]
 
 It is triggered when database is created based on schema defined in DatabaseDescriptor.si.xml file. This API provides DatabaseDescriptor object for which database is created.
 
-###### 2. On Database Dropped - [Android:onDatabaseDropped(DatabaseDescriptor) |  iOS:onDatabaseDropped:DatabaseDescriptor | JavaScript:onDatabaseDropped(databaseDescriptor)]
+###### 2. On Database Dropped - [Android:onDatabaseDropped(DatabaseDescriptor) |  iOS:onDatabaseDropped:DatabaseDescriptor | Windows:OnDatabaseDropped(DatabaseDescriptor) | JavaScript:onDatabaseDropped(databaseDescriptor)]
 
 It is triggered when database is dropped. This API provides DatabaseDescriptor object for which database is dropped.
 
-###### 3. On Table Created - [Android:onTableCreated(DatabaseDescriptor, DatabaseMappingDescriptor) | iOS:onTableCreated:DatabaseDescriptor databaseMappingDescriptor:DatabaseMappingDescriptor | JavaScript:onTableCreated(databaseDescriptor, databaseMappingDescriptor)]
+###### 3. On Table Created - [Android:onTableCreated(DatabaseDescriptor, DatabaseMappingDescriptor) | iOS:onTableCreated:DatabaseDescriptor databaseMappingDescriptor:DatabaseMappingDescriptor | Windows:OnTableCreated(DatabaseDescriptor, DatabaseMappingDescriptor) | JavaScript:onTableCreated(databaseDescriptor, databaseMappingDescriptor)]
 
 It is triggered when a table is created in database. This API provides Database descriptor object and Database mapping descriptor object which describes table structure.
 
-###### 4. On Table Dropped - [Android:onTableDropped(DatabaseDescriptor, DatabaseMappingDescriptor) | iOS:onTableDropped:DatabaseDescriptor databaseMappingDescriptor:DatabaseMappingDescriptor | JavaScript:onTableDropped(databaseDescriptor, databaseMappingDescriptor)]
+###### 4. On Table Dropped - [Android:onTableDropped(DatabaseDescriptor, DatabaseMappingDescriptor) | iOS:onTableDropped:DatabaseDescriptor databaseMappingDescriptor:DatabaseMappingDescriptor | Windows:OnTableDropped(DatabaseDescriptor, DatabaseMappingDescriptor) | JavaScript:onTableDropped(databaseDescriptor, databaseMappingDescriptor)]
 
 It is triggered when a table is deleted from database. This API provides Database descriptor object and Database mapping descriptor object for which table is dropped.
 
-###### 5. On Index Created - [Android:onIndexCreated(DatabaseDescriptor, DatabaseMappingDescriptor, Index) | iOS:onIndexCreated:DatabaseDescriptor databaseMappingDescriptor:DatabaseMappingDescriptor index:Index | JavaScript:onIndexCreated(databaseDescriptor, databaseMappingDescriptor, index)]
+###### 5. On Index Created - [Android:onIndexCreated(DatabaseDescriptor, DatabaseMappingDescriptor, Index) | iOS:onIndexCreated:DatabaseDescriptor databaseMappingDescriptor:DatabaseMappingDescriptor index:Index | Windows:OnIndexCreated(DatabaseDescriptor, DatabaseMappingDescriptor, Index) | JavaScript:onIndexCreated(databaseDescriptor, databaseMappingDescriptor, index)]
 
 It is triggered when a index is created on table. This API provides DatabaseMappingDescriptor and Index object which defines table and index structure.
 
-###### 6. On Index Dropped - [Android:onIndexDropped(DatabaseDescriptor, DatabaseMappingDescriptor, Index) | iOS:onIndexDropped:DatabaseDescriptor databaseMappingDescriptor:DatabaseMappingDescriptor index:Index | JavaScript:onIndexDropped(databaseDescriptor, databaseMappingDescriptor, index)]
+###### 6. On Index Dropped - [Android:onIndexDropped(DatabaseDescriptor, DatabaseMappingDescriptor, Index) | iOS:onIndexDropped:DatabaseDescriptor databaseMappingDescriptor:DatabaseMappingDescriptor index:Index | Windows:onIndexDropped(DatabaseDescriptor, DatabaseMappingDescriptor, Index) | JavaScript:onIndexDropped(databaseDescriptor, databaseMappingDescriptor, index)]
 
 It is triggered when a index is dropped from table. This API provides Database descriptor object, Database mapping descriptor object and Index object which defines table and index for which index is dropped.
 
@@ -118,5 +140,13 @@ It is triggered when a index is dropped from table. This API provides Database d
 ***
 
 ![iOS Sample: SICIDatabase Event Handler] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/idatabase_application_sample_example.png "iOS Sample: SICIDatabase Event Handler")
+
+***
+
+## Windows Sample: IDatabase Event Handler
+
+***
+
+![Windows Sample: IDatabase Event Handler] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/idatabase_application_sample_example.png "Windows Sample: IDatabase Event Handler")
 
 ***
