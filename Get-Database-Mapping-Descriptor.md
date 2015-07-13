@@ -1,5 +1,7 @@
 ## Get Database Mapping Descriptor
 
+#### Android API: Get Database Mapping Descriptor
+
 ```java
 
     public final DatabaseMappingDescriptor getDatabaseMappingDescriptor() throws DatabaseException;
@@ -35,6 +37,27 @@
     @try {
         databaseMappingDescriptor = [[[Liquor alloc] init] getDatabaseMappingDescriptor];
     } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+#### Windows API: Get Database Mapping Descriptor
+
+```c#
+
+    public final DatabaseMappingDescriptor GetDatabaseMappingDescriptor() throws DatabaseException;
+
+```
+
+- _Windows Sample: Get Database Mapping Descriptor_
+
+```c#
+
+    DatabaseMappingDescriptor databaseMappingDescriptor = null;
+    try {
+        databaseMappingDescriptor = new Liquor().GetDatabaseMappingDescriptor();
+    } catch(DatabaseException de) {
 		//Log it.
     }
 
