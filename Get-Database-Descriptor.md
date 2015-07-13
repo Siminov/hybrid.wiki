@@ -41,6 +41,26 @@
 
 ```
 
+#### Windows API: Get Database Descriptor
+
+```c#
+
+    public final DatabaseDescriptor GetDatabaseDescriptor() throws DatabaseException;
+
+```
+
+- _Windows Sample: Get Database Descriptor_
+
+```c#
+
+    try {
+        DatabaseDescriptor databaseDescriptor = new Liquor().GetDatabaseDescriptor();
+    } catch(DatabaseException databaseException) {
+		//Log It.
+    }
+
+```
+
 #### JavaScript API: Get Database Descriptor
 
 ```javascript
