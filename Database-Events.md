@@ -57,27 +57,29 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
-**Windows API: Database Event**
+**Windows Sample: Database Events**
 
-```java
+```c#
 
-    public interface IDatabaseEvents {
+    public interface IDatabaseEvents 
+    {
 
-        public void OnDatabaseCreated(DatabaseDescriptor databaseDescriptor);
+        void OnDatabaseCreated(DatabaseDescriptor databaseDescriptor);
 	
-        public void OnDatabaseDropped(DatabaseDescriptor databaseDescriptor);
+        void OnDatabaseDropped(DatabaseDescriptor databaseDescriptor);
 	
-        public void OnTableCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
+        void OnTableCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
 	
-        public void OnTableDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
+        void OnTableDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
 	
-        public void OnIndexCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, Index index);
+        void OnIndexCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping, Index index);
 	
-        public void OnIndexDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping, Index index);
+        void OnIndexDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping, Index index);
 	
     }
 
 ```
+
 
 **JavaScript API: Database Event**
 
