@@ -130,3 +130,5 @@
 ![Web Sample Application] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_application_include_cordova_into_project.png)
 
 ***
+
+
