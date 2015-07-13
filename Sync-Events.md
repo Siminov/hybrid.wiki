@@ -49,6 +49,24 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
+**Windows API: ISyncEvents**
+
+```java
+
+    public interface ISyncEvents {
+
+        public void OnStart(ISyncRequest syncRequest);
+
+        public void OnQueue(ISyncRequest syncRequest);
+
+        public void OnFinish(ISyncRequest syncRequest);
+
+        public void OnTerminate(ISyncRequest syncRequest);
+    }
+
+```
+
+
 **JavaScript API: ISyncEvents**
 
 ```java
@@ -68,18 +86,17 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 
 
-###### On Start - [Android:onStart | iOS:onStart | JavaScript:onStart]:
+###### On Start - [Android:onStart | iOS:onStart | Windows:OnStart | JavaScript:onStart]:
  
 This method is called then a Sync is started. In this you can initialize resources related to Sync. Once OnStart has finished, Connect will call OnQueue.
 
-###### On Queue - [Android:onQueue | iOS:onQueue | JavaScript:onQueue]:
+###### On Queue - [Android:onQueue | iOS:onQueue | Windows:OnQueue | JavaScript:onQueue]:
 This method is called then the Sync request is added to the Queue.
 
 
-###### On Finish - [Android:onFinish | iOS:onFinish | JavaScript:onFinish]:
+###### On Finish - [Android:onFinish | iOS:onFinish | Windows:OnFinish | JavaScript:onFinish]:
 This method is called then Sync request completes its all synchronization data with web service.
 
 
-###### On Terminate - [Android:onTerminate | iOS:onTerminate | JavaScript:onTerminate]:
+###### On Terminate - [Android:onTerminate | iOS:onTerminate | Windows:OnTerminate | JavaScript:onTerminate]:
 This method is called if there is any error/exception while synchronizing data with web service.
-
