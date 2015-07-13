@@ -32,6 +32,25 @@ It exposes APIs to Get and Set connection exception information.
 
 ```
 
+#### Windows Sample: Connection Exception
+
+```c#
+
+    public class ConnectionException : Exception {
+
+        public String GetClassName() { }
+        public void SetClassName(String className) { }
+
+        public String GetMethodName() { }
+        public void SetMethodName(String methodName) { }
+
+        public String GetMessage() { }
+        public void SetMessage(String message) { }
+
+    }
+
+```
+
 #### JavaScript Sample: Connection Exception
 
 ```javascript
