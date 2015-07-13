@@ -31,6 +31,24 @@ It exposes APIs to Get and Set service exception information
 
 ```
 
+#### Windows API: Service Exception 
+
+```c#
+
+    public class ServiceException : SiminovException {
+
+        public String GetClassName() { }
+        public void SetClassName(String className) { }
+
+        public String GetMethodName() { }
+        public void SetMethodName(String methodName) { }
+
+        public String GetMessage() { }
+        public void SetMessage(String message) { }
+
+    }
+
+```
 
 #### JavaScript API: Service Exception 
 
