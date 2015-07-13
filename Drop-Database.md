@@ -67,9 +67,12 @@ Database class provides API to drop complete database from an application.
 
     DatabaseDescriptor databaseDescriptor = new Liquor().GetDatabaseDescriptor();
 	
-    try {
+    try 
+    {
         DatabaseHelper.DropDatabase(databaseDescriptor);
-    } catch(DatabaseException databaseException) {
+    } 
+    catch(DatabaseException databaseException) 
+    {
 		//Log It.
     }
  
