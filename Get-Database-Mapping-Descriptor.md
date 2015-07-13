@@ -46,7 +46,7 @@
 
 ```c#
 
-    public final DatabaseMappingDescriptor GetDatabaseMappingDescriptor() throws DatabaseException;
+    public DatabaseMappingDescriptor GetDatabaseMappingDescriptor();
 
 ```
 
@@ -55,9 +55,12 @@
 ```c#
 
     DatabaseMappingDescriptor databaseMappingDescriptor = null;
-    try {
+    try 
+    {
         databaseMappingDescriptor = new Liquor().GetDatabaseMappingDescriptor();
-    } catch(DatabaseException de) {
+    } 
+    catch(DatabaseException de) 
+    {
 		//Log it.
     }
 
