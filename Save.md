@@ -54,15 +54,6 @@
 
 ```
 
-
-#### Windows API: Save
-
-```c#
-
-    public final void Save() throws DatabaseException;
-
-```
-
 ###### Windows Sample: Save
 
 ```c#
@@ -84,7 +75,6 @@
     }
 
 ```
-
 
 #### JavaScript API: Save
 
