@@ -55,6 +55,37 @@
 ```
 
 
+#### Windows API: Save
+
+```c#
+
+    public final void Save() throws DatabaseException;
+
+```
+
+###### Windows Sample: Save
+
+```c#
+
+    Liquor beer = new Liquor();
+    beer.SetLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.SetDescription("beer_description");
+    beer.SetHistory("beer_history");
+    beer.SetLink("beer_link");
+    beer.SetAlcholContent("beer_alchol_content");
+  
+    try 
+    {
+        beer.Save();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
+
+
 #### JavaScript API: Save
 
 ```javascript
