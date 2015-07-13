@@ -191,7 +191,7 @@ The default is false. It is optional field.
 ## Windows Sample: Database Descriptor
 
 ***
-![iOS Sample: Database Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_database_descriptor_path_example.png "iOS Sample: Database Descriptor")
+![Windows Sample: Database Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_application_database_descriptor_path_example.png "Windows Sample: Database Descriptor")
 ***
 
 
