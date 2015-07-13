@@ -36,6 +36,20 @@ To create a sync request, you must create an instance of Sync Request. Once you 
 
 ```
 
+**Windows Sample: Sync Request**
+
+```c#
+
+    ISyncRequest syncRequest = new SyncRequest();
+    syncRequest.SetName(name_of_your_sync_request);
+    syncRequest.AddResource(key_of_your_resource, resource);
+
+    SyncHandler syncHandler = SyncHandler.GetInstance();
+    syncHandler.Handle(syncRequest);
+
+```
+
+
 **JavaScript Sample: Sync Request**
 
 ```javascript
