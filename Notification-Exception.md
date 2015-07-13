@@ -32,6 +32,25 @@ It exposes APIs to Get and Set notification exception message information.
 
 ```
 
+#### Windows Sample: Notification Exception
+
+```c#
+
+    public class NotificationException : Exception {
+
+        public String GetClassName() { }
+        public void SetClassName(String className) { }
+
+        public String GetMethodName() { }
+        public void SetMethodName(String methodName) { }
+
+        public String GetMessage() { }
+        public void SetMessage(String message) { }
+
+    }
+
+```
+
 #### JavaScript Sample: Notification Exception
 
 ```javascript
