@@ -169,6 +169,88 @@ Database class provides following API's to fetch tuples from table.
     NSArray *liquorBrands = [[[[[[LiquorBrand alloc] init] select] where:[LiquorBrand LIQUOR_TYPE]] equalTo:liquorType] execute];
 ```
 
+###### Windows API: Select
+
+```c#
+
+    public ISelect Select() throws DatabaseException;
+
+```
+
+- _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+
+```c#
+
+    public interface ISelect {
+
+        public ISelect Distinct();
+	
+        public ISelectClause Where(String column);
+	
+        public ISelect WhereClause(String whereClause);
+	
+        public ISelectClause And(String column);
+	
+        public ISelectClause Or(String column);
+	
+        public ISelect OrderBy(String[] columns);
+	
+        public ISelect AscendingOrderBy(String[] columns);
+	
+        public ISelect DescendingOrderBy(String[] columns);
+
+        public ISelect Limit(int limit);
+	
+        public ISelect GroupBy(String[] columns);
+	
+        public ISelectClause Having(String column);
+	
+        public ISelect HavingClause(String havingClause);
+	
+        public ISelect Columns(String[] columns);
+	
+        public Object[] Execute() throws DatabaseException;
+	
+    }
+
+```
+
+- _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+
+```c#
+
+    public interface ISelectClause {
+
+        public ISelect EqualTo(String value);
+
+        public ISelect NotEqualTo(String value);
+	
+        public ISelect GreaterThan(String value);
+
+        public ISelect GreaterThanEqual(String value);
+	
+        public ISelect LessThan(String value);
+	
+        public ISelect LessThanEqual(String value);
+	
+        public ISelect Between(String start, String end);
+	
+        public ISelect Like(String like);
+	
+        public ISelect In(String[] values);
+	
+    }
+
+```
+
+- **Windows Sample: Select**
+
+```c#
+
+     LiquorBrand[] liquorBrands = new LiquorBrand().Select().Where(LiquorBrand.LIQUOR_TYPE).EqualTo(liquorType).Execute();
+```
+
+
 ###### JavaScript API: Select
 
 ```javascript
