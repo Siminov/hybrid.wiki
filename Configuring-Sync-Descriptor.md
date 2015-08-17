@@ -110,17 +110,17 @@ Name of services include under the Sync Descriptor.
 
 ## Android Sample: Sync Descriptor
 ***
-![Android Sample: Sync Descriptor] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_sync_descriptor_path_example.png "Android Sample: Sync Descriptor")
+![Android Sample: Sync Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/siminov_web_sample_sync_descriptor_path_example.png "Android Sample: Sync Descriptor")
 ***
 
 ## iOS Sample: Sync Descriptor
 ***
-![iOS Sample: Sync Descriptor] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_sync_descriptor_path_example.png "iOS Sample: Sync Descriptor")
+![iOS Sample: Sync Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/siminov_web_sample_sync_descriptor_path_example.png "iOS Sample: Sync Descriptor")
 ***
 
 
 ## Windows Sample: Sync Descriptor
 ***
-![Windows Sample: Sync Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_sync_descriptor_path_example.png "Windows Sample: Sync Descriptor")
+![Windows Sample: Sync Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v1.0/siminov_web_sample_sync_descriptor_path_example.png "Windows Sample: Sync Descriptor")
 ***
 
