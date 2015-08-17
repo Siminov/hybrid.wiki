@@ -2,7 +2,7 @@
 
 - 1. Define LibraryDescriptor.si.xml file for your library project.
 
-![] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_core_library_sample_library_descriptor.png "")
+![] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/siminov_core_library_sample_library_descriptor.png "")
 
 > **Note**
 >
@@ -10,7 +10,7 @@
 
 - 2. Configure LibraryDescriptor.si.xml in your application.
 
-![] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_core_library_sample_configure.png "")
+![] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/siminov_core_library_sample_configure.png "")
 
 > **Note**
 >
@@ -21,7 +21,7 @@
 
 - 1. Define LibraryDescriptor.si.xml file for your library project.
 
-![] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_core_library_sample_library_descriptor.png "")
+![] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/siminov_core_library_sample_library_descriptor.png "")
 
 > **Note**
 >
@@ -29,7 +29,7 @@
 
 - 2. Configure LibraryDescriptor.si.xml in your application.
 
-![] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_core_library_sample_configure.png "")
+![] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/siminov_core_library_sample_configure.png "")
 
 > **Note**
 >
