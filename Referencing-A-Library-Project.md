@@ -8,7 +8,7 @@
 - When the dialog closes, click **Apply** in the **Properties** window.
 - Click **OK** to close the **Properties** window.
 
-![] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/referencing_a_library_project.png "")
+![] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/referencing_a_library_project.png "")
 
 
 #### iOS Setup
@@ -21,4 +21,4 @@
 - Set **Build Active Architecture Only** to **No** in build setting.
 - Add **"$(SRCROOT)/include"** to the **Header Search Paths** build setting.
  
-![] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/referencing_a_library_project_1.png "")
+![] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/referencing_a_library_project_1.png "")
