@@ -283,18 +283,18 @@ record does not need to be stored multiple times in the relating table.
 ## Android Sample: Database Mapping Descriptor
 
 ***
-![Android Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "Android Sample: Database Mapping Descriptor")
+![Android Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/siminov_web_sample_database_descriptor_mapping_path_example.png "Android Sample: Database Mapping Descriptor")
 ***
 
 ## iOS Sample: Database Mapping Descriptor
 
 ***
-![iOS Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "iOS Sample: Database Mapping Descriptor")
+![iOS Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/siminov_web_sample_database_descriptor_mapping_path_example.png "iOS Sample: Database Mapping Descriptor")
 ***
 
 
 ## Windows Sample: Database Mapping Descriptor
 
 ***
-![Windows Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/windows-web/doc-resources/github-wiki-resources/siminov_web_sample_database_descriptor_mapping_path_example.png "Windows Sample: Database Mapping Descriptor")
+![Windows Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v1.0/siminov_web_sample_database_descriptor_mapping_path_example.png "Windows Sample: Database Mapping Descriptor")
 ***
