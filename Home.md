@@ -23,7 +23,7 @@
 - [Siminov Descriptors] (https://github.com/Siminov/android-web/wiki/Siminov-Descriptors)
 - [Configuring Application Descriptor] (https://github.com/Siminov/android-web/wiki/Configuring-Application-Descriptor)
 - [Configuring DatabaseDescriptor] (https://github.com/Siminov/android-web/wiki/Configuring-Database-Descriptor)
-- [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-web/wiki/Configuring-Database-Mapping-Descriptor)
+- [Configuring Entity Descriptor] (https://github.com/Siminov/android-web/wiki/Configuring-Entity-Descriptor)
 - [Configuring Library Descriptor] (https://github.com/Siminov/android-web/wiki/Configuring-Library-Descriptor)
 - [Configuring Service Descriptor] (https://github.com/Siminov/android-web/wiki/Configuring-Service-Descriptor)
 - [Configuring Sync Descriptor] (https://github.com/Siminov/android-web/wiki/Configuring-Sync-Descriptor)
@@ -67,7 +67,7 @@
 
 #### 5.3 Database Utils API's
 - [Get Database Descriptor] (https://github.com/Siminov/android-web/wiki/Get-Database-Descriptor)
-- [Get Database Mapping Descriptor] (https://github.com/Siminov/android-web/wiki/Get-Database-Mapping-Descriptor)
+- [Get Entity Descriptor] (https://github.com/Siminov/android-web/wiki/Get-Entity-Descriptor)
 - [Get Table Name] (https://github.com/Siminov/android-web/wiki/Get-Table-Name)
 - [Get Column Names] (https://github.com/Siminov/android-web/wiki/Get-Column-Names)
 - [Get Column Values] (https://github.com/Siminov/android-web/wiki/Get-Column-Values)
