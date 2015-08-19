@@ -123,14 +123,14 @@ Database Descriptor is the one who defines the schema of database.
 **Android Sample: Application data folder structure**
 ***
 
-![Android Sample: Application data folder structure] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/siminov_web_sample_application_data_folder_structure_for_database_name.png "Android Sample: Application data folder structure")
+![Android Sample: Application data folder structure] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_sample_application_data_folder_structure_for_database_name.png "Android Sample: Application data folder structure")
 
 ***
 
 **iOS Sample: Application data folder structure**
 ***
 
-![iOS Sample: Application data folder structure] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/siminov_web_sample_application_data_folder_structure_for_database_name.png "iOS Sample: Application data folder structure")
+![iOS Sample: Application data folder structure] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/siminov_web_sample_application_data_folder_structure_for_database_name.png "iOS Sample: Application data folder structure")
 
 ***
 
@@ -138,7 +138,7 @@ Database Descriptor is the one who defines the schema of database.
 **Windows Sample: Application data folder structure**
 ***
 
-![Windows Sample: Application data folder structure] (https://raw.github.com/Siminov/windows-web/docs/github/v1.0/siminov_web_sample_application_data_folder_structure_for_database_name.png "Windows Sample: Application data folder structure")
+![Windows Sample: Application data folder structure] (https://raw.github.com/Siminov/windows-web/docs/github/v2.0/siminov_web_sample_application_data_folder_structure_for_database_name.png "Windows Sample: Application data folder structure")
 
 ***
 
@@ -178,20 +178,20 @@ The default is false. It is optional field.
 ## Android Sample: Database Descriptor
 
 ***
-![Android Sample: Database Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/siminov_web_sample_application_database_descriptor_path_example.png "Android Sample: Database Descriptor")
+![Android Sample: Database Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_sample_application_database_descriptor_path_example.png "Android Sample: Database Descriptor")
 ***
 
 ## iOS Sample: Database Descriptor
 
 ***
-![iOS Sample: Database Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/siminov_web_sample_application_database_descriptor_path_example.png "iOS Sample: Database Descriptor")
+![iOS Sample: Database Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/siminov_web_sample_application_database_descriptor_path_example.png "iOS Sample: Database Descriptor")
 ***
 
 
 ## Windows Sample: Database Descriptor
 
 ***
-![Windows Sample: Database Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v1.0/siminov_web_sample_application_database_descriptor_path_example.png "Windows Sample: Database Descriptor")
+![Windows Sample: Database Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v2.0/siminov_web_sample_application_database_descriptor_path_example.png "Windows Sample: Database Descriptor")
 ***
 
 
