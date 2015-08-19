@@ -395,13 +395,13 @@ Data part under request. Is is optional property.
 ## Android Sample: Application Descriptor
 
 ***
-![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/siminov_web_sample_service_descriptor_path_example.png "Android Sample: Application Descriptor")
+![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_sample_service_descriptor_path_example.png "Android Sample: Application Descriptor")
 ***
 
 ## iOS Sample: Application Descriptor
 
 ***
-![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/siminov_web_sample_service_descriptor_path_example.png "iOS Sample: Application Descriptor")
+![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/siminov_web_sample_service_descriptor_path_example.png "iOS Sample: Application Descriptor")
 ***
 
 
@@ -409,5 +409,5 @@ Data part under request. Is is optional property.
 ## Windows Sample: Application Descriptor
 
 ***
-![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v1.0/siminov_web_sample_service_descriptor_path_example.png "Windows Sample: Application Descriptor")
+![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v2.0/siminov_web_sample_service_descriptor_path_example.png "Windows Sample: Application Descriptor")
 ***
