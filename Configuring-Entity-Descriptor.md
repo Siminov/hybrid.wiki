@@ -325,18 +325,18 @@ record does not need to be stored multiple times in the relating table.
 ## Android Sample: Entity Descriptor
 
 ***
-![Android Sample: Entity Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v1.0/siminov_web_sample_database_descriptor_mapping_path_example.png "Android Sample: Entity Descriptor")
+![Android Sample: Entity Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_sample_database_descriptor_mapping_path_example.png "Android Sample: Entity Descriptor")
 ***
 
 ## iOS Sample: Entity Descriptor
 
 ***
-![iOS Sample: Entity Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v1.0/siminov_web_sample_database_descriptor_mapping_path_example.png "iOS Sample: Entity Descriptor")
+![iOS Sample: Entity Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/siminov_web_sample_database_descriptor_mapping_path_example.png "iOS Sample: Entity Descriptor")
 ***
 
 
 ## Windows Sample: Entity Descriptor
 
 ***
-![Windows Sample: Entity Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v1.0/siminov_web_sample_database_descriptor_mapping_path_example.png "Windows Sample: Entity Descriptor")
+![Windows Sample: Entity Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v2.0/siminov_web_sample_database_descriptor_mapping_path_example.png "Windows Sample: Entity Descriptor")
 ***
