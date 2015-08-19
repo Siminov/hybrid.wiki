@@ -134,7 +134,7 @@
 - [Handing notification] (https://github.com/Siminov/android-web/wiki/Handing-notification)
 
 ## 12. Siminov Adapter
-- [Using Adapter] (https://github.com/Siminov/android-web/wiki/Siminov-Adapter)
+- [Using Adapter] (https://github.com/Siminov/android-web/wiki/Using-Adapter)
 
 
 ## 13. Handling Libraries
