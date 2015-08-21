@@ -16,22 +16,6 @@ Siminov Framework works based on a set of defined descriptors which can be broad
 
 - _**Adapter Descriptor - AdapterDescriptor.si.xml**_: Adapter Descriptor is one which describes properties required to map Web To Native and vice-versa. It is optional descriptor.
 
-All these descriptor should be placed in application assets folder.
-
-**Android Sample: Application Structure**
-***
-
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/doc-resources/github-wiki-resources/application_assests_structure.png "Siminov Web Sample Application")
-
-***
-
-**iOS Sample: Application Structure**
-***
-
-![iOS Sample: Application Structure] (https://raw.github.com/Siminov/ios-web/doc-resources/github-wiki-resources/application_assests_structure.png "iOS Sample: Application Structure")
-
-***
-
 
 > Note:
 >
