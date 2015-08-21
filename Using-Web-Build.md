@@ -1,6 +1,6 @@
-* Download Core from [Build](http://siminov.github.io/android-web/build.html)
-* Download Connect from [Build](http://siminov.github.io/android-web/builds.html)
-* Download Web from [Build](http://siminov.github.io/android-web/builds.html)
+* Download Core from [Build](http://siminov.com/build.html)
+* Download Connect from [Build](http://siminov.com/build.html)
+* Download Web from [Build](http://siminov.com/build.html)
 * Extract Web build.
 
 
@@ -8,13 +8,13 @@
 
 ***
 
-![Extract Siminov Build] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_build_extract.png)
+![Extract Siminov Build] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/app_setup_1.png)
 
 ***
 
 ***
 
-![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_build_extracted.png)
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/app_setup__2.png)
 
 ***
 
@@ -22,7 +22,7 @@
 
 ***
 
-![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_sample_application_add_siminov_jars.png)
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/app_setup__3.png)
 
 ***
 
@@ -30,7 +30,7 @@
 
 ***
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-hybrid/docs/github/v2.0/siminov_web_sample_application_add_siminov_js_to_application_assets.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-hybrid/docs/github/v2.0/app_setup_4.png)
 
 ***
 
@@ -38,7 +38,7 @@
 
 ***
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_sample_application_include_siminov_js_to_application_view.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/app_setup_5.png)
 
 ***
 
@@ -54,7 +54,7 @@
 
 ***
 
-![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_sample_application_add_cordova_jar.png)
+![Siminov Web Sample Application] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/app_setup_6.png)
 
 ***
 
@@ -62,7 +62,7 @@
 
 ***
 
-![Web Sample Application] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_sample_application_include_cordova_into_project.png)
+![Web Sample Application] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/app_setup_7.png)
 
 ***
 
@@ -130,5 +130,4 @@
 ![Web Sample Application] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/siminov_web_sample_application_include_cordova_into_project.png)
 
 ***
-
 
