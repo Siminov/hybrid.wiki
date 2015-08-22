@@ -22,11 +22,11 @@
 
 - [Siminov Descriptors] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Descriptors)
 - [Configuring Application Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Application-Descriptor)
-- [Configuring DatabaseDescriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Database-Descriptor)
-- [Configuring Entity Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Entity-Descriptor)
+- [Configuring DatabaseDescriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Database-Descriptor)
+- [Configuring Entity Descriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Entity-Descriptor)
 - [Configuring Library Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Library-Descriptor)
-- [Configuring Service Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Service-Descriptor)
-- [Configuring Sync Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Sync-Descriptor)
+- [Configuring Service Descriptor] (https://github.com/Siminov/android-connect/wiki/Configuring-Service-Descriptor)
+- [Configuring Sync Descriptor] (https://github.com/Siminov/android-connect/wiki/Configuring-Sync-Descriptor)
 - [Configuring Adapter Descriptor] (https://github.com/Siminov/android-hybrid/wiki/Configuring-Adapter-Descriptor)
 
 
@@ -35,7 +35,7 @@
 
 - [Initializing Core] (https://github.com/Siminov/android-core/wiki/Initializing-Core)
 - [Initializing Connect] (https://github.com/Siminov/android-connect/wiki/Initializing-Connect)
-- [Initializing Web] (https://github.com/Siminov/android-hybrid/wiki/Initializing-Hybrid)
+- [Initializing Hybrid] (https://github.com/Siminov/android-hybrid/wiki/Initializing-Hybrid)
 - [Handling Multiple Schema] (https://github.com/Siminov/android-core/wiki/Handling-Multiple-Schema)
 
 
