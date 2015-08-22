@@ -87,22 +87,22 @@
 - [Group Concat] (https://github.com/Siminov/android-hybrid/wiki/Group-Concat)
 
 #### 5.5 Database Transaction API's
-- [Begin Transaction] (https://github.com/Siminov/android-hybrid/wiki/Begin-Transaction)
-- [Commit Transaction] (https://github.com/Siminov/android-hybrid/wiki/Commit-Transaction)
-- [End Transaction] (https://github.com/Siminov/android-hybrid/wiki/End-Transaction)
+- [Begin Transaction] (https://github.com/Siminov/android-core/wiki/Begin-Transaction)
+- [Commit Transaction] (https://github.com/Siminov/android-core/wiki/Commit-Transaction)
+- [End Transaction] (https://github.com/Siminov/android-core/wiki/End-Transaction)
 
 #### 5.6 Handling Database Relationship's
-- [One to One] (https://github.com/Siminov/android-hybrid/wiki/One-to-One)
-- [One to Many] (https://github.com/Siminov/android-hybrid/wiki/One-to-Many)
-- [Many to One] (https://github.com/Siminov/android-hybrid/wiki/Many-to-One)
-- [Many to Many] (https://github.com/Siminov/android-hybrid/wiki/Many-to-Many)
+- [One to One] (https://github.com/Siminov/android-core/wiki/One-to-One)
+- [One to Many] (https://github.com/Siminov/android-core/wiki/One-to-Many)
+- [Many to One] (https://github.com/Siminov/android-core/wiki/Many-to-One)
+- [Many to Many] (https://github.com/Siminov/android-core/wiki/Many-to-Many)
 
 
 #### 5.7 Making Transaction Thread Safe
-- [How It Works] (https://github.com/Siminov/android-hybrid/wiki/Making-Transaction-Thread-Safe)
+- [How It Works] (https://github.com/Siminov/android-core/wiki/Making-Transaction-Thread-Safe)
 
 ## 6. Database Upgrade
-- [Database Version Handling] (https://github.com/Siminov/android-hybrid/wiki/Database-Upgrade)
+- [Database Version Handling] (https://github.com/Siminov/android-core/wiki/Database-Upgrade)
 
 ## 7. Database Encryption
 
