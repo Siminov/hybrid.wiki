@@ -128,3 +128,36 @@
     }
 
 ```
+
+
+
+#### JavaScript API: Save Or Update
+
+```javascript
+
+    this.saveOrUpdate = function() {};
+
+```
+
+> **Note**
+>
+> - If tuple is not present in table then it will insert it into table else it will update the tuple.
+
+###### JavaScript Sample: Save Or Update
+
+```javascript
+
+    var beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription("beer_description");
+    beer.setHistory("beer_history");
+    beer.setLink("beer_link");
+    beer.setAlcholContent("beer_alchol_content");
+  
+    try {
+        beer.saveOrUpdate();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
