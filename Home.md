@@ -144,10 +144,10 @@
 - [Configure Application With Library] (https://github.com/Siminov/android-core/wiki/Configure-Application-With-Library)
 
 ## 14. Exceptions
-- [Siminov Exception] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Exception)
-- [Deployment Exception] (https://github.com/Siminov/android-hybrid/wiki/Deployment-Exception)
-- [Database Exception] (https://github.com/Siminov/android-hybrid/wiki/Database-Exception)
-- [Service Exception] (https://github.com/Siminov/android-hybrid/wiki/Service-Exception)
-- [Sync Exception] (https://github.com/Siminov/android-hybrid/wiki/Sync-Exception)
-- [Connection Exception] (https://github.com/Siminov/android-hybrid/wiki/Connection-Exception)
-- [Notification Exception] (https://github.com/Siminov/android-hybrid/wiki/Notification-Exception)
+- [Siminov Exception] (https://github.com/Siminov/android-core/wiki/Siminov-Exception)
+- [Deployment Exception] (https://github.com/Siminov/android-core/wiki/Deployment-Exception)
+- [Database Exception] (https://github.com/Siminov/android-core/wiki/Database-Exception)
+- [Service Exception] (https://github.com/Siminov/android-connect/wiki/Service-Exception)
+- [Sync Exception] (https://github.com/Siminov/android-connect/wiki/Sync-Exception)
+- [Connection Exception] (https://github.com/Siminov/android-connect/wiki/Connection-Exception)
+- [Notification Exception] (https://github.com/Siminov/android-connect/wiki/Notification-Exception)
