@@ -65,6 +65,8 @@ Application Descriptor is the one who connects application to Siminov framework.
         </notification-descriptor>
     
 	
+        <!-- Adapter Descriptors Used By Hybrid Application (zero-to-many) -->
+            <!-- Optional Field's -->
         <adapter-descriptors>
         
                 <!-- Adapter Paths -->
