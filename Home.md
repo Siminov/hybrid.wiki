@@ -53,17 +53,17 @@
 - [Native Model - SQLite] (https://github.com/Siminov/android-hybrid/wiki/Data-Types)
 
 #### 5.2 Basic Database APS's
-- [Create Database] (https://github.com/Siminov/android-hybrid/wiki/Create-Database)
-- [Drop Database] (https://github.com/Siminov/android-hybrid/wiki/Drop-Database)
-- [Create Table] (https://github.com/Siminov/android-hybrid/wiki/Create-Table)
-- [Drop Table] (https://github.com/Siminov/android-hybrid/wiki/Drop-Table)
-- [Create Index] (https://github.com/Siminov/android-hybrid/wiki/Create-Index)
-- [Drop Index] (https://github.com/Siminov/android-hybrid/wiki/Drop-Index)
-- [Select] (https://github.com/Siminov/android-hybrid/wiki/Select)
-- [Save] (https://github.com/Siminov/android-hybrid/wiki/Save)
-- [Update] (https://github.com/Siminov/android-hybrid/wiki/Update)
-- [Save Or Update] (https://github.com/Siminov/android-hybrid/wiki/Save-Or-Update)
-- [Delete] (https://github.com/Siminov/android-hybrid/wiki/Delete)
+- [Create Database] (https://github.com/Siminov/android-core/wiki/Create-Database)
+- [Drop Database] (https://github.com/Siminov/android-core/wiki/Drop-Database)
+- [Create Table] (https://github.com/Siminov/android-core/wiki/Create-Table)
+- [Drop Table] (https://github.com/Siminov/android-core/wiki/Drop-Table)
+- [Create Index] (https://github.com/Siminov/android-core/wiki/Create-Index)
+- [Drop Index] (https://github.com/Siminov/android-core/wiki/Drop-Index)
+- [Select] (https://github.com/Siminov/android-core/wiki/Select)
+- [Save] (https://github.com/Siminov/android-core/wiki/Save)
+- [Update] (https://github.com/Siminov/android-core/wiki/Update)
+- [Save Or Update] (https://github.com/Siminov/android-core/wiki/Save-Or-Update)
+- [Delete] (https://github.com/Siminov/android-core/wiki/Delete)
 
 #### 5.3 Database Utils API's
 - [Get Database Descriptor] (https://github.com/Siminov/android-core/wiki/Get-Database-Descriptor)
