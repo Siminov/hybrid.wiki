@@ -41,10 +41,10 @@
 
 ## 4. Event Notifiers
 
-- [Siminov Events] (https://github.com/Siminov/android-hybrid/wiki/Siminov-Events)
-- [Database Events] (https://github.com/Siminov/android-hybrid/wiki/Database-Events)
-- [Sync Events] (https://github.com/Siminov/android-hybrid/wiki/Sync-Events)
-- [Notification Events] (https://github.com/Siminov/android-hybrid/wiki/Notification-Events)
+- [Siminov Events] (https://github.com/Siminov/android-core/wiki/Siminov-Event)
+- [Database Events] (https://github.com/Siminov/android-core/wiki/Database-Event)
+- [Sync Events] (https://github.com/Siminov/android-connect/wiki/Sync-Event)
+- [Notification Events] (https://github.com/Siminov/android-connect/wiki/Notification-Event)
 
 
 ## 5. Database API's
