@@ -110,9 +110,9 @@
 
 ## 8. Database Layer
 
-- [Database Interface] (https://github.com/Siminov/android-hybrid/wiki/Database-Interface)
-- [Data Type Handler Interface] (https://github.com/Siminov/android-hybrid/wiki/Data-Type-Handler-Interface)
-- [Query Builder Interface] (https://github.com/Siminov/android-hybrid/wiki/Query-Builder-Interface)
+- [Database Interface] (https://github.com/Siminov/android-core/wiki/Database-Interface)
+- [Data Type Handler Interface] (https://github.com/Siminov/android-core/wiki/Data-Type-Handler-Interface)
+- [Query Builder Interface] (https://github.com/Siminov/android-core/wiki/Query-Builder-Interface)
 
 ## 9. Service
 
