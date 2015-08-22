@@ -131,7 +131,7 @@
 
 ## 11. Notification
 
-- [Handing notification] (https://github.com/Siminov/android-hybrid/wiki/Handing-notification)
+- [Handing notification] (https://github.com/Siminov/android-connect/wiki/Handing-notification)
 
 ## 12. Siminov Adapter
 - [Using Adapter] (https://github.com/Siminov/android-hybrid/wiki/Using-Adapter)
