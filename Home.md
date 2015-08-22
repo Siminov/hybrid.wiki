@@ -35,7 +35,7 @@
 
 - [Initializing Core] (https://github.com/Siminov/android-core/wiki/Initializing-Core)
 - [Initializing Connect] (https://github.com/Siminov/android-connect/wiki/Initializing-Connect)
-- [Initializing Web] (https://github.com/Siminov/android-hybrid/wiki/Initializing-Web)
+- [Initializing Web] (https://github.com/Siminov/android-hybrid/wiki/Initializing-Hybrid)
 - [Handling Multiple Schema] (https://github.com/Siminov/android-core/wiki/Handling-Multiple-Schema)
 
 
