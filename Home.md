@@ -106,7 +106,7 @@
 
 ## 7. Database Encryption
 
-- [SQLCipher] (https://github.com/Siminov/android-web/wiki/SQLCipher)
+- [SQLCipher] (https://github.com/Siminov/android-core/wiki/SQLCipher)
 
 ## 8. Database Layer
 
