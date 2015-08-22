@@ -157,13 +157,13 @@ Library Descriptor is the one who defines the properties of library.
 ## Android Sample: Library Descriptor
 
 ***
-![Android Sample: Library Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/siminov_web_library_sample_path_example.png "Android Sample: Library Descriptor")
+![Android Sample: Library Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/library_descriptor_path.png "Android Sample: Library Descriptor")
 ***
 
 ## iOS Sample: Library Descriptor
 
 ***
-![iOS Sample: Library Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/siminov_web_library_sample_path_example.png "iOS Sample: Library Descriptor")
+![iOS Sample: Library Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/library_descriptor_path.png "iOS Sample: Library Descriptor")
 ***
 
 
@@ -171,5 +171,5 @@ Library Descriptor is the one who defines the properties of library.
 ## Windows Sample: Library Descriptor
 
 ***
-![Windows Sample: Library Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v2.0/siminov_web_library_sample_path_example.png "Windows Sample: Library Descriptor")
+![Windows Sample: Library Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v2.0/library_descriptor_path.png "Windows Sample: Library Descriptor")
 ***
