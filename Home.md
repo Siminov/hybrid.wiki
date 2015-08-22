@@ -50,7 +50,7 @@
 ## 5. Database API's
 
 #### 5.1 Data Types
-- [Native Model - SQLite] (https://github.com/Siminov/android-hybrid/wiki/Data-Types)
+- [Model - SQLite] (https://github.com/Siminov/android-core/wiki/Model-to-SQLite-Data-Types)
 
 #### 5.2 Basic Database APS's
 - [Create Database] (https://github.com/Siminov/android-core/wiki/Create-Database)
