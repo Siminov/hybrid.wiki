@@ -116,14 +116,14 @@
 
 ## 9. Service
 
-- [Creating a service] (https://github.com/Siminov/android-hybrid/wiki/Creating-a-service)
-- [Creating a service descriptor] (https://github.com/Siminov/android-hybrid/wiki/Creating-a-service-descriptor)
-- [Starting a service] (https://github.com/Siminov/android-hybrid/wiki/Starting-a-service)
-- [Shutting down a service] (https://github.com/Siminov/android-hybrid/wiki/Shutting-down-a-service)
-- [Types of service execution] (https://github.com/Siminov/android-hybrid/wiki/Types-of-service-execution)
-- [Managing the service lifecycle] (https://github.com/Siminov/android-hybrid/wiki/Managing-the-service-lifecycle)
-- [Creating a service request] (https://github.com/Siminov/android-hybrid/wiki/Creating-a-service-request)
-- [Referring resources] (https://github.com/Siminov/android-hybrid/wiki/Referring-resources)
+- [Creating a service] (https://github.com/Siminov/android-connect/wiki/Creating-a-service)
+- [Creating a service descriptor] (https://github.com/Siminov/android-connect/wiki/Creating-a-service-descriptor)
+- [Starting a service] (https://github.com/Siminov/android-connect/wiki/Starting-a-service)
+- [Shutting down a service] (https://github.com/Siminov/android-connect/wiki/Shutting-down-a-service)
+- [Types of service execution] (https://github.com/Siminov/android-connect/wiki/Types-of-service-execution)
+- [Managing the service lifecycle] (https://github.com/Siminov/android-connect/wiki/Managing-the-service-lifecycle)
+- [Creating a service request] (https://github.com/Siminov/android-connect/wiki/Creating-a-service-request)
+- [Referring resources] (https://github.com/Siminov/android-connect/wiki/Referring-resources)
 
 ## 10. Sync
 
