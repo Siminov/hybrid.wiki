@@ -78,13 +78,13 @@
 - [Get Foreign Keys] (https://github.com/Siminov/android-hybrid/wiki/Get-Foreign-Keys)
 
 #### 5.4 Database Aggregation API's
-- [Count] (https://github.com/Siminov/android-hybrid/wiki/Count)
-- [Average] (https://github.com/Siminov/android-hybrid/wiki/Average)
-- [Sum] (https://github.com/Siminov/android-hybrid/wiki/Sum)
-- [Total] (https://github.com/Siminov/android-hybrid/wiki/Total)
-- [Minimum] (https://github.com/Siminov/android-hybrid/wiki/Minimum)
-- [Maximum] (https://github.com/Siminov/android-hybrid/wiki/Maximum)
-- [Group Concat] (https://github.com/Siminov/android-hybrid/wiki/Group-Concat)
+- [Count] (https://github.com/Siminov/android-core/wiki/Count)
+- [Average] (https://github.com/Siminov/android-core/wiki/Average)
+- [Sum] (https://github.com/Siminov/android-core/wiki/Sum)
+- [Total] (https://github.com/Siminov/android-core/wiki/Total)
+- [Minimum] (https://github.com/Siminov/android-core/wiki/Minimum)
+- [Maximum] (https://github.com/Siminov/android-core/wiki/Maximum)
+- [Group Concat] (https://github.com/Siminov/android-core/wiki/Group-Concat)
 
 #### 5.5 Database Transaction API's
 - [Begin Transaction] (https://github.com/Siminov/android-core/wiki/Begin-Transaction)
