@@ -1,4 +1,4 @@
-Web application is a combination of Native and Web. Siminov Web Framework is build over Siminov Core, therefore it provides both Web ORM as well as Native ORM features.
+Hybrid application is a combination of Native and Multiple technologies. Siminov Hybrid Framework is build over Siminov Core, therefore it provides both Hybrid ORM as well as Native ORM features.
 
 > **Note**
 >
@@ -75,6 +75,6 @@ Initializing Siminov Core Framework is a two way of initialization through Nativ
 
 > **Note**
 >
-> - If you use Siminov Web Framework it is mandatory to register for Events.
+> - If you use Siminov Hybrid Framework it is mandatory to register for Events.
 >
 > - If you use only Siminov Core it is not mandatory to register for Events.
