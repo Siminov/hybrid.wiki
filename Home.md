@@ -127,7 +127,7 @@
 
 ## 10. Sync
 
-- [Creating a sync request] (https://github.com/Siminov/android-hybrid/wiki/Creating-a-sync-request)
+- [Creating a sync request] (https://github.com/Siminov/android-connect/wiki/Creating-a-sync-request)
 
 ## 11. Notification
 
