@@ -10,12 +10,12 @@
 
 > - [Preface] (https://github.com/Siminov/android-hybrid/wiki/Preface)
 > - [About] (https://github.com/Siminov/android-hybrid/wiki/About)
-> - [Obtaining] (http://github.com/Siminov/android-hybrid/wiki/Obtaining)
+> - [Obtaining] (https://github.com/Siminov/android-core/wiki/Release-Bundle-Downloads)
 
 ## 1. Project Setup
 
 * [Core] (https://github.com/Siminov/android-core/wiki/Using-Core-Build)
-* [Connect] (http://github.com/Siminov/android-connect/wiki/Using-Connect-Build)
+* [Connect] (https://github.com/Siminov/android-connect/wiki/Using-Connect-Build)
 * [Hybrid] (https://github.com/Siminov/android-hybrid/wiki/Using-Hybrid-Build)
 
 ## 2. Configuring Application
