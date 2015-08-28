@@ -9,7 +9,7 @@ Siminov Core is an object-relational mapping (ORM) library for different platfor
 ### Connect
 Siminov Connect is a lightweight, comprehensive, open source RESTful web API framework for the **Java - Android**, **iOS - Objective C** and **Windows - C\#**. It supports major internet transport, data format, and service descriptor standards like **HTTP and HTTPS, SMTP, XML, JSON, Atom, and WADL**. 
 
-### Web
-Siminov Web is build using Core and Web, together it enables application to map JavaScript/Model object to relational database. Using this application developer can build application which uses the best of both Native and Web technology.
+### Hybrid
+Siminov Hybrid is build using Core, Connect and Hybrid Technologies, together it enables application to map JavaScript/Model object to relational database and Restful Services. Using this application developer can build application which uses the best of both Native and Hybrid technology.
 
-Web not only take care of mapping from JavaScript/Model classes to database tables (and from JavaScript/Model data types to SQL data types), but also provides data query and retrieval facilities.
+Hybrid not only take care of mapping from JavaScript/Model classes to database tables (and from JavaScript/Model data types to SQL data types), but also provides data query and retrieval facilities.
