@@ -284,7 +284,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/app_storage_structure.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_storage_structure.android.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -293,7 +293,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ***
 
-![Application data folder based on name defined] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/app_storage_structure.png "Application data folder based on name defined")
+![Application data folder based on name defined] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_storage_structure.ios.png "Application data folder based on name defined")
 
 ***
 
@@ -301,7 +301,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ***
 
-![Application data folder based on name defined] (https://raw.github.com/Siminov/windows-web/docs/github/v2.0/app_storage_structure.png "Application data folder based on name defined")
+![Application data folder based on name defined] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_storage_structure.windows.png "Application data folder based on name defined")
 
 ***
 
@@ -373,18 +373,18 @@ It contain events associated with notification. such as **On Notification Regist
 ## Android Sample: Application Descriptor
 
 ***
-![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-web/docs/github/v2.0/application_descriptor_path.png "Android Sample: Application Descriptor")
+![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/application_descriptor_path.android.png "Android Sample: Application Descriptor")
 ***
 
 ## iOS Sample: Application Descriptor
 
 ***
-![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-web/docs/github/v2.0/application_descriptor_path.png "iOS Sample: Application Descriptor")
+![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/application_descriptor_path.ios.png "iOS Sample: Application Descriptor")
 ***
 
 ## Windows Sample: Application Descriptor
 
 ***
-![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/windows-web/docs/github/v2.0/application_descriptor_path.png "Windows Sample: Application Descriptor")
+![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/application_descriptor_path.windows.png "Windows Sample: Application Descriptor")
 ***
 
