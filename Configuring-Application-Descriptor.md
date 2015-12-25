@@ -2,7 +2,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ```xml
 
-                   <!-- Design Of ApplicationDescriptor.si.xml -->
+                   <!-- Design Of ApplicationDescriptor.xml -->
     <siminov>
     
         <!-- General Application Description Properties -->
@@ -106,7 +106,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
         <!-- Database Descriptors -->
         <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
@@ -114,7 +114,7 @@ Application Descriptor is the one who connects application to Siminov framework.
         <service-descriptors>
             <service-descriptor>Book-Services/Books.xml</service-descriptor>
             <service-descriptor>Book-Services/Lessions.xml</service-descriptor>
-            <service-descriptor>Book-Services/NotificationService.si.xml</service-descriptor>
+            <service-descriptor>Book-Services/NotificationService.xml</service-descriptor>
         </service-descriptors>
 	
     
@@ -163,7 +163,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
         <!-- Database Descriptors -->
         <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
@@ -171,7 +171,7 @@ Application Descriptor is the one who connects application to Siminov framework.
         <service-descriptors>
             <service-descriptor>Book-Services/Books.xml</service-descriptor>
             <service-descriptor>Book-Services/Lessions.xml</service-descriptor>
-            <service-descriptor>Book-Services/NotificationService.si.xml</service-descriptor>
+            <service-descriptor>Book-Services/NotificationService.xml</service-descriptor>
         </service-descriptors>
 	
     
@@ -218,7 +218,7 @@ Application Descriptor is the one who connects application to Siminov framework.
 
         <!-- Database Descriptors -->
         <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
@@ -226,7 +226,7 @@ Application Descriptor is the one who connects application to Siminov framework.
         <service-descriptors>
             <service-descriptor>Book-Services/Books.xml</service-descriptor>
             <service-descriptor>Book-Services/Lessions.xml</service-descriptor>
-            <service-descriptor>Book-Services/NotificationService.si.xml</service-descriptor>
+            <service-descriptor>Book-Services/NotificationService.xml</service-descriptor>
         </service-descriptors>
 	
     
@@ -348,24 +348,24 @@ It contain events associated with notification. such as **On Notification Regist
 >
 > - **Event Handler:** It can be define in both Native and Web.
 >
-> - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using **Android - Java, iOS - Objective C, Windows - C#**. Specify full class path and name in ApplicationDescriptor.si.xml.
+> - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using **Android - Java, iOS - Objective C, Windows - C#**. Specify full class path and name in ApplicationDescriptor.xml.
 >
-> - **Web Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.si.xml.
+> - **Web Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.xml.
 >
-> - **Both (Native/Web) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
+> - **Both (Native/Web) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full class path and name in ApplicationDescriptor.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
 
 ###### 8. Paths of library descriptor needed by the application 
 
 > **Note**
 >
-> - Provide full package name under which LibraryDescriptor.si.xml file is placed.
+> - Provide full package name under which LibraryDescriptor.xml file is placed.
 >
-> - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
+> - Siminov framework will automatically read LibraryDescriptor.xml file defined under package name provided.
 
 
 > **Note**
 >
-> - Application descriptor name should always be same as ApplicationDescriptor.si.xml only.
+> - Application descriptor name should always be same as ApplicationDescriptor.xml only.
 >
 > - It should always be in root folder of application assets.
 
