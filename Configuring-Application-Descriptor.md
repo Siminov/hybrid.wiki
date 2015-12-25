@@ -112,16 +112,16 @@ Application Descriptor is the one who connects application to Siminov framework.
 	
         <!-- Service Descriptors -->
         <service-descriptors>
-            <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
-            <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
-            <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+            <service-descriptor>Book-Services/Books.xml</service-descriptor>
+            <service-descriptor>Book-Services/Lessions.xml</service-descriptor>
+            <service-descriptor>Book-Services/NotificationService.si.xml</service-descriptor>
         </service-descriptors>
 	
     
         <!-- Sync Descriptors -->
         <syn-descriptors>
-            <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
-            <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+            <sync-descriptor>Book-Sync/Books.xml</sync-descriptor>
+            <sync-descriptor>Book-Sync/Lessions.xml</sync-descriptor>
         </syn-descriptors>
 	
 	
@@ -169,16 +169,16 @@ Application Descriptor is the one who connects application to Siminov framework.
 	
         <!-- Service Descriptors -->
         <service-descriptors>
-            <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
-            <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
-            <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+            <service-descriptor>Book-Services/Books.xml</service-descriptor>
+            <service-descriptor>Book-Services/Lessions.xml</service-descriptor>
+            <service-descriptor>Book-Services/NotificationService.si.xml</service-descriptor>
         </service-descriptors>
 	
     
         <!-- Sync Descriptors -->
         <syn-descriptors>
-            <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
-            <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+            <sync-descriptor>Book-Sync/Books.xml</sync-descriptor>
+            <sync-descriptor>Book-Sync/Lessions.xml</sync-descriptor>
         </syn-descriptors>
 	
 	
@@ -224,16 +224,16 @@ Application Descriptor is the one who connects application to Siminov framework.
 	
         <!-- Service Descriptors -->
         <service-descriptors>
-            <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
-            <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
-            <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+            <service-descriptor>Book-Services/Books.xml</service-descriptor>
+            <service-descriptor>Book-Services/Lessions.xml</service-descriptor>
+            <service-descriptor>Book-Services/NotificationService.si.xml</service-descriptor>
         </service-descriptors>
 	
     
         <!-- Sync Descriptors -->
         <syn-descriptors>
-            <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
-            <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+            <sync-descriptor>Book-Sync/Books.xml</sync-descriptor>
+            <sync-descriptor>Book-Sync/Lessions.xml</sync-descriptor>
         </syn-descriptors>
 	
 	
