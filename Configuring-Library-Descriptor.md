@@ -2,7 +2,7 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-                    <!-- Design Of LibraryDescriptor.si.xml -->
+                    <!-- Design Of LibraryDescriptor.xml -->
 
     <library-descriptor>
 
@@ -60,7 +60,7 @@ Library Descriptor is the one who defines the properties of library.
         <property name="description">Siminov Web Phonegap Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -78,7 +78,7 @@ Library Descriptor is the one who defines the properties of library.
         <property name="description">Siminov Web Phonegap Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -96,7 +96,7 @@ Library Descriptor is the one who defines the properties of library.
         <property name="description">Siminov Web Phonegap Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -150,9 +150,9 @@ Library Descriptor is the one who defines the properties of library.
 
 > **Note**
 >
-> - Library descriptor file name should be same as LibraryDescriptor.si.xml.
+> - Library descriptor file name should be same as LibraryDescriptor.xml.
 >
-> - It should always be in root package specified in DatabaseDescriptor.si.xml file.
+> - It should always be in root package specified in DatabaseDescriptor.xml file.
 
 ## Android Sample: Library Descriptor
 
