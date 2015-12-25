@@ -2,21 +2,21 @@
 
 Siminov Framework works based on a set of defined descriptors which can be broadly classified as
 
-- _**Application Descriptor - ApplicationDescriptor.si.xml**_: Application Descriptor is the one who connects application to Siminov Framework. It provide basic information about application, which defines the behavior of application.
+- _**Application Descriptor - ApplicationDescriptor.xml**_: Application Descriptor is the one who connects application to Siminov Framework. It provide basic information about application, which defines the behavior of application.
 
-- _**Database Descriptor - DatabaseDescriptor.si.xml**_: Database Descriptor is the one who defines the schema of database.
+- _**Database Descriptor - DatabaseDescriptor.xml**_: Database Descriptor is the one who defines the schema of database.
 
-- _**Library Descriptor - LibraryDescriptor.si.xml**_: Library Descriptor is the one who defines the properties of library.
+- _**Library Descriptor - LibraryDescriptor.xml**_: Library Descriptor is the one who defines the properties of library.
 
-- _**Entity Descriptor - EntityDescriptor.si.xml**_: Entity Descriptor is one which does ORM, it maps class to database table.
+- _**Entity Descriptor - EntityDescriptor.xml**_: Entity Descriptor is one which does ORM, it maps class to database table.
 
-- _**Service Descriptor - ServiceDescriptor.si.xml**_: Service Descrptor is one which define the structure of your RESTful Web Service API.
+- _**Service Descriptor - ServiceDescriptor.xml**_: Service Descrptor is one which define the structure of your RESTful Web Service API.
 
-- _**Sync Descriptor - SyncDescriptor.si.xml**_: Sync Descriptor is the one which define synchronization of data through service.
+- _**Sync Descriptor - SyncDescriptor.xml**_: Sync Descriptor is the one which define synchronization of data through service.
 
-- _**Adapter Descriptor - AdapterDescriptor.si.xml**_: Adapter Descriptor is one which describes properties required to map Web To Native and vice-versa. It is optional descriptor.
+- _**Adapter Descriptor - AdapterDescriptor.xml**_: Adapter Descriptor is one which describes properties required to map Web To Native and vice-versa. It is optional descriptor.
 
 
 > Note:
 >
-> - All descriptor file name should end with **si.xml**
+> - All descriptor file name should end with **.xml**
