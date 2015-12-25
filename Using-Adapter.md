@@ -154,6 +154,6 @@ Return defines about data returned from handler.
 
 > **Note**
 >
-> - If you define Adapter in AdapterDescriptor.si.xml file then define it in adapters TAG.
+> - If you define Adapter in AdapterDescriptor.xml file then define it in adapters TAG.
 >
-> - If you Adapter in seprate xml file then specify Adapter file path in AdapterDescriptor.si.xml file.
+> - If you Adapter in seprate xml file then specify Adapter file path in AdapterDescriptor.xml file.
