@@ -17,19 +17,19 @@ Use Siminov and report any bugs or issues you find. Try your hand at fixing some
 
 #### Core
 
-* [Android Github](https://github.com/Siminov/android-core), [iOS Github](https://github.com/Siminov/ios-core), [Windows Github](https://github.com/Siminov/windows-core)
-* [Android Wiki](https://github.com/Siminov/android-core/wiki), [iOS Wiki](https://github.com/Siminov/ios-core), [Windows Wiki](https://github.com/Siminov/windows-core)
-* [Android Issue Tracker](https://github.com/Siminov/android-core/issues), [iOS Issue Tracker](https://github.com/Siminov/ios-core/issues), [Windows Issue Tracker](https://github.com/Siminov/windows-core/issues)
+* [Android Github](https://github.com/Siminov/core), [iOS Github](https://github.com/Siminov/core), [Windows Github](https://github.com/Siminov/core)
+* [Android Wiki](https://github.com/Siminov/core/wiki), [iOS Wiki](https://github.com/Siminov/core), [Windows Wiki](https://github.com/Siminov/core)
+* [Android Issue Tracker](https://github.com/Siminov/core/issues), [iOS Issue Tracker](https://github.com/Siminov/core/issues), [Windows Issue Tracker](https://github.com/Siminov/core/issues)
 
 
 #### Connect
-* [Android Github](https://github.com/Siminov/android-connect), [iOS Github](https://github.com/Siminov/ios-connect), [Windows Github](https://github.com/Siminov/windows-connect)
-* [Android Wiki](https://github.com/Siminov/android-connect/wiki), [iOS Wiki](https://github.com/Siminov/ios-connect/wiki), [Windows Wiki](https://github.com/Siminov/windows-connect/wiki)
-* [Android Issue Tracker] (https://github.com/Siminov/android-connect/issues), [iOS Issue Tracker] (https://github.com/Siminov/ios-connect/issues), [Windows Issue Tracker] (https://github.com/Siminov/windows-connect/issues)
+* [Android Github](https://github.com/Siminov/connect), [iOS Github](https://github.com/Siminov/connect), [Windows Github](https://github.com/Siminov/connect)
+* [Android Wiki](https://github.com/Siminov/connect/wiki), [iOS Wiki](https://github.com/Siminov/connect/wiki), [Windows Wiki](https://github.com/Siminov/connect/wiki)
+* [Android Issue Tracker] (https://github.com/Siminov/connect/issues), [iOS Issue Tracker] (https://github.com/Siminov/connect/issues), [Windows Issue Tracker] (https://github.com/Siminov/connect/issues)
 
 
 #### Web
-* [Android Github] (https://github.com/Siminov/android-web), [iOS Github] (https://github.com/Siminov/ios-web), [Windows Github] (https://github.com/Siminov/windows-web)
-* [Android Wiki] (https://github.com/Siminov/android-web/wiki), [iOS Wiki] (https://github.com/Siminov/ios-web/wiki), [Windows Wiki] (https://github.com/Siminov/windows-web/wiki)
-* [Android Issue Tracker] (https://github.com/Siminov/android-web/issues), [iOS Issue Tracker] (https://github.com/Siminov/ios-web/issues), [Windows Issue Tracker] (https://github.com/Siminov/windows-web/issues)
+* [Android Github] (https://github.com/Siminov/hybrid), [iOS Github] (https://github.com/Siminov/hybrid), [Windows Github] (https://github.com/Siminov/hybrid)
+* [Android Wiki] (https://github.com/Siminov/hybrid/wiki), [iOS Wiki] (https://github.com/Siminov/hybrid/wiki), [Windows Wiki] (https://github.com/Siminov/hybrid/wiki)
+* [Android Issue Tracker] (https://github.com/Siminov/hybrid/issues), [iOS Issue Tracker] (https://github.com/Siminov/hybrid/issues), [Windows Issue Tracker] (https://github.com/Siminov/hybrid/issues)
 
