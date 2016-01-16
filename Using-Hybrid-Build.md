@@ -14,7 +14,7 @@
 
 ***
 
-![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_setup__2.android.png)
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_setup_2.android.png)
 
 ***
 
@@ -22,7 +22,7 @@
 
 ***
 
-![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_setup__3.android.png)
+![After Extracting Siminov Web Build] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_setup_3.android.png)
 
 ***
 
