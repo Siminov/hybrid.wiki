@@ -1,4 +1,4 @@
-Adapter allows Web and Native to work together that is normally not possible because of incompatible Technologies. Adapter basically maps JavaScript to Native and vice-versa. Adapter Descriptor is one which describes properties required to map Web to Native and vice-versa. It is optional descriptor.
+Adapter allows Hybrid and Native to work together that is normally not possible because of incompatible Technologies. Adapter basically maps JavaScript to Native and vice-versa. Adapter Descriptor is one which describes properties required to map Hybrid to Native and vice-versa. It is optional descriptor.
 
 ```xml
 
@@ -14,7 +14,7 @@ Adapter allows Web and Native to work together that is normally not possible bec
        <property name="description">adapter_description</property>
     
             <!-- Mandatory Field -->
-       <property name="type">WEB-TO-NATIVE|NATIVE-TO-WEB</property>
+       <property name="type">HYBRID-TO-NATIVE|NATIVE-TO-HYBRID</property>
     
             <!-- Optional Field -->
        <property name="map_to">name_of_adapter_class</property>
@@ -84,9 +84,9 @@ Adapter allows Web and Native to work together that is normally not possible bec
     <adapter-descriptor>
     
         <property name="name">SIMINOV</property>
-        <property name="description">Siminov Web Handler</property>
-        <property name="type">WEB-TO-NATIVE</property>
-        <property name="map_to">siminov.web.adapter.handlers.SiminovHandler</property>
+        <property name="description">Siminov Hybrid Handler</property>
+        <property name="type">HYBRID-TO-NATIVE</property>
+        <property name="map_to">siminov.hybrid.adapter.handlers.SiminovHandler</property>
     		
        <handlers>
            <handler>
@@ -115,8 +115,8 @@ Adapter allows Web and Native to work together that is normally not possible bec
     <adapter-descriptor>
     
         <property name="name">SIMINOV</property>
-        <property name="description">Siminov Web Handler</property>
-        <property name="type">WEB-TO-NATIVE</property>
+        <property name="description">Siminov Hybrid Handler</property>
+        <property name="type">HYBRID-TO-NATIVE</property>
         <property name="map_to">SICSiminovHandler</property>
     		
        <handlers>
@@ -147,9 +147,9 @@ Adapter allows Web and Native to work together that is normally not possible bec
     <adapter-descriptor>
     
         <property name="name">SIMINOV</property>
-        <property name="description">Siminov Web Handler</property>
-        <property name="type">WEB-TO-NATIVE</property>
-        <property name="map_to">Siminov.Web.Adapter.Handlers.SiminovHandler</property>
+        <property name="description">Siminov Hybrid Handler</property>
+        <property name="type">HYBRID-TO-NATIVE</property>
+        <property name="map_to">Siminov.Hybrid.Adapter.Handlers.SiminovHandler</property>
     		
        <handlers>
            <handler>
@@ -179,19 +179,20 @@ Adapter allows Web and Native to work together that is normally not possible bec
 - _**description**_*: Description about Adapter. It is optional field.
 - _**type**_*: Type Of Adapter. It is mandatory field.
 
-      - _**WEB-TO-NATIVE**_: It says this adapter maps JavaScript functions to Native functions.
-      - _**NATIVE-TO-WEB**_: It says this adapter maps Native functions to JavaScript functions.
+      - _**HYBRID-TO-NATIVE**_: It says this adapter maps JavaScript functions to Native functions.
+      - _**NATIVE-TO-HYBRID**_: It says this adapter maps Native functions to JavaScript functions.
 
-- **map_to***:  Name of Class (Web/Native) mapped to this adapter. It is not mandatory field.
+- **map_to***:  Name of Class (Hybrid/Native) mapped to this adapter. It is not mandatory field.
 - _**cache**_*:  TRUE/FALSE: It says that adapter mapped to Class needs to be cached or not. It is optional field. Default is false.
      
 
 ###### 2. Handler Tag
-Handler is one which handle request from WEB-TO-NATIVE or NATIVE-TO-WEB.
+Handler is one which handle request from HYBRID-TO-NATIVE or NATIVE-TO-HYBRID.
 
 - _**name**_*:  Name of Handler. It is mandatory field.
 - _**description**_*:  Description about Handler. It is optional field.
-- **map_to***:  Name of Handler function which handles request from WEB-TO-NATIVE or NATIVE-TO-WEB.
+- **map_to***:  Name of Handler function which handles request from HYBRID-TO-NATIVE or NATIVE-TO-HYBRID
+.
 
 ###### 3. Parameter
 Parameters are basically arguments passed to handler.
