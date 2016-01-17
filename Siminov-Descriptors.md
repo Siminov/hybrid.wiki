@@ -14,7 +14,7 @@ Siminov Framework works based on a set of defined descriptors which can be broad
 
 - _**Sync Descriptor - SyncDescriptor.xml**_: Sync Descriptor is the one which define synchronization of data through service.
 
-- _**Adapter Descriptor - AdapterDescriptor.xml**_: Adapter Descriptor is one which describes properties required to map Web To Native and vice-versa. It is optional descriptor.
+- _**Adapter Descriptor - AdapterDescriptor.xml**_: Adapter Descriptor is one which describes properties required to map Hybrid To Native and vice-versa. It is optional descriptor.
 
 
 > Note:
