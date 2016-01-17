@@ -206,61 +206,6 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ```
 
-```xml
-                <!-- Windows Sample: Application Descriptor -->
-
-    <siminov>
-
-        <property name="name">SIMINOV HYBRID PHONEGAP SAMPLE</property>	
-        <property name="description">Siminov Hybrid Phonegap Sample Application</property>
-        <property name="version">0.9</property>
-
-
-        <!-- Database Descriptors -->
-        <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
-        </database-descriptors>
-
-	
-        <!-- Service Descriptors -->
-        <service-descriptors>
-            <service-descriptor>Book-Services/Books.xml</service-descriptor>
-            <service-descriptor>Book-Services/Lessions.xml</service-descriptor>
-            <service-descriptor>Book-Services/NotificationService.xml</service-descriptor>
-        </service-descriptors>
-	
-    
-        <!-- Sync Descriptors -->
-        <syn-descriptors>
-            <sync-descriptor>Book-Sync/Books.xml</sync-descriptor>
-            <sync-descriptor>Book-Sync/Lessions.xml</sync-descriptor>
-        </syn-descriptors>
-	
-	
-        <!-- Notification Descriptor -->
-        <notification-descriptor>
-            <property name="sender_id">853402201726</property>
-        </notification-descriptor>
-	
-
-        <!-- Event Handlers -->
-        <event-handlers>
-            <event-handler>Siminov.Hybrid.Phonegap.Sample.Events.SiminovEventHandler</event-handler>
-            <event-handler>Siminov.Hybrid.Phonegap.Sample.Events.DatabaseEventHandler</event-handler>
-            <event-handler>Siminov.Hybrid.Phonegap.Sample.Events.NotificationEventHandler</event-handler>
-            <event-handler>Siminov.Hybrid.Phonegap.Sample.Events.SyncEventHandler</event-handler>
-        </event-handlers>
-
- 	
-        <!-- Library Descriptors -->
-        <library-descriptors>
-            <library-descriptor>Siminov.Hybrid.Phonegap.Library.Sample.Resources</library-descriptor>
-        </library-descriptors> 
- 			
-    </siminov>
-
-```
-
 > **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
 >
 > - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties | JavaScript:getProperties]**: It will return all properties associated with Application Descriptor.
