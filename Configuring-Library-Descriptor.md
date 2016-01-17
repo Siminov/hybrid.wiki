@@ -56,11 +56,11 @@ Library Descriptor is the one who defines the properties of library.
 
     <library-descriptor>
 
-        <property name="name">SIMINOV-WEB-PHONEGAP-LIBRARY-SAMPLE</property>
-        <property name="description">Siminov Web Phonegap Library Sample</property>
+        <property name="name">SIMINOV-HYBRID-PHONEGAP-LIBRARY-SAMPLE</property>
+        <property name="description">Siminov Hybrid Phonegap Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-HYBRID-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -74,11 +74,11 @@ Library Descriptor is the one who defines the properties of library.
 
     <library-descriptor>
 
-        <property name="name">SIMINOV-WEB-PHONEGAP-LIBRARY-SAMPLE</property>
-        <property name="description">Siminov Web Phonegap Library Sample</property>
+        <property name="name">SIMINOV-HYBRID-PHONEGAP-LIBRARY-SAMPLE</property>
+        <property name="description">Siminov Hybrid Phonegap Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-HYBRID-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -92,11 +92,11 @@ Library Descriptor is the one who defines the properties of library.
 
     <library-descriptor>
 
-        <property name="name">SIMINOV-WEB-PHONEGAP-LIBRARY-SAMPLE</property>
-        <property name="description">Siminov Web Phonegap Library Sample</property>
+        <property name="name">SIMINOV-HYBRID-PHONEGAP-LIBRARY-SAMPLE</property>
+        <property name="description">Siminov Hybrid Phonegap Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-WEB-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-HYBRID-PHONEGAP-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -144,7 +144,7 @@ Library Descriptor is the one who defines the properties of library.
 
 > **Note**
 >
-> - Provide full web adapter file path.
+> - Provide full hybrid adapter file path.
 
 ###### Important points about library descriptor
 
