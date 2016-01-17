@@ -297,15 +297,6 @@ Application Descriptor is the one who connects application to Siminov framework.
 
 ***
 
-**Windows Sample: Application data folder based on name defined**
-
-***
-
-![Application data folder based on name defined] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_storage_structure.windows.png "Application data folder based on name defined")
-
-***
-
-
 - _**descriptor**_: Description of application. It is optional field. 
 
 - _**version**_: Version of application. It is mandatory field. Default is 0.0.
@@ -381,10 +372,3 @@ It contain events associated with notification. such as **On Notification Regist
 ***
 ![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/application_descriptor_path.ios.png "iOS Sample: Application Descriptor")
 ***
-
-## Windows Sample: Application Descriptor
-
-***
-![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/application_descriptor_path.windows.png "Windows Sample: Application Descriptor")
-***
-
