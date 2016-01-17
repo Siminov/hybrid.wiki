@@ -2,12 +2,12 @@ Hybrid application is a combination of Native and Multiple technologies. Siminov
 
 > **Note**
 >
-> If you are using Siminov Web Framework then you don't have to explicitly initialize Siminov Core because Web will take care of that.
+> If you are using Siminov Hybrid Framework then you don't have to explicitly initialize Siminov Core because Hybrid will take care of that.
 
 
-Initializing Siminov Core Framework is a two way of initialization through Native and Web.
+Initializing Siminov Core Framework is a two way of initialization through Native and Hybrid.
 
-- **Intialize Siminov Web From Native When Application Starts:** Initialize Siminov Web Framework by invoking initialize API of siminov.web.Siminov class and provide ApplicationContext and WebView as a parameter to API. Internally Siminov Web Framework will automatically initialize Siminov Native ORM.
+- **Intialize Siminov Hybrid From Native When Application Starts:** Initialize Siminov Hybrid Framework by invoking initialize API of siminov.hybrid.Siminov class and provide ApplicationContext and HybridView as a parameter to API. Internally Siminov Hybrid Framework will automatically initialize Siminov Native ORM.
 
 **Android Sample: Initializing App**
 
@@ -29,7 +29,7 @@ Initializing Siminov Core Framework is a two way of initialization through Nativ
 
         private void initializeSiminov() {
 
-            IInitializer initializer = siminov.web.Siminov.initialize();
+            IInitializer initializer = siminov.hybrid.Siminov.initialize();
 		
             initializer.addParameter(getApplicationContext());
             initializer.addParameter(super.appView);
@@ -48,7 +48,7 @@ Initializing Siminov Core Framework is a two way of initialization through Nativ
 
 ```
 
-- **Initialize Siminov Web From Web When Device Get Ready:** Intialize Siminov Web Framework by invoking initialize API of Siminov function, once Siminov gets initialized you will get a call back in firstTimeSiminovInitialized/siminovInitialized Event Handler.
+- **Initialize Siminov Hybrid From Hybrid When Device Get Ready:** Intialize Siminov Hybrid Framework by invoking initialize API of Siminov function, once Siminov gets initialized you will get a call back in firstTimeSiminovInitialized/siminovInitialized Event Handler.
 
 
 ```javascript
