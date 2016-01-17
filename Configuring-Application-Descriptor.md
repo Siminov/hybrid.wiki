@@ -99,8 +99,8 @@ Application Descriptor is the one who connects application to Siminov framework.
 
     <siminov>
 
-        <property name="name">SIMINOV WEB PHONEGAP SAMPLE</property>	
-        <property name="description">Siminov Web Phonegap Sample Application</property>
+        <property name="name">SIMINOV HYBRID PHONEGAP SAMPLE</property>	
+        <property name="description">Siminov Hybrid Phonegap Sample Application</property>
         <property name="version">0.9</property>
 
 
@@ -133,16 +133,16 @@ Application Descriptor is the one who connects application to Siminov framework.
 
         <!-- Event Handlers -->
         <event-handlers>
-            <event-handler>siminov.web.phonegap.sample.events.SiminovEventHandler</event-handler>
-            <event-handler>siminov.web.phonegap.sample.events.DatabaseEventHandler</event-handler>
-            <event-handler>siminov.web.phonegap.sample.events.NotificationEventHandler</event-handler>
-            <event-handler>siminov.web.phonegap.sample.events.SyncEventHandler</event-handler>
+            <event-handler>siminov.hybrid.phonegap.sample.events.SiminovEventHandler</event-handler>
+            <event-handler>siminov.hybrid.phonegap.sample.events.DatabaseEventHandler</event-handler>
+            <event-handler>siminov.hybrid.phonegap.sample.events.NotificationEventHandler</event-handler>
+            <event-handler>siminov.hybrid.phonegap.sample.events.SyncEventHandler</event-handler>
         </event-handlers>
 
  	
         <!-- Library Descriptors -->
         <library-descriptors>
-            <library-descriptor>siminov.web.phonegap.library.sample.resources</library-descriptor>
+            <library-descriptor>siminov.hybrid.phonegap.library.sample.resources</library-descriptor>
         </library-descriptors> 
  			
     </siminov>
@@ -156,8 +156,8 @@ Application Descriptor is the one who connects application to Siminov framework.
 
     <siminov>
 
-        <property name="name">SIMINOV WEB PHONEGAP SAMPLE</property>	
-        <property name="description">Siminov Web Phonegap Sample Application</property>
+        <property name="name">SIMINOV HYBRID PHONEGAP SAMPLE</property>	
+        <property name="description">Siminov Hybrid Phonegap Sample Application</property>
         <property name="version">0.9</property>
 
 
@@ -199,7 +199,7 @@ Application Descriptor is the one who connects application to Siminov framework.
  	
         <!-- Library Descriptors -->
         <library-descriptors>
-            <library-descriptor>Siminov.Web.Phonegap.Library.Sample.Resources</library-descriptor>
+            <library-descriptor>Siminov.Hybrid.Phonegap.Library.Sample.Resources</library-descriptor>
         </library-descriptors> 
  			
     </siminov>
@@ -211,8 +211,8 @@ Application Descriptor is the one who connects application to Siminov framework.
 
     <siminov>
 
-        <property name="name">SIMINOV WEB PHONEGAP SAMPLE</property>	
-        <property name="description">Siminov Web Phonegap Sample Application</property>
+        <property name="name">SIMINOV HYBRID PHONEGAP SAMPLE</property>	
+        <property name="description">Siminov Hybrid Phonegap Sample Application</property>
         <property name="version">0.9</property>
 
 
@@ -245,16 +245,16 @@ Application Descriptor is the one who connects application to Siminov framework.
 
         <!-- Event Handlers -->
         <event-handlers>
-            <event-handler>Siminov.Web.Phonegap.Sample.Events.SiminovEventHandler</event-handler>
-            <event-handler>Siminov.Web.Phonegap.Sample.Events.DatabaseEventHandler</event-handler>
-            <event-handler>Siminov.Web.Phonegap.Sample.Events.NotificationEventHandler</event-handler>
-            <event-handler>Siminov.Web.Phonegap.Sample.Events.SyncEventHandler</event-handler>
+            <event-handler>Siminov.Hybrid.Phonegap.Sample.Events.SiminovEventHandler</event-handler>
+            <event-handler>Siminov.Hybrid.Phonegap.Sample.Events.DatabaseEventHandler</event-handler>
+            <event-handler>Siminov.Hybrid.Phonegap.Sample.Events.NotificationEventHandler</event-handler>
+            <event-handler>Siminov.Hybrid.Phonegap.Sample.Events.SyncEventHandler</event-handler>
         </event-handlers>
 
  	
         <!-- Library Descriptors -->
         <library-descriptors>
-            <library-descriptor>Siminov.Web.Phonegap.Library.Sample.Resources</library-descriptor>
+            <library-descriptor>Siminov.Hybrid.Phonegap.Library.Sample.Resources</library-descriptor>
         </library-descriptors> 
  			
     </siminov>
@@ -346,13 +346,13 @@ It contain events associated with notification. such as **On Notification Regist
 
 > **Note**
 >
-> - **Event Handler:** It can be define in both Native and Web.
+> - **Event Handler:** It can be define in both Native and Hybrid.
 >
 > - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using **Android - Java, iOS - Objective C, Windows - C#**. Specify full class path and name in ApplicationDescriptor.xml.
 >
-> - **Web Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.xml.
+> - **Hybrid Event Handler:** If you want to handle Event in Hybrid then define Event Handler using JavaScript. Specify only JavaScript Function name in ApplicationDescriptor.xml.
 >
-> - **Both (Native/Web) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full class path and name in ApplicationDescriptor.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
+> - **Both (Native/Hybrid) Event Handler:** If you want to handle Event in both Native and Hybrid then define Event Handler in both Native and JavaScript. Specify full class path and name in ApplicationDescriptor.xml, no need to define for JavaScript because Siminov will automatically assume same name for it. 
 
 ###### 8. Paths of library descriptor needed by the application 
 
