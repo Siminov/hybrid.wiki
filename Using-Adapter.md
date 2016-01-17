@@ -1,13 +1,13 @@
-Web Applications biggest challange is to communicate between different technologies. 
+Hybrid Applications biggest challange is to communicate between different technologies. 
 
-To overcome communication gap, Siminov has provided a layer know as Siminov Adapter Layer which is included in Siminov Web Framework. It helps to remove communication barriers by providing a unique communication channel which talks to different technologies. Using this you can write any language code which communicate to different languages.
+To overcome communication gap, Siminov has provided a layer know as Siminov Adapter Layer which is included in Siminov Hybrid Framework. It helps to remove communication barriers by providing a unique communication channel which talks to different technologies. Using this you can write any language code which communicate to different languages.
 
-Siminov Adapter Layer depends on communication channel provided by native platform, it does not depend on 3rd party framework such as Phonegap Plugins to communicate between different technologies. Using this you can later use Siminov Web Framework with other Open Source Project also like Appcelerator Titanium, etc.
+Siminov Adapter Layer depends on communication channel provided by native platform, it does not depend on 3rd party framework such as Phonegap Plugins to communicate between different technologies. Using this you can later use Siminov Hybrid Framework with other Open Source Project also like Appcelerator Titanium, etc.
 
 ## Using Siminov Adapter
-It provides easy configuration to use Siminov Adapter Layer. Siminov Web Framework have provided Adapter Descriptor where you can define your adapter configuration.
+It provides easy configuration to use Siminov Adapter Layer. Siminov Hybrid Framework have provided Adapter Descriptor where you can define your adapter configuration.
 
-Adapter Descriptor is one which describes properties required to map Web to Native and vice-versa. It is optional descriptor.
+Adapter Descriptor is one which describes properties required to map Hybrid to Native and vice-versa. It is optional descriptor.
 
 ```xml
 
@@ -22,7 +22,7 @@ Adapter Descriptor is one which describes properties required to map Web to Nati
         <property name="description">adapter_description</property>
     
             <!-- Mandatory Field -->
-        <property name="type">WEB-TO-NATIVE|NATIVE-TO-WEB</property>
+        <property name="type">HYBRID-TO-NATIVE|NATIVE-TO-HYBRID</property>
     
             <!-- Optional Field -->
         <property name="map_to">name_of_adapter_class</property>
@@ -85,9 +85,9 @@ Adapter Descriptor is one which describes properties required to map Web to Nati
     <adapter-descriptor>
     
         <property name="name">SIMINOV</property>
-        <property name="description">Siminov Web Handler</property>
-        <property name="type">WEB-TO-NATIVE</property>
-        <property name="map_to">siminov.web.adapter.handlers.SiminovHandler</property>
+        <property name="description">Siminov Hybrid Handler</property>
+        <property name="type">HYBRID-TO-NATIVE</property>
+        <property name="map_to">siminov.hybrid.adapter.handlers.SiminovHandler</property>
     		
         <handlers>
         
@@ -118,25 +118,25 @@ Adapter Descriptor is one which describes properties required to map Web to Nati
 ## Adapter Descriptor Elements
 
 ###### 1. Adapter Tag
-Adapter allows Web and Native to work together that is normally not possible because of incompatible Technologies. Adapter basically maps JavaScript to Native and vice-versa.
+Adapter allows Hybrid and Native to work together that is normally not possible because of incompatible Technologies. Adapter basically maps JavaScript to Native and vice-versa.
 
 - _**name**_*:  Name of Adapter. It is mandatory field.
 - _**description**_*: Description about Adapter. It is optional field.
 - _**type**_*: Type Of Adapter. It is mandatory field.
 
-      - _**WEB-TO-NATIVE**_: It says this adapter maps JavaScript functions to Native functions.
-      - _**NATIVE-TO-WEB**_: It says this adapter maps Native functions to JavaScript functions.
+      - _**HYBRID-TO-NATIVE**_: It says this adapter maps JavaScript functions to Native functions.
+      - _**NATIVE-TO-HYBRID**_: It says this adapter maps Native functions to JavaScript functions.
 
-- **map_to***:  Name of Class (Web/Native) mapped to this adapter. It is not mandatory field.
+- **map_to***:  Name of Class (Hybrid/Native) mapped to this adapter. It is not mandatory field.
 - _**cache**_*:  TRUE/FALSE: It says that adapter mapped to Class needs to be cached or not. It is optional field. Default is false.
      
 
 ###### 2. Handler Tag
-Handler is one which handle request from WEB-TO-NATIVE or NATIVE-TO-WEB.
+Handler is one which handle request from HYBRID-TO-NATIVE or NATIVE-TO-HYBRID.
 
 - _**name**_*:  Name of Handler. It is mandatory field.
 - _**description**_*:  Description about Handler. It is optional field.
-- **map_to***:  Name of Handler function which handles request from WEB-TO-NATIVE or NATIVE-TO-WEB.
+- **map_to***:  Name of Handler function which handles request from HYBRID-TO-NATIVE or NATIVE-TO-HYBRID.
 
 ###### 3. Parameter
 Parameters are bacially arguments passed to handler.
