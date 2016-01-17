@@ -18,7 +18,7 @@
 
 ***
 
-* Add both **Native** and **Web** jar's into your application libs folder.
+* Add both **Native** and **Hybrid** jar's into your application libs folder.
 
 ***
 
