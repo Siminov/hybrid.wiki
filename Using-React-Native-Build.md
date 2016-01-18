@@ -45,12 +45,17 @@ npm install siminov
 
 ***
 
-* Invoke Siminov Initialization on device ready event.
+* Invoke Siminov Initialization once app is ready.
 
 ```javascript
-<script>
-       document.addEventListener("deviceready", Siminov.initialize, false);
-</script>
+
+    var callback = new Callback();
+    callback.onSuccess = function() {
+
+    }
+
+    Siminov.initializeAsync(callback);
+
 ````
 
 ***
