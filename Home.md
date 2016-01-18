@@ -16,7 +16,8 @@
 
 * [Core] (https://github.com/Siminov/android-core/wiki/Using-Core-Build)
 * [Connect] (https://github.com/Siminov/android-connect/wiki/Using-Connect-Build)
-* [Hybrid] (https://github.com/Siminov/android-hybrid/wiki/Using-Hybrid-Build)
+* [Cordova Integration] (https://github.com/Siminov/android-hybrid/wiki/Using-Cordova-Build)
+* [React Native] (https://github.com/Siminov/android-hybrid/wiki/Using-React-Native-Build)
 
 ## 2. Configuring Application
 
