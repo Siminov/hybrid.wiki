@@ -38,14 +38,6 @@ npm install siminov
 
 ***
 
-* Include Siminov Hybrid (Siminov.js) in your view.
-
-***
-
-![Siminov Hybrid Sample Application] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_setup_5.android.png)
-
-***
-
 * Invoke Siminov Initialization on device ready event.
 
 ```javascript
