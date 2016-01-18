@@ -38,6 +38,13 @@ npm install siminov
 
 ***
 
+
+* Add React Native Interceptor objective-c class into your app
+
+![Siminov Hybrid Sample Application] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/react_native_app_setup_5.png)
+
+***
+
 * Invoke Siminov Initialization on device ready event.
 
 ```javascript
