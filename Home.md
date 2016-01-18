@@ -1,8 +1,8 @@
 # Siminov Hybrid - Wiki 
 
-> A hybrid application, by definition is derived from a combination of technologies, approaches or elements of different kinds. With respect to mobile applications, a hybrid application leverages best of both native and mobile web technologies or other technologies.
+> A hybrid application, by definition is derived from a combination of technologies, approaches or elements of different kinds. With respect to mobile applications, a hybrid application leverages best of both native and mobile hybrid technologies or other technologies.
 
-> In hybrid environment, it is very difficult to handle database and web service calls. Siminov makes application developer life easy by mapping JavaScript/Native model objects (Android - Java | iOS - Objective C | Windows - C#) to relational database and handling all web service calls using the native container capability.
+> In hybrid environment, it is very difficult to handle database and hybrid service calls. Siminov makes application developer life easy by mapping JavaScript/Native model objects (Android - Java | iOS - Objective C | Windows - C#) to relational database and handling all hybrid service calls using the native container capability.
 
 > Siminov can be used with PhoneGap, React, Sencha, Xamarin. It enables application developers to build applications for mobile devices using JavaScript, HTML5 and CSS3, instead of device-specific languages.
 
@@ -31,7 +31,7 @@
 
 
 
-## 3. Start With Web
+## 3. Start With Hybrid
 
 - [Initializing Core] (https://github.com/Siminov/android-core/wiki/Initializing-Core)
 - [Initializing Connect] (https://github.com/Siminov/android-connect/wiki/Initializing-Connect)
