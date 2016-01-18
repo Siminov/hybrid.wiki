@@ -53,18 +53,4 @@ npm install siminov
 </script>
 ````
 
-* Add Cordova Jar into your application libs folder.
-
-***
-
-![Siminov Hybrid Sample Application] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_setup_6.android.png)
-
-***
-
-* Include Coredova JS file Into Your Project
-
-***
-
-![Hybrid Sample Application] (https://raw.github.com/Siminov/hybrid/docs/github/v2.0/app_setup_7.android.png)
-
 ***
