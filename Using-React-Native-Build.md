@@ -1,6 +1,6 @@
-* Download Core from [Build](http://siminov.com/build.html)
-* Download Connect from [Build](http://siminov.com/build.html)
-* Download Hybrid from [Build](http://siminov.com/build.html)
+* Download Core from [Build](http://siminov.github.io/build.html)
+* Download Connect from [Build](http://siminov.github.io/build.html)
+* Download Hybrid from [Build](http://siminov.github.io/build.html)
 * Extract Hybrid build.
 
 
